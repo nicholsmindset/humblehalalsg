@@ -14,9 +14,9 @@ tags:
   - Jurong Point
   - Boon Lay
   - Halal food
-image: /blog/cat-areas-malls.webp
-imageAlt: Humble Halal's Singapore neighbourhood and mall guide artwork
-imageCredit: Humble Halal editorial artwork
+image: "/blog/editorial/places/jurong-point.webp"
+imageAlt: "Jurong Point’s roof and mall frontage seen against surrounding Boon Lay housing"
+imageCredit: "Photographed 2025. Photo: Brhb25 · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/190419494 · https://creativecommons.org/licenses/by-sa/4.0/"
 sections:
   - h2: "From Boon Lay MRT, choose the wing first"
     body:
@@ -32,6 +32,9 @@ sections:
       - label: "Jurong Point's MRT, bus and taxi directions"
         href: "https://sg.linkreit.com/malls/jurong-point/mall-info/about-mall/"
   - h2: "Takeaway in JP1 basement"
+    image: "/blog/editorial/places/jurong-takeaway.webp"
+    imageAlt: "Nasi lemak served on a banana leaf with chicken, cucumber and sambal"
+    caption: "Nasi lemak is one of the JP1 takeaway choices. This photograph illustrates the dish; the serving at Crave can differ. Photographed 2021. Photo: Jpatokal · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/110640823 · https://creativecommons.org/licenses/by-sa/4.0/"
     body:
       - >-
         Crave, JP1 #B1-03, is the rice-meal stop. Its nasi lemak comes with sambal, ikan bilis and nuts.
@@ -55,6 +58,9 @@ sections:
       - label: "Nando's at Jurong Point"
         href: "https://sg.linkreit.com/malls/jurong-point/stores/nandos/"
   - h2: "Two dinner options side by side in JP2 basement"
+    image: "/blog/editorial/places/jp2-dinner-neighbours.webp"
+    imageAlt: "JP2 basement units 64 and 65 to 67, occupied by Swensen’s and Sanook Kitchen"
+    caption: "Meet at Swensen’s, #B1-64, if choosing between these neighbours. Original diagram by Humble Halal. Source: https://sg.linkreit.com/malls/jurong-point/stores/sanook-kitchen/"
     body:
       - >-
         Swensen’s, JP2 #B1-64, works for a group that wants mains and dessert at the same table.

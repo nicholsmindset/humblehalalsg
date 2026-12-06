@@ -2,6 +2,7 @@
    server HTML with BlogPosting + FAQPage schema. Each post leads with an
    answer-first TL;DR (AI-Overview unit) and links into the directory. */
 
+import { legacyEditorialImages } from "./legacy-editorial-images";
 import { type BlogCategorySlug } from "./blog-categories";
 
 export interface BlogSection {
@@ -1114,6 +1115,9 @@ const rawPosts: RawPost[] = [
       },
       {
         h2: "Getting to your table from the airport",
+        image: "/blog/editorial/places/changi-skytrain.webp",
+        imageAlt: "Skytrain platform at Changi Airport with glazed doors on either side",
+        caption: "The Skytrain passes through Jewel without a station in the mall. Use a public-side connection to reach the dining levels. Photographed 2025. Photo: LN9267 · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/171783571 · https://creativecommons.org/licenses/by-sa/4.0/",
         body: ["If someone is landing at Terminal 1, meet on Level 1. Jewel connects directly to the public arrivals hall there. From the public departure halls at Terminals 2 and 3, follow the Level 2 link bridges. Jewel estimates a five- to ten-minute walk from either hall, before the walk to your table. From Terminal 4, use the public shuttle and check the current route for your arrival time.",
                "If you are already in transit, visiting Jewel means clearing arrival immigration to enter Singapore. The Skytrain passes through the building without stopping there. For a short connection, leave time for your onward flight and choose a place you can reach on the correct side of immigration."],
         links: [
@@ -1129,6 +1133,9 @@ const rawPosts: RawPost[] = [
       },
       {
         h2: "Planning a prayer stop",
+        image: "/blog/editorial/places/changi-departures.webp",
+        imageAlt: "Check-in counters in the public departure hall of Changi Airport Terminal 4",
+        caption: "Terminal 4’s prayer room is beyond departure immigration. The public check-in hall is on the other side. Photographed 2019. Photo: JuneAugust · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/77571140 · https://creativecommons.org/licenses/by-sa/4.0/",
         body: ["Jewel says there is no prayer room inside the mall. Changi Airport lists prayer rooms in the transit areas of Terminals 1, 2, 3 and 4. If you are meeting someone in Jewel without flying, those transit facilities are beyond immigration. Departing travellers can use the airport’s directory to find the room nearest their onward route."],
         links: [
           { label: "Jewel visitor FAQs", href: "https://www.jewelchangiairport.com/en/faqs.html" },
@@ -2298,7 +2305,7 @@ const META: Record<string, BlogMeta> = {
   "halal-steak-singapore": { category: "cuisines", image: "/blog/halal-steak-singapore.webp", imageAlt: "Grilled halal steak sliced to show a medium centre at a Singapore steakhouse" },
   "halal-cakes-bakeries-singapore": { category: "cuisines", image: "/blog/halal-cakes-bakeries-singapore.webp", imageAlt: "Display of halal celebration cakes, macarons and pastries at a Singapore bakery", leadVertical: "catering" },
   "halal-dim-sum-singapore": { category: "cuisines", image: "/blog/halal-dim-sum-singapore.webp", imageAlt: "Bamboo steamers of halal dim sum — har gow, siew mai and buns — with tea in Singapore" },
-  "halal-food-jewel-changi-airport": { category: "areas-malls", image: "/blog/halal-food-jewel-changi-airport.webp", imageAlt: "Local dishes pictured with the Rain Vortex at Jewel Changi Airport" },
+  "halal-food-jewel-changi-airport": { category: "areas-malls", image: "/blog/editorial/places/jewel-exterior.webp", imageAlt: "The glass dome of Jewel beside Changi Airport’s control tower", imageCredit: "Photographed 2019. Photo: RectorRocks · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/89406454 · https://creativecommons.org/licenses/by-sa/4.0/" },
   "halal-food-bugis-arab-street": { category: "areas-malls", image: "/blog/halal-food-bugis-arab-street.webp", imageAlt: "Halal street-food spread with Sultan Mosque and Kampong Glam shophouses behind in Singapore" },
   "halal-catering-singapore-guide": { category: "seasonal-events", image: "/blog/halal-catering-singapore-guide.webp", imageAlt: "Halal catering buffet with chafing dishes and satay set up at a Singapore event", leadVertical: "catering" },
   "ramadan-singapore-2026-guide": { category: "seasonal-events", image: "/blog/ramadan-singapore-2026-guide.webp", imageAlt: "Iftar spread of dates, soup, rice and grilled chicken at sunset in a Singapore home" },
@@ -2316,10 +2323,28 @@ const META: Record<string, BlogMeta> = {
   "aqiqah-singapore-guide": { category: "muslim-services", image: "/blog/aqiqah-singapore-guide.webp", imageAlt: "Baby booties, folded blanket, wooden lamb, dates and blank invitation for an aqiqah" },
 };
 
+function editorialCredit(text: string, source: { sourceUrl?: string; licenseUrl?: string }) {
+  return [text, ...[source.sourceUrl, source.licenseUrl].filter((url) => url && !text.includes(url))].join(" ");
+}
+
 const builtPosts: BlogPost[] = rawPosts.map((p) => {
   const m = META[p.slug];
   if (!m) throw new Error(`blog: missing category/image meta for "${p.slug}" — add it to META in lib/blog.ts`);
-  return { ...p, ...m };
+  const visuals = legacyEditorialImages[p.slug];
+  if (!visuals) return { ...p, ...m };
+  return {
+    ...p, ...m,
+    image: visuals.hero.image,
+    imageAlt: visuals.hero.imageAlt,
+    imageCredit: editorialCredit(visuals.hero.imageCredit, visuals.hero),
+    sections: p.sections.map((section, index) => {
+      const visual = visuals.sections[index + 1];
+      return visual ? {
+        ...section, image: visual.image, imageAlt: visual.imageAlt,
+        caption: editorialCredit(visual.caption, visual),
+      } : section;
+    }),
+  };
 });
 
 // Only these slugs render publicly. Adding a slug here publishes that post; any

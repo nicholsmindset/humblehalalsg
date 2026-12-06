@@ -15,8 +15,9 @@ tags:
   - JEM
   - Westgate
   - IMM
-image: /blog/halal-food-jurong-east.webp
-imageAlt: "Halal chicken rice, grilled chicken, noodles and dessert beside Jurong East MRT"
+image: "/blog/editorial/places/jem-exterior.webp"
+imageAlt: "Jem signage on the curved mall facade below the towers at Jurong East"
+imageCredit: "Photographed 2018. Photo: B.B.25 · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/68635643 · https://creativecommons.org/licenses/by-sa/4.0/"
 sections:
   - h2: "Meeting someone at JEM or Westgate"
     body:
@@ -30,6 +31,9 @@ sections:
       - label: "Westgate mall directory"
         href: "https://www.capitaland.com/sg/malls/westgate/en.html"
   - h2: "Checking an outlet at IMM"
+    image: "/blog/editorial/places/imm-outlets.webp"
+    imageAlt: "Welcome sign above the glass entrance to the IMM outlet mall"
+    caption: "The IMM entrance identifies the mall. Match a restaurant to its own unit once inside. Photographed 2025. Photo: Chainwit · CC BY 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/162973931 · https://creativecommons.org/licenses/by/4.0/"
     body:
       - >-
         For a meal during an IMM shopping trip, use IMM's own store listing to find the dining level.

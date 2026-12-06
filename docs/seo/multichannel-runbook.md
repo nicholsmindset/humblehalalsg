@@ -3,44 +3,15 @@
 How to operate the CMS-as-content-engine pieces. Built in phases (see
 `docs/seo/cms-improvements.md` for the roadmap). Everything **fails soft** without its keys.
 
-## Phase 2 — Blog hero images (AI-generated, governed)
+## Editorial images for blog posts
 
-Replaces hotlinked/duplicated Unsplash blog heroes with unique, on-brand images re-hosted to Supabase.
+Choose a feature image specific to the article and a distinct image for each even-numbered body section (H2 2, 4, 6 and onward). Use authentic photographs of the subject, an original factual diagram, or a high-quality original editorial illustration. Inspect the actual image and its desktop and mobile crops.
 
-**Pipeline:** `scripts/gen-blog-images.mts` → fal text-to-image (prompt from
-`lib/blog-image-prompt.ts`, brand palette + hard halal guardrails) → optional fal upscale → upload to
-the Supabase `blog-photos` bucket → rewrite the entry's `image:` line → record `content/blog-image-manifest.json`.
+In Keystatic, upload the approved files or reference files under `public/blog/`. Add a descriptive feature alt and visible credit. For each section figure, describe what the reader sees in its alt text and explain its relevance in the caption. Record the creator and reuse basis on every image. For third-party work, preserve the original source and licence or permission record; include clickable source and licence links as required. For original photography or diagrams, credit Humble Halal and identify the work as original. Keep an unfinished article in draft until the images are ready.
 
-**Commands**
-```
-npm run gen:blog-images -- --check            # list posts still on hotlinked Unsplash
-npm run gen:blog-images                        # dry-run: what it would generate + a sample prompt
-npm run gen:blog-images -- --apply             # generate + re-host + rewrite (needs keys)
-npm run gen:blog-images -- --apply --slug=<slug> --limit=1   # one post, e.g. a test
-```
+ChatGPT Images can illustrate concepts. Inspect the actual final artwork for accuracy, visual artefacts, legibility and article-specific detail. Credit it visibly as “Original editorial illustration by Humble Halal, created with ChatGPT Images.” An illustration cannot substantiate the appearance of a named restaurant, its dishes, a product, an actual visit or test, or halal certification. Use real evidence for those claims.
 
-**Env (set in `.env.local` or the environment):**
-- `FAL_KEY` — fal.ai (already used for listing upscales).
-- `FAL_IMAGE_MODEL` — optional, default `fal-ai/flux/schnell`.
-- `FAL_UPSCALE_MODEL` — optional; if set, upscales after generation.
-- `NEXT_PUBLIC_SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY` — to create/upload to the `blog-photos` bucket.
-
-**Guarantees**
-- **Guardrails baked into every prompt:** no text/logos, no alcohol/nightlife, no pork, and for
-  Deen/prayer topics no faces of people praying and no Quran/scripture text or calligraphy.
-- **Governance:** each generated image is logged in `content/blog-image-manifest.json`
-  (`slug, prompt, model, source:"ai-fal", url, rightsConfirmed:true`) — a committed audit trail. (The
-  business `photos` table is business-coupled and intentionally not reused for blog.)
-- **Idempotent/resumable:** skips posts already on Supabase or `/blog` local paths.
-- Serving: Supabase URLs are already an allowed `next.config.ts` remote host and are served
-  unoptimized via `lib/img.ts` (matches the Vercel-402 decision).
-
-**Current state:** the 19 scheduled Keystatic posts are still on Unsplash. Run `--apply` once `FAL_KEY`
-+ Supabase service creds are set to backfill them; review the images, then commit the rewritten YAML +
-manifest.
-
-**Deferred:** a Keystatic `fields.image` upload field (editor uploads) — the text `image` field + this
-generator cover the core win for now.
+Run `npm run check:content` before scheduling or publishing. It checks image coverage, resolution, repeated images, retired stock assets and provenance alongside the other article checks. Exact subject, authenticity, permission and crop quality require editorial review. For the historical report of Unsplash hotlinks, run `npm run gen:blog-images -- --check`.
 
 ## Phase 1 — recap (shipped)
 Per-post SEO overrides (`metaTitle`/`metaDescription`/`canonicalUrl`/`noindex`/`socialImage`), Authors

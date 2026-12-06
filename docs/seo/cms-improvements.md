@@ -7,11 +7,10 @@
 > entry + set a post's `authorId` to upgrade from Organization to Person); and a **CI content
 > validator** (`scripts/check-blog-content.mts` in `ci.yml`).
 >
-> **Shipped — Phase 2 (images):** AI hero generator (`scripts/gen-blog-images.mts` +
-> `lib/blog-image-prompt.ts`) — fal text-to-image with hard halal guardrails → Supabase `blog-photos`
-> → rewrites the entry `image:` + a governance manifest (`content/blog-image-manifest.json`). Kills the
-> duplicated Unsplash hotlinks. Run `npm run gen:blog-images -- --apply` once `FAL_KEY` + Supabase creds
-> are set (see `docs/seo/multichannel-runbook.md`).
+> **Editorial images.** Use Keystatic's feature and section image fields for original or licensed visuals, including labelled, reviewed ChatGPT Images editorial illustrations.
+> Every published or scheduled article needs its own feature and an image for H2 sections 2, 4, 6 and onward.
+> Record alt text, creator, source and reuse rights, then run `npm run check:content`.
+> See the [editorial image runbook](multichannel-runbook.md#editorial-images-for-blog-posts).
 >
 > **Shipped — Phase 3 (distribution + OG):** RSS feed (`/blog/feed.xml`, + `rel=alternate` discovery,
 > doubles as the Beehiiv RSS-to-email source), a shared OG card factory (`components/og/card.tsx` +

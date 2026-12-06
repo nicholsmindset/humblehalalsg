@@ -12,9 +12,9 @@ tags:
   - Changi Airport
   - Prayer rooms
   - Jewel
-image: /blog/prayer-rooms-changi-airport.webp
+image: "/blog/prayer-rooms-changi-airport.webp"
 imageAlt: "The Rain Vortex waterfall beneath the glass roof on the public side of Jewel Changi Airport"
-imageCredit: "Rain Vortex Jewel Changi Airport by kallerna, Wikimedia Commons, CC BY-SA 4.0. Resized and converted to WebP."
+imageCredit: "Photo: kallerna · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/File:Rain_Vortex_Jewel_Changi_Airport.jpg · https://creativecommons.org/licenses/by-sa/4.0/"
 metaTitle: "Changi Airport Prayer Rooms: T1, T2, T3, T4 and Jewel"
 metaDescription: "Find Changi Airport prayer rooms by terminal, level and landmark. Check transit access, opening hours, wudu facilities and the official answer for Jewel."
 sections:
@@ -31,6 +31,9 @@ sections:
       - label: "Changi Airport’s official directory and terminal maps"
         href: "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/prayer-rooms-at-changi-airport-tranquil-spaces-for-reflection.html"
   - h2: "If you are departing, connecting or collecting someone"
+    image: "/blog/editorial/places/changi-terminal-two.webp"
+    imageAlt: "Travellers beside the waterfall display inside Changi Airport Terminal 2"
+    caption: "Terminal 2’s public hall is on the city side of the journey. Its prayer room is in the departure transit area. Photographed 2023. Photo: LN9267 · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/140831529 · https://creativecommons.org/licenses/by-sa/4.0/"
     body:
       - >-
         For a departing flight, work the stop into the time between clearing departure immigration and reaching your gate. On a connection, check your onward terminal and gate first. Each terminal has its own room, so you can plan around the transfer you already need to make.
@@ -49,6 +52,9 @@ sections:
       - label: "Jewel’s visitor FAQ, including prayer room availability"
         href: "https://www.jewelchangiairport.com/en/faqs.html"
   - h2: "Wudu, qibla and opening hours"
+    image: "/blog/editorial/places/changi-transit-room-levels.webp"
+    imageAlt: "Transit prayer room levels and nearby landmarks for Changi terminals 1 through 4"
+    caption: "Use the landmark for your terminal once you have cleared departure immigration. Original diagram by Humble Halal. Source: https://www.changiairport.com/en/at-changi/facilities-and-services-directory/prayer-rooms-at-changi-airport-tranquil-spaces-for-reflection.html"
     body:
       - >-
         Changi Airport describes ablution facilities for washing before prayer, qibla direction signs and separate prayer areas or rooms for men and women. The directory lists round-the-clock access in each terminal’s transit area. For a late-night connection, check the next prayer time in Singapore and your boarding time before setting off from the gate.
