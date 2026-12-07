@@ -11,7 +11,8 @@ import {
 // path is a hard 404 (no ISR of junk, no soft-200). Alt slugs (bare E-number /
 // aliases) are 301'd to the canonical slug upstream by lib/redirects.ts.
 export const dynamicParams = false;
-export const revalidate = 3600;
+// Ingredient records ship with the application and refresh on deployment.
+export const revalidate = false;
 
 export function generateStaticParams() {
   return indexableIngredients().map((a) => ({ ingredient: ingredientSlug(a) }));
