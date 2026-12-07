@@ -17,8 +17,9 @@ tags:
   - Halal gelato
   - Ice cream cake
   - Singapore dessert
-image: "/blog/halal-ice-cream-singapore.webp"
-imageAlt: "Halal gelato scoops, mochi waffles and sealed ice cream pints in a Singapore dessert setting"
+image: "/blog/editorial/cms/halal-ice-cream-singapore-0.webp"
+imageAlt: "Three colourful ice-cream cones with sprinkles around their rims."
+imageCredit: "Scoops, cones and toppings each add ingredients to an order. Photo by AlphaLemur, CC BY-SA 4.0. Resized for publication. Source https://commons.wikimedia.org/?curid=136600571 Licence https://creativecommons.org/licenses/by-sa/4.0/"
 sections:
   - h2: "Where to find halal ice cream in Singapore"
     body:
@@ -46,6 +47,9 @@ sections:
       - label: "Udders official halal FAQ"
         href: "https://udders.com.sg/faq/"
   - h2: "Outlet certification versus certified sealed pints"
+    image: "/blog/editorial/cms/halal-ice-cream-singapore-2.webp"
+    imageAlt: "An open tub with three stripes of Neapolitan ice cream."
+    caption: "For packaged ice cream, check the exact tub, flavour, manufacturer and certification mark. Photo by Celestianpower (attributed by Wikimedia Commons), Public domain. Resized for publication. Source https://commons.wikimedia.org/?curid=688993 Licence https://creativecommons.org/publicdomain/mark/1.0/"
     body:
       - >-
         An outlet certificate covers the assessed premises and scope. A product
@@ -90,6 +94,9 @@ sections:
       - "Sorbet: usually fruit, sugar and water"
       - "Style names do not prove halal or allergen status"
   - h2: "Ingredients to check in ice cream"
+    image: "/blog/editorial/cms/halal-ice-cream-singapore-4.webp"
+    imageAlt: "Six dark vanilla pods on a white background."
+    caption: "Vanilla pods are one form of flavouring; extracts and prepared mixes have their own ingredient lists. Photo by B.navez, CC BY-SA 3.0. Resized for publication. Source https://commons.wikimedia.org/?curid=436896 Licence http://creativecommons.org/licenses/by-sa/3.0/"
     body:
       - >-
         Alcohol appears in rum-and-raisin, liqueur, tiramisu and some novelty flavours.
@@ -130,6 +137,9 @@ sections:
       - label: "Best halal cafés in Singapore"
         href: "https://www.humblehalal.com/blog/best-halal-cafes-singapore"
   - h2: "Halal ice-cream cakes and celebration orders"
+    image: "/blog/editorial/cms/halal-ice-cream-singapore-6.webp"
+    imageAlt: "A round ice-cream cake decorated with small toppings."
+    caption: "Ask the maker about storage for the cake and ingredients in its decorations. Photo by Jinho Jung, CC BY-SA 2.0. Resized for publication. Source https://commons.wikimedia.org/?curid=106474730 Licence https://creativecommons.org/licenses/by-sa/2.0/"
     body:
       - >-
         An ice-cream cake needs freezer space, a precise delivery time and a serving
@@ -171,6 +181,9 @@ sections:
       - "Immediate inspection and problem report"
       - "No casual refreezing after full thaw"
   - h2: "Allergens and dietary needs"
+    image: "/blog/editorial/cms/halal-ice-cream-singapore-8.webp"
+    imageAlt: "Trace an ice cream order. Base — Check milk and egg for the chosen flavour. Additions — Check mix-ins, sauces, nuts and cones. Service — Ask about shared tubs and scoops."
+    caption: "Trace an ice cream order. Humble Halal original editorial diagram."
     body:
       - >-
         Dairy is common; eggs can appear in custard bases and inclusions. Nuts, peanuts,

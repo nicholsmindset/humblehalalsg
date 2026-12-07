@@ -17,8 +17,9 @@ tags:
   - Singapore delivery
   - Tingkat
   - Party food
-image: "/blog/halal-food-delivery-singapore.webp"
-imageAlt: "Halal Singapore dishes in neat delivery boxes on a warm cream table"
+image: "/blog/editorial/places/singapore-delivery.webp"
+imageAlt: "A delivery scooter in Singapore with a green insulated food carrier"
+imageCredit: "Photographed 2024. Photo: Firzafp · CC BY 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/153031965 · https://creativecommons.org/licenses/by/4.0/"
 sections:
   - h2: "Choose the delivery format before the restaurant"
     body:
@@ -47,6 +48,9 @@ sections:
       - label: "Halal catering guide"
         href: "https://www.humblehalal.com/blog/halal-catering-singapore-guide"
   - h2: "How to check a delivery listing is really halal"
+    image: "/blog/editorial/places/delivery-kitchen-match.webp"
+    imageAlt: "A delivery order and a MUIS record aligned by business name and premises"
+    caption: "The address and unit identify the kitchen fulfilling your order. Original diagram by Humble Halal. Source: https://halal.muis.gov.sg/halal/establishments"
     body:
       - >-
         App categories and badges help with discovery, but they can be misapplied or
@@ -91,6 +95,9 @@ sections:
       - "Use direct contact for allergies or large custom orders"
       - "Use tracking and support when delivery timing carries more risk"
   - h2: "What food travels well in Singapore"
+    image: "/blog/editorial/places/rendang-rice.webp"
+    imageAlt: "Rendang with rice and side dishes on a white plate"
+    caption: "Rice with rendang and sides is one example of a meal that can be packed in portions. Photographed 2021. Photo: Pinerineks · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/104867073 · https://creativecommons.org/licenses/by-sa/4.0/"
     body:
       - >-
         Rice bowls, briyani, nasi padang, curries, grilled meats, pasta with sauce packed
@@ -130,6 +137,9 @@ sections:
       - "Skip, cancellation and container policy"
       - "Exact certified production kitchen"
   - h2: "Family meals, office lunches and party food"
+    image: "/blog/editorial/places/lunch-boxes.webp"
+    imageAlt: "An individual catered lunch with rice, fish and vegetables in a divided box"
+    caption: "Individually packed bento portions can make serving a group easier. This photograph illustrates the format. Photographed 2023. Photo: NYAA Council · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/132269516 · https://creativecommons.org/licenses/by-sa/4.0/"
     body:
       - >-
         Family trays are economical when everyone eats similar food; individual boxes
@@ -175,6 +185,9 @@ sections:
       - "Restricted-zone surcharge"
       - "Failed-delivery and refund terms"
   - h2: "Handling missing, late or unsafe orders"
+    image: "/blog/editorial/places/delivery-order.webp"
+    imageAlt: "Cardboard takeaway boxes and a paper bag being transported by car"
+    caption: "Keep your order details until you have checked the bags and boxes at delivery. Photographed 2022. Photo: Meanwell Packaging · CC BY 2.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/120365105 · https://creativecommons.org/licenses/by/2.0/"
     body:
       - >-
         Check the bags against the receipt before distributing food. Photograph sealed

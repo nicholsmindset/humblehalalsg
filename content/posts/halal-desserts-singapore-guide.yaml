@@ -17,8 +17,9 @@ tags:
   - Dessert near me
   - Singapore food
   - Cafes
-image: "/blog/halal-desserts-singapore-guide.webp"
-imageAlt: "Halal gelato, waffles, cake and local desserts arranged on a cream table in Singapore"
+image: "/blog/editorial/cms/halal-desserts-singapore-guide-0.webp"
+imageAlt: "Colourful pieces of Nyonya kuih served on a patterned plate."
+imageCredit: "A selection of Nyonya kuih in Malaysia shows the variety of shapes, colours and wrappers. Photo by Fortresseconomist, CC BY-SA 4.0. Resized for publication. Source https://commons.wikimedia.org/?curid=146950250 Licence https://creativecommons.org/licenses/by-sa/4.0/"
 sections:
   - h2: "The quick way to find halal dessert near you"
     body:
@@ -50,6 +51,9 @@ sections:
       - label: "Open the Humble Halal map"
         href: "https://halal.muis.gov.sg/halal/establishments"
   - h2: "Best halal dessert types for different cravings"
+    image: "/blog/editorial/cms/halal-desserts-singapore-guide-2.webp"
+    imageAlt: "A bowl of chendol topped with green jelly strands."
+    caption: "Chendol pairs soft jelly strands with a cold coconut-milk base. Photo by Banej, CC BY-SA 3.0. Resized for publication. Source https://commons.wikimedia.org/?curid=146552604 Licence https://creativecommons.org/licenses/by-sa/3.0/"
     body:
       - >-
         Gelato and waffles suit a casual catch-up because everyone can order a
@@ -110,6 +114,9 @@ sections:
       - label: "Halal food at Funan and Raffles City"
         href: "https://www.humblehalal.com/blog/halal-food-funan-raffles-city"
   - h2: "What to check in mousse, cheesecake, ice cream and pastries"
+    image: "/blog/editorial/cms/halal-desserts-singapore-guide-4.webp"
+    imageAlt: "A round cheesecake with a slice removed and fruit on top."
+    caption: "A slice reveals the crust, filling and topping, each with its own ingredients. Photo by Martin van Dam, CC BY 2.0. Resized for publication. Source https://commons.wikimedia.org/?curid=10226971 Licence https://creativecommons.org/licenses/by/2.0/"
     body:
       - >-
         Dessert ingredients can be less obvious than a savoury menu. Gelatine may set
@@ -166,6 +173,9 @@ sections:
       - label: "Best halal cafés in Singapore"
         href: "https://www.humblehalal.com/blog/best-halal-cafes-singapore"
   - h2: "Late-night halal dessert without a wasted journey"
+    image: "/blog/editorial/cms/halal-desserts-singapore-guide-6.webp"
+    imageAlt: "Three times to check tonight. Last order — Ask when the kitchen stops taking orders. Closing time — Check today’s hours for that branch. Last ride — Plan the return trip before setting off."
+    caption: "Three times to check tonight. Humble Halal original editorial diagram."
     body:
       - >-
         "Open late" is one of the fastest-changing facts in food discovery. Kitchens
@@ -213,6 +223,9 @@ sections:
       - label: "Explore all halal food near you"
         href: "https://www.humblehalal.com/blog/halal-food-near-me-singapore"
   - h2: "A 10-minute halal dessert plan"
+    image: "/blog/editorial/cms/halal-desserts-singapore-guide-8.webp"
+    imageAlt: "Plan a dessert stop. Pick the area — Choose dine-in or takeaway nearby. Check the outlet — Confirm the unit, halal status and last order. Save a fallback — Keep a second suitable option in the same area."
+    caption: "Plan a dessert stop. Humble Halal original editorial diagram."
     body:
       - >-
         First, pick one area that fits the rest of your evening. Second, choose the

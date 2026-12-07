@@ -18,8 +18,9 @@ tags:
   - Halal pho
   - Banh mi
   - Singapore restaurants
-image: "/blog/halal-vietnamese-food-singapore.webp"
-imageAlt: "A halal Vietnamese spread with pho, banh mi, spring rolls, herbs and iced coffee"
+image: "/blog/editorial/cms/halal-vietnamese-food-singapore-0.webp"
+imageAlt: "Noodles lifted from a bowl of pho beside a window."
+imageCredit: "Rice noodles, broth and fresh garnishes are the starting point for an order of pho. Photo by Andy Li, CC0. Resized for publication. Source https://commons.wikimedia.org/?curid=130299426 Licence http://creativecommons.org/publicdomain/zero/1.0/deed.en/"
 sections:
   - h2: "Where to find halal Vietnamese food in Singapore"
     body:
@@ -50,6 +51,9 @@ sections:
       - label: "Browse halal food near you"
         href: "https://www.humblehalal.com/blog/halal-food-near-me-singapore"
   - h2: "What to order first: pho, banh mi and spring rolls"
+    image: "/blog/editorial/cms/halal-vietnamese-food-singapore-2.webp"
+    imageAlt: "Fresh rice-paper rolls served with a dipping sauce."
+    caption: "Translucent rice-paper wrappers let you see some of the filling. Ask about the accompanying dip separately. Photo by Ser Amantio di Nicolao, CC BY-SA 4.0. Resized for publication. Source https://commons.wikimedia.org/?curid=149678663 Licence https://creativecommons.org/licenses/by-sa/4.0/"
     body:
       - >-
         Pho is the best introduction when you want to understand the kitchen. The bowl
@@ -95,6 +99,9 @@ sections:
       - label: "View Eminami's current ordering menu"
         href: "https://ks.eminami.sg/"
   - h2: "Is Vietnamese food naturally halal?"
+    image: "/blog/editorial/cms/halal-vietnamese-food-singapore-4.webp"
+    imageAlt: "Bottles of fish sauce displayed in a shop."
+    caption: "These Lao fish sauces illustrate how fermented seasonings are sold. Ask which sauce a kitchen uses. Photo by Mx. Granger, CC0. Resized for publication. Source https://commons.wikimedia.org/?curid=87340682 Licence http://creativecommons.org/publicdomain/zero/1.0/deed.en/"
     body:
       - >-
         Vietnamese food is not automatically halal. Many recipes are built around
@@ -143,6 +150,9 @@ sections:
       - "Flan and sticky-rice desserts: check egg, dairy and gelatine"
       - "Common allergens: peanuts, shellfish, fish sauce, eggs and dairy"
   - h2: "How to plan a Vietnamese meal for different groups"
+    image: "/blog/editorial/cms/halal-vietnamese-food-singapore-6.webp"
+    imageAlt: "Vietnamese orders by table size. One diner — A noodle soup or broken-rice set. Two diners — Share rolls and try contrasting mains. A family — Offer mild broth and serve sauces separately."
+    caption: "Vietnamese orders by table size. Humble Halal original editorial diagram."
     body:
       - >-
         For a quick solo lunch, pho or a broken-rice set is complete without extra
@@ -188,6 +198,9 @@ sections:
       - "Nuong = grilled; xao = stir-fried; cuon = rolled"
       - "Translation explains a dish but does not certify it"
   - h2: "A first-timer's order at Eminami"
+    image: "/blog/editorial/cms/halal-vietnamese-food-singapore-8.webp"
+    imageAlt: "Build a first Vietnamese order. Starter — Share fresh or fried spring rolls. Main — Choose pho, spicy noodle soup or broken rice. Drink — Try iced milk coffee, coconut coffee or tea."
+    caption: "Build a first Vietnamese order. Humble Halal original editorial diagram."
     body:
       - >-
         Eminami's current menu supports a balanced first meal. Choose classic beef or
