@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { blogPostsByCategory } from "@/lib/cms-blog";
+import { allBlogPosts } from "@/lib/cms-blog";
 import { allCategories, getCategory } from "@/lib/blog-categories";
 import { pageMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbJsonLd, blogCollectionJsonLd } from "@/components/seo/json-ld";
@@ -35,7 +35,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { slug } = await params;
   const cat = getCategory(slug);
   if (!cat) notFound();
-  const posts = await blogPostsByCategory(cat.slug);
+  const allPosts = await allBlogPosts();
+  const posts = allPosts.filter((post) => post.category === cat.slug);
   const adBreaks = listingAdBreaks(posts.length, 2);
 
   return (
@@ -93,7 +94,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
           <div className="blog-section" style={{ marginTop: 8 }}>
             <h2 className="blog-hub-heading">Other topics</h2>
-            <CategoryChips activeSlug={cat.slug} />
+            <CategoryChips posts={allPosts} activeSlug={cat.slug} />
           </div>
         </div>
       </div>

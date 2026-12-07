@@ -38,10 +38,12 @@ jobs:
           DRAFT_COUNT: ${{ github.event.inputs.count || '7' }}
         run: |
           claude -p "$(cat scripts/claude-jobs/prompts/blog-schedule.md)" \
-            --allowedTools "Read" "Write" "Bash(npx tsx*)" "Bash(npm run typecheck)" \
+            --allowedTools "Read" "Write" "Bash(npx tsx*)" "Bash(npm run typecheck)" "Bash(npm run check:content)" \
             --max-turns 80 || echo "claude run finished"
       - name: Typecheck
         run: npm run typecheck
+      - name: Check content and image coverage
+        run: npm run check:content
       - name: Open PR
         uses: peter-evans/create-pull-request@v8
         with:
@@ -57,4 +59,6 @@ jobs:
             redeploys on the day. Review the content, then merge. Reschedule by editing
             the entry's `datePublished` in Keystatic.
           labels: automation, content, needs-human-review
-          add-paths: content/posts/**
+          add-paths: |
+            content/posts/**
+            public/blog/**

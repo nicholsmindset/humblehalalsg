@@ -94,7 +94,7 @@ export default async function Page() {
           {/* Category hub */}
           <div className="blog-section" style={{ marginTop: 32 }}>
             <h2 className="blog-hub-heading">Browse by topic</h2>
-            <CategoryChips />
+            <CategoryChips posts={posts} />
           </div>
 
 

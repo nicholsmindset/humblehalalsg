@@ -15,7 +15,7 @@ import { Newsletter } from "@/components/newsletter";
 import { BlogCard } from "@/components/blog/blog-card";
 import { BlogNewsletterBand } from "@/components/blog/blog-newsletter-band";
 import { PullQuote } from "@/components/blog/pull-quote";
-import { ArticleFigure } from "@/components/blog/article-figure";
+import { ArticleFigure, ImageCredit } from "@/components/blog/article-figure";
 import { AuthorBio } from "@/components/blog/author-bio";
 import { SectionDivider } from "@/components/blog/section-divider";
 import { ShareRow } from "@/components/blog/share-row";
@@ -131,8 +131,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </header>
 
         {/* Hero image */}
-        <div className="article-hero">
-          <figure>
+        <figure className="article-hero">
+          <div className="media">
             <Image
               src={p.image}
               alt={p.imageAlt}
@@ -140,11 +140,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               sizes="(max-width:1120px) 100vw, 1080px"
               priority
               unoptimized={isUnoptimizedImageSrc(p.image)}
-              style={{ objectFit: "cover" }}
             />
-          </figure>
-          {p.imageCredit && <figcaption>{p.imageCredit}</figcaption>}
-        </div>
+          </div>
+          {p.imageCredit && <figcaption><ImageCredit text={p.imageCredit} /></figcaption>}
+        </figure>
 
         {/* Reading column */}
         <article className="article-col">
@@ -179,12 +178,11 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                       ))}
                     </div>
                   )}
+                  {s.image && <ArticleFigure src={s.image} alt={s.imageAlt || s.h2} caption={s.caption} />}
                   {s.socialUrl && <BlogSocialEmbed url={s.socialUrl} label={s.socialLabel || s.h2} />}
                 </section>
 
                 {ads.breaks.includes(i) && <EditorialAd kind="article" placement={`article-section-${i + 1}`} />}
-
-                {s.image && <ArticleFigure src={s.image} alt={s.imageAlt || s.h2} caption={s.caption} />}
 
                 {i === pqIndex && p.pullQuote && <PullQuote text={p.pullQuote} by={p.pullQuoteBy} />}
 

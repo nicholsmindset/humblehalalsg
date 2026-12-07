@@ -3,13 +3,16 @@
    Server component. */
 import Link from "next/link";
 import { allCategories, type BlogCategorySlug } from "@/lib/blog-categories";
-import { categoryPostCount } from "@/lib/blog";
+import type { BlogPost } from "@/lib/blog";
 
-export function CategoryChips({ activeSlug }: { activeSlug?: BlogCategorySlug }) {
+export function CategoryChips({ posts, activeSlug }: { posts: BlogPost[]; activeSlug?: BlogCategorySlug }) {
+  const counts = new Map<BlogCategorySlug, number>();
+  for (const { category } of posts) counts.set(category, (counts.get(category) ?? 0) + 1);
+
   return (
     <nav className="blog-cat-hub" aria-label="Blog categories">
       {allCategories().map((c) => {
-        const count = categoryPostCount(c.slug);
+        const count = counts.get(c.slug) ?? 0;
         if (count === 0) return null;
         const active = c.slug === activeSlug;
         return (

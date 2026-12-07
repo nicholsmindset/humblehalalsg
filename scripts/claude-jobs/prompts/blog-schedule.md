@@ -6,7 +6,7 @@ reviews and merges your PR — you never publish and never edit `lib/blog.ts`.
 
 ## Golden rules
 1. **Never** edit `lib/blog.ts`, `lib/cms-blog.ts`, `lib/content-calendar.ts`, or any workflow.
-2. **Only** create new files under `content/posts/<slug>.yaml`. Do not modify existing entries.
+2. Create the new entry under `content/posts/<slug>.yaml` and its reviewed images under `public/blog/`. Leave existing entries untouched.
 3. Every entry you write must have `status: scheduled` and the `datePublished` from the plan.
 4. Food may be called "halal"; **non-food services are "Muslim-owned" / "Muslim-friendly", never
    "halal salon/barber/etc."** No alcohol, bar, or nightlife content.
@@ -25,20 +25,19 @@ reviews and merges your PR — you never publish and never edit `lib/blog.ts`.
 3. For each slot, write one `content/posts/<slug>.yaml` following the **exact format** below.
 4. Validate: run this to confirm every new entry parses via the real reader —
    `npx tsx --eval "import('@keystatic/core/reader').then(async m=>{const c=(await import('./keystatic.config.ts')).default;const r=m.createReader(process.cwd(),c);console.log((await r.collections.posts.all()).length)})"`
-   then `npm run typecheck`.
+   then run `npm run check:content` and `npm run typecheck`.
 
 ## Exact Keystatic YAML format (copy an existing seed file as your template)
 Use `content/posts/waktu-solat-singapore.yaml`, `halal-food-orchard-road.yaml`, or
 `mediterranean-food-singapore.yaml` as the canonical structure. Rules:
 - Top-level keys: `title, status, dek, answer, author, datePublished, dateModified, readMins,
-  category, tags, image, imageAlt, sections, faq, related` (and optional `dropcap`, `pullQuote`,
-  `pullQuoteBy`, `leadVertical`, `imageCredit`).
+  category, tags, image, imageAlt, imageCredit, sections, faq, related` (and optional `dropcap`, `pullQuote`,
+  `pullQuoteBy`, `leadVertical`).
 - `status: scheduled`. `datePublished` and `dateModified`: the slot's date, unquoted `YYYY-MM-DD`.
 - `category`: the slot's category slug (must exist in `lib/blog-categories.ts`).
 - `author: The Humble Halal Team`. `readMins`: integer.
-- `image`: a working Unsplash URL of the form
-  `https://images.unsplash.com/photo-<id>?auto=format&fit=crop&w=1200&q=70` — reuse an id already
-  used in an existing seed file (they are confirmed-loading); do not invent ids.
+- Give every article its own feature image. Use a photograph of the actual subject, an original factual diagram, or an individually art-directed ChatGPT Images illustration when it explains the subject. Prefer original, commissioned, public-domain or properly licensed work. Record creator, source and licence in `imageCredit`, and link the exact source/licence as required. Use specific `imageAlt` text.
+- Give body sections 2, 4, 6 and so on a distinct, relevant `image`, `imageAlt` and `caption`. Include creator, source and reuse basis in the caption. Check each file visually at mobile and desktop widths; raster images should be at least 1080 px wide for a feature and 720 px for a section, 360 px tall for both. Do not upscale small images, add generic filler, reuse stock-style outputs or use an illustration as evidence of a specific venue, dish served, product sold, meal test, certification or visit. For an original ChatGPT illustration, inspect the actual final image, labels and crop on desktop and mobile, reject generic or inaccurate work, and visibly credit “Original editorial illustration by Humble Halal, created with ChatGPT Images.” A private draft may remain unfinished. If you cannot verify the images and rights, leave the slot uncommitted for editorial review and report which assets are needed.
 - Use YAML block scalars (`>-`) for `answer`, all section `body` paragraphs, `bullets` that contain a
   colon, and all `faq` answers — this avoids quoting/escaping issues.
 - `sections`: 4–6 items, each `{ h2, body[], bullets[]? , links[]? }`. `links` items are

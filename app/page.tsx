@@ -3,15 +3,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { allBlogPosts } from "@/lib/cms-blog";
 import { BlogCard } from "@/components/blog/blog-card";
-import { BlogNewsletterBand } from "@/components/blog/blog-newsletter-band";
 import { isUnoptimizedImageSrc } from "@/lib/img";
 import { pageMeta } from "@/lib/seo";
 import "../styles/blog.css";
 import "../styles/editorial-home.css";
 
 export const metadata = pageMeta({
-  title: "Humble Halal — Guides & Tools for Muslims in Singapore",
-  description: "Halal food guides, Muslim life stories and practical Islamic tools for Singapore. Explore articles and get the Friday email.",
+  title: "Where to eat halal in Singapore | Humble Halal",
+  description: "Explore Singapore’s halal restaurants, neighbourhood food guides and everyday questions about Muslim life.",
   path: "/",
   absoluteTitle: true,
 });
@@ -25,18 +24,20 @@ const topics = [
 
 export default async function Page() {
   const posts = await allBlogPosts();
-  const [featured, ...latest] = posts;
+  const featured = posts.find((post) => post.slug === "halal-peranakan-food-singapore")
+    ?? posts.find((post) => post.category === "areas-malls")
+    ?? posts[0];
+  const latest = posts.filter((post) => post.slug !== featured?.slug).slice(0, 6);
 
   return (
     <div className="hh-page editorial-home">
       <section className="editorial-hero hh-wrap">
         <div className="editorial-hero-copy">
-          <span className="eyebrow">Made for Muslim life in Singapore</span>
-          <h1>Good guidance for the way you live.</h1>
-          <p>Explore halal food, understand what to check, and find practical tools for everyday life. Thoughtful guides, all in one place.</p>
+          <h1>Where to eat halal in Singapore</h1>
+          <p>Find a meal near your MRT stop, choose a dish to share and check an outlet’s halal status. Our guides also cover prayer and everyday Muslim life in Singapore.</p>
           <div className="editorial-hero-actions">
-            <Link className="btn btn-primary btn-lg" href="/blog">Read the guides</Link>
-            <Link className="btn btn-outline btn-lg" href="/tools">Explore tools</Link>
+            <Link className="btn btn-primary btn-lg" href="/blog/category/areas-malls">Browse by neighbourhood</Link>
+            <Link className="btn btn-outline btn-lg" href="/blog/category/restaurants-cafes">Where to eat</Link>
           </div>
         </div>
         {featured && (
@@ -79,7 +80,7 @@ export default async function Page() {
             <div><span className="eyebrow">Fresh reads</span><h2 id="latest-heading">Latest from Humble Halal</h2></div>
             <Link href="/blog">Browse the blog →</Link>
           </div>
-          <div className="blog-grid">{latest.slice(0, 6).map((post) => <BlogCard key={post.slug} post={post} headingLevel="h3" />)}</div>
+          <div className="blog-grid">{latest.map((post) => <BlogCard key={post.slug} post={post} headingLevel="h3" />)}</div>
         </section>
       )}
 
@@ -101,8 +102,6 @@ export default async function Page() {
           </div>
         </div>
       </section>
-
-      <div className="editorial-section hh-wrap"><BlogNewsletterBand source="home" cta="Get the Friday email" /></div>
     </div>
   );
 }

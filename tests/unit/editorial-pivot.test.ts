@@ -16,6 +16,14 @@ describe("editorial site transition", () => {
       .toBe("https://www.humblehalal.com/blog/category/halal-basics");
   });
 
+  it("only displays an update date for a revision after publication", () => {
+    const post = { ...allPosts()[0], datePublished: "2026-09-08" };
+    for (const dateModified of [undefined, "2026-08-30", "2026-09-08"]) {
+      expect(currentEditorialPost({ ...post, dateModified }).dateModified).toBeUndefined();
+    }
+    expect(currentEditorialPost({ ...post, dateModified: "2026-09-09" }).dateModified).toBe("2026-09-09");
+  });
+
   it("removes obsolete directory claims and listing links from an older guide", () => {
     const original = allPosts().find((post) => post.slug === "best-halal-cafes-singapore");
     expect(original).toBeDefined();

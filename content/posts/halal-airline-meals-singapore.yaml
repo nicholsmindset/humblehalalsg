@@ -15,9 +15,9 @@ tags:
 - Muslim travel
 - Special meals
 - Singapore
-image: /blog/hh-airline-meal-feature.webp
-imageAlt: Illustrated meal tray beside an airplane window
-imageCredit: AI-generated editorial illustration; not a photograph of a verified venue, product or certification.
+image: "/blog/editorial/cms/halal-airline-meals-singapore-0.webp"
+imageAlt: "A meal tray served on a Singapore Airlines flight from Tokyo to Singapore."
+imageCredit: "The photographer identified this tray as a Muslim meal on a Tokyo–Singapore flight. Menus and catering arrangements vary by flight. Photo by Rudy Herman, CC BY 2.0. Resized for publication. Source https://commons.wikimedia.org/?curid=11988889 Licence https://creativecommons.org/licenses/by/2.0/"
 sections:
 - h2: Identify the airline operating each flight
   body:
@@ -27,10 +27,10 @@ sections:
   - A travel agent can help place a request, but you should still review the reservation and contact the operating
     airline if it is not visible. A single successful request on the outbound journey does not establish what will
     be served on a separate return leg.
-  image: /blog/hh-flight-planning-inline.webp
-  imageAlt: Illustrated flight planning with passport, laptop and model aeroplane
-  caption: AI-generated editorial illustration; not evidence of certification or current conditions.
 - h2: Understand what a Muslim meal request means
+  image: "/blog/editorial/cms/halal-airline-meals-singapore-2.webp"
+  imageAlt: "A rice meal, bread and side dishes on an airline tray."
+  caption: "An economy-class lunch on a China Airlines Vienna–Taipei flight illustrates how several separately packed items make up a tray. Its appearance alone cannot identify a special-meal request. Photo by Simply Aviation, CC BY 2.0. Resized for publication. Source https://commons.wikimedia.org/?curid=142560971 Licence https://creativecommons.org/licenses/by/2.0/"
   body:
   - Many airlines use the meal code MOML for a Muslim meal. Singapore Airlines says its Muslim meals on flights
     departing Singapore are prepared in a halal-certified kitchen using ingredients from halal-certified suppliers.
@@ -50,6 +50,9 @@ sections:
     can help you discuss a discrepancy at check-in, but it cannot guarantee what is loaded. Recheck after a flight
     change, cancellation, aircraft change or reissue because requests can need reconfirmation.
 - h2: When halal and another dietary need overlap
+  image: "/blog/editorial/cms/halal-airline-meals-singapore-4.webp"
+  imageAlt: "One passenger, two requests. Muslim meal — Confirm the meal request for the specific flight. Food allergy — Ask the operating airline separately about ingredients and cross-contact."
+  caption: "One passenger, two requests. Humble Halal original editorial diagram."
   body:
   - A Muslim meal is not necessarily vegetarian, dairy-free, gluten-free or free from a specific allergen. Airline
     systems may not offer a single combined meal for every combination. Tell the operating airline about all requirements
@@ -68,6 +71,9 @@ sections:
     ask about the exact item and decide based on the evidence available. A backup snack is useful because onboard
     choice may be limited, especially during disruption.
 - h2: Pack a practical backup
+  image: "/blog/editorial/cms/halal-airline-meals-singapore-6.webp"
+  imageAlt: "An individually packed nut snack on an aircraft tray."
+  caption: "A sealed snack portion illustrates the packaging to check for ingredients and import restrictions. Photo by TravelingOtter, CC BY 2.0. Resized for publication. Source https://commons.wikimedia.org/?curid=28474053 Licence https://creativecommons.org/licenses/by/2.0/"
   body:
   - 'Choose shelf-stable, sealed items whose exact ingredients and certification you have checked: for example,
     a suitable snack bar, crackers or other packaged food. Pack more than one type if you have a long connection
@@ -76,9 +82,6 @@ sections:
   - Airport security, airline cabin policies and destination biosecurity or customs restrictions can limit liquids
     and certain foods. Check the departure, transit and arrival authorities and your airline for your actual itinerary
     before packing. Do not assume that food permitted on one leg can be carried through the next border.
-  image: /blog/halal-snacks-singapore.webp
-  imageAlt: A selection of sweet and savoury snack foods
-  caption: AI-generated editorial illustration; not evidence of certification or current conditions.
 - h2: A sample three-leg itinerary
   body:
   - 'Suppose a family flies Singapore to City A on Airline 1, connects to City B on Airline 2, and returns to Singapore
@@ -89,6 +92,9 @@ sections:
     policy does not automatically apply to the second. This scenario is illustrative and does not assert any carrier’s
     route-specific service.
 - h2: Before you leave home
+  image: "/blog/editorial/cms/halal-airline-meals-singapore-8.webp"
+  imageAlt: "Follow the meal across a journey. At booking — Confirm the meal for each passenger and each flight. At the airport — Reconfirm with the operating carrier. On board — Match the meal label to the request."
+  caption: "Follow the meal across a journey. Humble Halal original editorial diagram."
   body:
   - Open the itinerary and list each operating carrier. Confirm the meal selection for every segment and passenger.
     Check the airline’s current special-meal details and any allergen limitations. Prepare permitted backup food

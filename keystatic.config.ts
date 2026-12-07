@@ -98,13 +98,13 @@ export default config({
         }),
         imageUpload: fields.image({
           label: "Hero image (upload)",
-          description: "Upload the hero image. Takes priority over the URL below; if neither is set, a branded card is used.",
+          description: "Upload a rights-cleared photograph or an original explanatory visual. Label reviewed ChatGPT Images work as an illustration. Preview its desktop and mobile crops. A raster feature should be at least 1080 px wide.",
           directory: "public/blog",
           publicPath: "/blog/",
         }),
         image: fields.text({ label: "Hero image URL or /public path (used only if no upload above)" }),
-        imageAlt: fields.text({ label: "Hero image alt text", ...required }),
-        imageCredit: fields.text({ label: "Image credit" }),
+        imageAlt: fields.text({ label: "Hero image alt text", description: "Required when publishing or scheduling the article." }),
+        imageCredit: fields.text({ label: "Feature image credit", description: "Credit the creator and source, state the licence or permission, and link to the original in the article where required." }),
         sections: fields.array(
           fields.object({
             h2: fields.text({ label: "Heading", ...required }),
@@ -123,13 +123,13 @@ export default config({
             socialLabel: fields.text({ label: "Social video caption" }),
             imageUpload: fields.image({
               label: "Section image (upload)",
-              description: "Upload a section image. Takes priority over the URL below.",
+              description: "Add a distinct, relevant visual to body sections 2, 4, 6 and so on. Use a photograph, an accurate diagram or a clearly credited original illustration. Raster images should be at least 720 px wide.",
               directory: "public/blog",
               publicPath: "/blog/",
             }),
             image: fields.text({ label: "Section image URL or /public path (used only if no upload above)" }),
             imageAlt: fields.text({ label: "Section image alt text" }),
-            caption: fields.text({ label: "Section image caption" }),
+            caption: fields.text({ label: "Section image caption", description: "Explain what the reader is seeing and credit its creator and source, including the licence or permission." }),
           }),
           { label: "Article sections", itemLabel: (props) => props.fields.h2.value || "Section" },
         ),

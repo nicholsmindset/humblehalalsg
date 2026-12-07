@@ -17,8 +17,9 @@ tags:
   - Office snacks
   - School snacks
   - Snack delivery
-image: "/blog/halal-snacks-singapore.webp"
-imageAlt: "A colourful spread of halal Singapore snacks, pretzels, cookies and savoury bites"
+image: "/blog/editorial/cms/halal-snacks-singapore-0.webp"
+imageAlt: "Golden curry puffs served on a small plate."
+imageCredit: "Pastry layers surround the savoury centre of these curry puffs. Photo by Upendra Kanda, CC BY 2.0. Resized for publication. Source https://commons.wikimedia.org/?curid=46780950 Licence https://creativecommons.org/licenses/by/2.0/"
 sections:
   - h2: "What counts as a useful halal snack in Singapore"
     body:
@@ -42,6 +43,9 @@ sections:
       - "Individually packed: offices, schools and events"
       - "Gift-ready: clear status, expiry and allergen information"
   - h2: "Where to buy fresh halal snacks"
+    image: "/blog/editorial/cms/halal-snacks-singapore-2.webp"
+    imageAlt: "Trays of kuih with a handwritten sign at Gadong Night Market."
+    caption: "Fresh kuih on display in Brunei’s Gadong Night Market. For local takeaway, ask the Singapore stall about same-day storage. Photo by Pangalau, CC BY-SA 4.0. Resized for publication. Source https://commons.wikimedia.org/?curid=153565875 Licence https://creativecommons.org/licenses/by-sa/4.0/"
     body:
       - >-
         Auntie Anne's Singapore describes its pretzels as halal-certified and offers
@@ -91,6 +95,9 @@ sections:
       - label: "Humble Halal ingredient checker"
         href: "https://www.humblehalal.com/tools/ingredient-checker"
   - h2: "Halal office snacks and meeting orders"
+    image: "/blog/editorial/cms/halal-snacks-singapore-4.webp"
+    imageAlt: "Match snacks to the meeting. Short meeting — One substantial snack per person, plus a small buffer. Half-day workshop — Combine savoury food, sweet food, fruit and drinks."
+    caption: "Match snacks to the meeting. Humble Halal original editorial diagram."
     body:
       - >-
         For a short meeting, plan one substantial snack per person plus a modest buffer.
@@ -129,6 +136,9 @@ sections:
       - "Avoid known class restrictions and choking hazards"
       - "Choose easy distribution over elaborate presentation"
   - h2: "Singapore snacks for travel and gifts"
+    image: "/blog/editorial/cms/halal-snacks-singapore-6.webp"
+    imageAlt: "Pineapple tarts arranged on a small plate."
+    caption: "Pineapple tarts show why a gift box needs enough room to protect delicate pastry. Photo by Choo Yut Shing from Singapore, Singapore, CC BY 2.0. Resized for publication. Source https://commons.wikimedia.org/?curid=145825721 Licence https://creativecommons.org/licenses/by/2.0/"
     body:
       - >-
         Shelf-stable local flavours make practical gifts: pandan, gula melaka, salted
@@ -167,6 +177,9 @@ sections:
       - "Final delivered cost, not headline item price"
       - "Small buffer instead of uncontrolled surplus"
   - h2: "Ingredients and allergens that deserve a second look"
+    image: "/blog/editorial/cms/halal-snacks-singapore-8.webp"
+    imageAlt: "Two checks on one snack pack. Ingredient sources — Check gelatine, flavourings and the exact product’s certification. Allergen information — Read the declaration and keep the pack for guests."
+    caption: "Two checks on one snack pack. Humble Halal original editorial diagram."
     body:
       - >-
         Gelatine can appear in gummies and marshmallows. Cheese powders and meat

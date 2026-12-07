@@ -42,7 +42,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {!isChromeless && <BottomNav />}
       {!isChromeless && !isMapFull && <Footer />}
       <Toast msg={toastMsg} />
-      {state.hydrated && state.prefs.onboarded && !isChromeless && <NewsletterPopup />}
+      {state.hydrated && state.prefs.onboarded && pathname !== "/" && !isChromeless && <NewsletterPopup />}
       <HHTweaks />
     </div>
   );

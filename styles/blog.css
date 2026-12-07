@@ -38,8 +38,8 @@
 
 /* Hero image */
 .article-hero { max-width: var(--content); margin: 36px auto 0; padding: 0 24px; }
-.article-hero figure { margin: 0; position: relative; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 21/9; background: var(--cream-200); box-shadow: var(--sh-md); }
-.article-hero figure > span, .article-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.article-hero .media { margin: 0; position: relative; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 16/9; background: var(--cream-200); box-shadow: var(--sh-md); }
+.article-hero .media > span, .article-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .article-hero figcaption { font-family: var(--sans); font-size: .82rem; color: var(--ink-faint); margin-top: 9px; text-align: right; }
 
 /* Reading column */
@@ -73,8 +73,8 @@
 
 /* In-body figure — breaks wider than the reading column (centered on viewport) */
 .article-fig { width: min(960px, 100vw - 40px); margin: 48px 0; margin-left: 50%; transform: translateX(-50%); }
-.article-fig .media { position: relative; aspect-ratio: 16/9; border-radius: var(--r-md); overflow: hidden; background: var(--cream-200); }
-.article-fig .media img, .article-fig .media > span { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.article-fig .media { display: block; position: relative; aspect-ratio: 16/9; border-radius: var(--r-md); overflow: hidden; background: var(--cream-200); }
+.article-fig .media img, .article-fig .media > span { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .article-fig figcaption { font-family: var(--sans); font-size: .82rem; color: var(--ink-faint); margin-top: 9px; padding: 0 4px; }
 
 /* Girih divider */
@@ -177,7 +177,7 @@
 @media (max-width: 760px) {
   .article-head { padding-top: 30px; }
   .article-hero { margin-top: 24px; padding: 0 16px; }
-  .article-hero figure { aspect-ratio: 4/3; border-radius: var(--r-md); }
+  .article-hero .media { aspect-ratio: 16/9; border-radius: var(--r-md); }
   .article-col { padding-left: 18px; padding-right: 18px; }
   .article-body { font-size: 1.06rem; line-height: 1.7; }
   .article-body .has-dropcap::first-letter { font-size: 3em; }

@@ -59,6 +59,11 @@ const cspReportOnly = [
 
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1"],
+  // During ISR the Keystatic reader loads post files from the deployment.
+  outputFileTracingIncludes: {
+    "/blog/feed.xml": ["./content/posts/*.yaml"],
+    "/sitemap/*": ["./content/posts/*.yaml"],
+  },
   // Pin the workspace root to this project (a stray parent lockfile otherwise
   // makes Next infer the wrong root).
   turbopack: {

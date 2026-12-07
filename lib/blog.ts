@@ -2,6 +2,7 @@
    server HTML with BlogPosting + FAQPage schema. Each post leads with an
    answer-first TL;DR (AI-Overview unit) and links into the directory. */
 
+import { legacyEditorialImages } from "./legacy-editorial-images";
 import { type BlogCategorySlug } from "./blog-categories";
 
 export interface BlogSection {
@@ -1087,55 +1088,69 @@ const rawPosts: RawPost[] = [
   },
   {
     slug: "halal-food-jewel-changi-airport",
-    title: "Halal Food at Jewel Changi Airport",
-    dek: "Where to find halal food at Jewel Changi Airport and across the terminals — certified and Muslim-friendly options, plus prayer rooms and travel tips.",
+    title: "Halal Food at Jewel Changi Airport: Where to Eat Before Immigration",
+    dek: "Find three MUIS-certified Jewel restaurants by floor and unit, with options for an early breakfast, a family meal or a late arrival.",
     answer:
-      "Jewel Changi Airport and the four terminals have plenty of halal and Muslim-friendly food — local hawker-style stalls, fast-food chains, cafés and international restaurants. Because certification is outlet-specific, look for the MUIS certificate at each outlet, confirm it on the MUIS HalalSG register, or check the halal-confidence score on Humble Halal before you go.",
+      "At Jewel Changi Airport, try A&W at #B2-209 for breakfast or a late burger, Poulet Bijou at #01-227 for roast chicken, or Tambuah Mas at #03-225/226 for Indonesian food. We matched each restaurant and unit to the MUIS register on 6 December 2026. All three are in Jewel’s public area.",
     datePublished: "2026-06-01",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-06",
     author: AUTHOR,
-    readMins: 7,
+    readMins: 3,
     tags: ["Malls", "Jewel", "Food guides", "Changi"],
     sections: [
-      { h2: "Eating halal at Jewel and the Changi terminals",
-        body: ["Jewel sits between the terminals, wrapped around the Rain Vortex, and its dining floors are some of the busiest in Singapore. It is also genuinely easy to eat halal here — the food halls, casual chains and sit-down restaurants include a good spread of certified and Muslim-friendly choices.",
-               "Getting there is simple: the Changi Airport MRT station and the Jewel link bridges connect the terminals, so you can graze at Jewel before check-in or on a layover. Just remember the split between landside (public) areas anyone can visit and the transit zone past immigration — once you are airside, you are limited to that terminal’s outlets, so plan your meal around where you actually are."] },
-      { h2: "What to eat, by type",
-        body: ["The halal options at Jewel and the terminals fall into a few broad buckets. Knowing the type helps you set expectations on price and how to verify — a certified local stall is a different proposition from an international chain that certifies branch by branch."],
-        bullets: ["Local hawker-style — nasi lemak, chicken rice, laksa and Malay economy rice at the food halls",
-                  "Fast-food & quick chains — burgers, fried chicken and rice bowls, often certified at some branches only",
-                  "Cafés & bakeries — coffee, cakes and light bites where you should still check the certificate",
-                  "International & sit-down — Middle Eastern, Japanese, Korean and Western, verified outlet by outlet"] },
-      { h2: "Certified vs pork-free at the airport",
-        body: ["The single most useful habit at any airport mall is to separate MUIS-certified from merely pork-free. A “no pork, no lard” sign is self-declared — it tells you two ingredients are absent, not that the whole kitchen, supply chain and utensils are certified. Certification is also outlet-specific: a chain can be certified at one location and not at another, so the brand name alone is never proof.",
-               "Certified is the only official verification in Singapore. Where an outlet is not certified but is Muslim-owned or admin-verified, that still carries weight — it simply sits lower than certified on the halal-confidence score, and the choice is yours."],
-        bullets: ["Look for the physical MUIS certificate displayed at the specific outlet",
-                  "Treat “pork-free” and “Muslim-friendly” as helpful signals, not certification",
-                  "Verify chains outlet-by-outlet — one branch being certified does not cover the airport branch",
-                  "Check the halal-confidence score (0–100) on Humble Halal before you commit"] },
-      { h2: "Prayer rooms across the terminals",
-        body: ["Changi Airport makes prayer straightforward: each terminal has dedicated Muslim prayer rooms, so you can pray comfortably before a flight or during a layover. They are signposted within the terminals, and the transit areas have their own facilities for passengers who have already cleared immigration.",
-               "If you are meeting family landside at Jewel, it is worth checking the terminal directory on arrival so you know the nearest room — handy when you are timing prayer around boarding or a meal."] },
-      { h2: "For travellers and families",
-        body: ["Airport eating is usually against the clock, and a little planning removes the stress — especially with children, an early flight or a tight connection."],
-        bullets: ["Before a flight — shortlist a certified outlet near your gate or terminal in advance",
-                  "Families — food halls suit fussy eaters and give everyone a certified choice in one spot",
-                  "Layovers — stay landside at Jewel for the widest halal spread, airside for speed",
-                  "Suhoor or odd hours — check the “Open now” filter, as airport trading hours vary by outlet"] },
-      { h2: "Plan it with Humble Halal",
-        body: ["Rather than wander the dining floors hoping for a certificate, plan before you arrive. Browse the halal directory on Humble Halal, filter by the Jewel and Changi area, and open the map to see what is near your terminal. Sort by halal-confidence score to lead with certified outlets, use the “Open now” filter for early or late flights, and check the “Is it halal?” brand checker if you are unsure about a particular chain — so your first meal of the trip is one you can trust."] },
+      {
+        h2: "Three MUIS-certified restaurants at Jewel",
+        body: ["The address for all three is 78 Airport Boulevard, Singapore 819666. Search 819666 in the MUIS directory and match the restaurant name and unit. The directory listed each as an Eating Establishment under the Restaurant scheme category when we checked on 6 December 2026."],
+        bullets: [
+          "Basement 2, #B2-209 — A&W. Burgers, curly fries and waffles are available here. Of these three, it opens earliest and closes latest. Jewel lists 8am to midnight Sunday to Thursday and 8am to 1am Friday and Saturday. MUIS record EERN21110013210.",
+          "Level 1, #01-227 — Poulet Bijou. A French-style bistro specialising in roast chicken with a choice of sauces. It is on the same floor as the Terminal 1 arrivals connection, a useful meeting point for a sit-down meal. Jewel lists 10am to 10pm daily. MUIS record EERT20220000431.",
+          "Level 3, #03-225/226 — Tambuah Mas Indonesian Restaurant. For a family gathering, this restaurant takes reservations and serves food from Padang, Sulawesi and Java. Jewel lists 10am to 10pm daily. MUIS record EERT20250000509.",
+        ],
+        links: [
+          { label: "Search the MUIS register", href: "https://halal.muis.gov.sg/halal/establishments" },
+          { label: "A&W hours and location", href: "https://www.jewelchangiairport.com/en/dine/a-w.html" },
+          { label: "Poulet Bijou hours and location", href: "https://www.jewelchangiairport.com/en/dine/poulet-bijou.html" },
+          { label: "Tambuah Mas hours and reservations", href: "https://www.jewelchangiairport.com/en/dine/tambuah-mas-indonesian-restaurant.html" },
+        ],
+      },
+      {
+        h2: "Getting to your table from the airport",
+        image: "/blog/editorial/places/changi-skytrain.webp",
+        imageAlt: "Skytrain platform at Changi Airport with glazed doors on either side",
+        caption: "The Skytrain passes through Jewel without a station in the mall. Use a public-side connection to reach the dining levels. Photographed 2025. Photo: LN9267 · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/171783571 · https://creativecommons.org/licenses/by-sa/4.0/",
+        body: ["If someone is landing at Terminal 1, meet on Level 1. Jewel connects directly to the public arrivals hall there. From the public departure halls at Terminals 2 and 3, follow the Level 2 link bridges. Jewel estimates a five- to ten-minute walk from either hall, before the walk to your table. From Terminal 4, use the public shuttle and check the current route for your arrival time.",
+               "If you are already in transit, visiting Jewel means clearing arrival immigration to enter Singapore. The Skytrain passes through the building without stopping there. For a short connection, leave time for your onward flight and choose a place you can reach on the correct side of immigration."],
+        links: [
+          { label: "Jewel directions from each terminal", href: "https://www.jewelchangiairport.com/en/getting-to-jewel.html" },
+          { label: "Changi transfer information", href: "https://www.changiairport.com/en/at-changi/transport-and-directions/transferring-between-terminals-jewel.html" },
+        ],
+      },
+      {
+        h2: "Eating early, ordering late and checking a food stall",
+        body: ["An early arrival can mean reaching Jewel before breakfast service. Of the three restaurants above, the first is scheduled to open at 8am. If you arrive near closing, use the outlet link for its latest hours and ask about last orders before making the trip from another terminal.",
+               "For a meal from a food court, look up the individual stall name and number. A record for another counter in the same food court or a different branch of a chain cannot confirm the stall where you are ordering."],
+        links: [{ label: "How to check a MUIS halal certificate", href: "/blog/how-to-check-muis-halal-certification" }],
+      },
+      {
+        h2: "Planning a prayer stop",
+        image: "/blog/editorial/places/changi-departures.webp",
+        imageAlt: "Check-in counters in the public departure hall of Changi Airport Terminal 4",
+        caption: "Terminal 4’s prayer room is beyond departure immigration. The public check-in hall is on the other side. Photographed 2019. Photo: JuneAugust · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/77571140 · https://creativecommons.org/licenses/by-sa/4.0/",
+        body: ["Jewel says there is no prayer room inside the mall. Changi Airport lists prayer rooms in the transit areas of Terminals 1, 2, 3 and 4. If you are meeting someone in Jewel without flying, those transit facilities are beyond immigration. Departing travellers can use the airport’s directory to find the room nearest their onward route."],
+        links: [
+          { label: "Jewel visitor FAQs", href: "https://www.jewelchangiairport.com/en/faqs.html" },
+          { label: "Changi prayer room locations", href: "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/prayer-rooms-at-changi-airport-tranquil-spaces-for-reflection.html" },
+        ],
+      },
     ],
     faq: [
-      { q: "Is there halal food at Jewel Changi Airport?", a: "Yes — Jewel and the terminals have several halal and Muslim-friendly outlets, from local hawker-style stalls to chains and sit-down restaurants. Certification is outlet-specific, so look for the MUIS certificate at each outlet and confirm it on the MUIS HalalSG register." },
-      { q: "Which outlets at Changi Airport are halal-certified?", a: "Certification is outlet-specific and can change over time. Check the displayed MUIS certificate at the specific outlet, or search that outlet on the MUIS HalalSG register. On Humble Halal you can sort by halal-confidence score to lead with certified options." },
-      { q: "Is there halal food in the transit area past immigration?", a: "Yes, each terminal’s transit zone has its own outlets, but once you are airside you can only use that terminal’s options. For the widest halal spread, eat landside at Jewel before you clear immigration." },
-      { q: "Are there prayer rooms at Changi Airport?", a: "Yes — each terminal has dedicated Muslim prayer rooms, both landside and in the transit areas. They are signposted within the terminals, so check the terminal directory on arrival for the nearest one." },
-      { q: "Is a “pork-free” outlet at the airport the same as halal?", a: "No. “Pork-free” or “no pork, no lard” is self-declared and only means those ingredients are absent. It is not MUIS certification, which verifies the whole kitchen and supply chain. Always confirm the specific outlet on MUIS HalalSG." },
+      { q: "Where can I eat halal at Jewel Changi Airport?", a: "Three MUIS-certified options checked on 6 December 2026 are A&W at #B2-209, Poulet Bijou at #01-227 and Tambuah Mas at #03-225/226. Enter postal code 819666 in the MUIS directory to check the current record for the unit." },
+      { q: "Which of these restaurants opens for breakfast?", a: "Jewel lists A&W at #B2-209 from 8am daily. Poulet Bijou and Tambuah Mas are listed from 10am. Check the restaurant’s current opening hours before travelling to Jewel." },
+      { q: "Can I eat at Jewel while transiting through Changi?", a: "Jewel is in the public area. A transit passenger must clear arrival immigration to visit. Check that you can enter Singapore and allow time to return for the onward flight." },
+      { q: "Is there a prayer room in Jewel?", a: "Jewel’s visitor FAQ says there is no prayer room in the mall. Changi’s airport directory lists prayer rooms in the transit areas of all four terminals." },
     ],
-    related: ["halal-food-bugis-arab-street", "best-halal-restaurants-singapore-2026"],
+    related: ["how-to-check-muis-halal-certification", "best-halal-breakfast-singapore"],
     dropcap: true,
-    pullQuote: "“At an airport the brand name is never proof — certification is outlet-specific, so check the certificate at that door.”",
-    pullQuoteBy: "The Humble Halal Team",
   },
   {
     slug: "is-it-halal-how-to-tell-singapore",
@@ -2290,7 +2305,7 @@ const META: Record<string, BlogMeta> = {
   "halal-steak-singapore": { category: "cuisines", image: "/blog/halal-steak-singapore.webp", imageAlt: "Grilled halal steak sliced to show a medium centre at a Singapore steakhouse" },
   "halal-cakes-bakeries-singapore": { category: "cuisines", image: "/blog/halal-cakes-bakeries-singapore.webp", imageAlt: "Display of halal celebration cakes, macarons and pastries at a Singapore bakery", leadVertical: "catering" },
   "halal-dim-sum-singapore": { category: "cuisines", image: "/blog/halal-dim-sum-singapore.webp", imageAlt: "Bamboo steamers of halal dim sum — har gow, siew mai and buns — with tea in Singapore" },
-  "halal-food-jewel-changi-airport": { category: "areas-malls", image: "/blog/halal-food-jewel-changi-airport.webp", imageAlt: "Halal local dishes served in front of the Rain Vortex waterfall at Jewel Changi Airport" },
+  "halal-food-jewel-changi-airport": { category: "areas-malls", image: "/blog/editorial/places/jewel-exterior.webp", imageAlt: "The glass dome of Jewel beside Changi Airport’s control tower", imageCredit: "Photographed 2019. Photo: RectorRocks · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/89406454 · https://creativecommons.org/licenses/by-sa/4.0/" },
   "halal-food-bugis-arab-street": { category: "areas-malls", image: "/blog/halal-food-bugis-arab-street.webp", imageAlt: "Halal street-food spread with Sultan Mosque and Kampong Glam shophouses behind in Singapore" },
   "halal-catering-singapore-guide": { category: "seasonal-events", image: "/blog/halal-catering-singapore-guide.webp", imageAlt: "Halal catering buffet with chafing dishes and satay set up at a Singapore event", leadVertical: "catering" },
   "ramadan-singapore-2026-guide": { category: "seasonal-events", image: "/blog/ramadan-singapore-2026-guide.webp", imageAlt: "Iftar spread of dates, soup, rice and grilled chicken at sunset in a Singapore home" },
@@ -2308,10 +2323,28 @@ const META: Record<string, BlogMeta> = {
   "aqiqah-singapore-guide": { category: "muslim-services", image: "/blog/aqiqah-singapore-guide.webp", imageAlt: "Baby booties, folded blanket, wooden lamb, dates and blank invitation for an aqiqah" },
 };
 
+function editorialCredit(text: string, source: { sourceUrl?: string; licenseUrl?: string }) {
+  return [text, ...[source.sourceUrl, source.licenseUrl].filter((url) => url && !text.includes(url))].join(" ");
+}
+
 const builtPosts: BlogPost[] = rawPosts.map((p) => {
   const m = META[p.slug];
   if (!m) throw new Error(`blog: missing category/image meta for "${p.slug}" — add it to META in lib/blog.ts`);
-  return { ...p, ...m };
+  const visuals = legacyEditorialImages[p.slug];
+  if (!visuals) return { ...p, ...m };
+  return {
+    ...p, ...m,
+    image: visuals.hero.image,
+    imageAlt: visuals.hero.imageAlt,
+    imageCredit: editorialCredit(visuals.hero.imageCredit, visuals.hero),
+    sections: p.sections.map((section, index) => {
+      const visual = visuals.sections[index + 1];
+      return visual ? {
+        ...section, image: visual.image, imageAlt: visual.imageAlt,
+        caption: editorialCredit(visual.caption, visual),
+      } : section;
+    }),
+  };
 });
 
 // Only these slugs render publicly. Adding a slug here publishes that post; any

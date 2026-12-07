@@ -4,11 +4,13 @@
    slug that doesn't exist (legacy lib/blog.ts + CMS + scheduled plan). Run:
      npx tsx scripts/check-blog-content.mts
    Keeps AI-drafted or hand-edited entries from merging broken. */
+import { readFile } from "node:fs/promises";
+import { checkBlogImages } from "./check-blog-images";
 import { createReader } from "@keystatic/core/reader";
 import cfgMod from "../keystatic.config";
 import { BLOG_CATEGORIES } from "../lib/blog-categories";
 import { allPosts as legacyPosts } from "../lib/blog";
-import { postSchedule } from "../lib/content-calendar";
+import { postSchedule, isPostLive } from "../lib/content-calendar";
 
 // tsx double-wraps the default export; unwrap without `any`.
 const cfg = ((cfgMod as { default?: unknown }).default ?? cfgMod) as Parameters<typeof createReader>[1];
@@ -24,7 +26,7 @@ type PostEntry = {
   entry: {
     title: string; status: string; dek: string; answer: string; author: string;
     datePublished: string; category: string; image: string; imageUpload: string | null; imageAlt: string;
-    sections: { links: { href: string }[] }[]; faq: unknown[]; related: string[];
+    imageCredit: string; sections: { h2: string; image: string; imageUpload: string | null; imageAlt: string; caption: string; links: { href: string }[] }[]; faq: unknown[]; related: string[];
   };
 };
 const cms = (await reader.collections.posts.all()) as unknown as PostEntry[];
@@ -48,9 +50,6 @@ for (const { slug, entry } of cms) {
     ["author", entry.author],
     ["datePublished", entry.datePublished],
     ["category", entry.category],
-    // Hero image is satisfied by EITHER an uploaded image or the URL/path field.
-    ["image", entry.image || entry.imageUpload],
-    ["imageAlt", entry.imageAlt],
   ];
   for (const [k, v] of req) if (!v) errors.push(`${where}: missing required field "${k}"`);
 
@@ -82,9 +81,22 @@ for (const { slug, entry } of cms) {
   }
 }
 
+// Published CMS entries supersede matching legacy entries. A future scheduled
+// replacement needs its own preflight while the original remains on the site.
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Singapore" }).format(new Date());
+const liveCmsSlugs = new Set(cms.filter(({ entry }) => isPostLive(entry.status, entry.datePublished, today)).map(({ slug }) => slug));
+const imagePosts = [
+  ...legacyPosts().filter((p) => p.category !== "muslim-travel" && !liveCmsSlugs.has(p.slug)),
+  ...cms.filter(({ entry }) => entry.category !== "muslim-travel" && ["published", "scheduled"].includes(entry.status))
+    .map(({ slug, entry }) => ({ slug, ...entry })),
+];
+const manifest: { url: string; editorialStatus?: string }[] = JSON.parse(await readFile("content/blog-image-manifest.json", "utf8"));
+const retiredUrls = new Set(manifest.filter((asset) => asset.editorialStatus === "retired").map((asset) => asset.url));
+errors.push(...await checkBlogImages(imagePosts, retiredUrls));
+
 if (errors.length) {
   console.error(`\n✗ blog content check failed (${errors.length}):`);
   for (const e of errors) console.error("  - " + e);
   process.exit(1);
 }
-console.log(`✓ blog content check passed — ${cms.length} CMS entries, ${knownSlugs.size} known slugs.`);
+console.log(`✓ blog content check passed — ${cms.length} CMS entries, ${imagePosts.length} article image sets, ${knownSlugs.size} known slugs.`);

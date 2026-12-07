@@ -17,8 +17,9 @@ tags:
   - Halal butcher
   - Meat delivery
   - Singapore groceries
-image: "/blog/halal-meat-singapore-guide.webp"
-imageAlt: "Halal beef and lamb cuts neatly arranged by a Singapore butcher with herbs and labels"
+image: "/blog/editorial/cms/halal-meat-singapore-guide-0.webp"
+imageAlt: "A meat counter at Bolton Market in England."
+imageCredit: "A butcher’s counter at Bolton Market, England. For a Singapore order, check the local supplier and premises. Photo by Rathfelder, CC0. Resized for publication. Source https://commons.wikimedia.org/?curid=173068761 Licence http://creativecommons.org/publicdomain/zero/1.0/deed.en/"
 sections:
   - h2: "Where to buy halal meat in Singapore"
     body:
@@ -53,6 +54,9 @@ sections:
       - label: "The Meat Club halal collection"
         href: "https://themeatclub.com.sg/pages/halal-collection"
   - h2: "How to verify halal meat and a butcher"
+    image: "/blog/editorial/cms/halal-meat-singapore-guide-2.webp"
+    imageAlt: "Which meat record applies? Sealed imported pack — Match the product, origin and certifying body. Locally processed meat — Check where mincing, marinating or repacking happened."
+    caption: "Which meat record applies? Humble Halal original editorial diagram."
     body:
       - >-
         Read the label on the exact pack. Look for the certifying body, country of
@@ -100,6 +104,9 @@ sections:
       - "Chuck: curry, rendang and stew"
       - "Mince: burgers, meatballs and sauces"
   - h2: "Choosing lamb, mutton, goat and chicken"
+    image: "/blog/editorial/cms/halal-meat-singapore-guide-4.webp"
+    imageAlt: "A raw lamb sirloin cut showing the fat around the edge."
+    caption: "A lamb sirloin cut illustrates why recipes may call for a specific part of the animal. Photo by Inapond, CC BY-SA 4.0. Resized for publication. Source https://commons.wikimedia.org/?curid=73535993 Licence https://creativecommons.org/licenses/by-sa/4.0/"
     body:
       - >-
         Lamb is younger and usually milder; mutton has a deeper flavour and suits slow,
@@ -139,6 +146,9 @@ sections:
       - "Inspect seal, label, date and delivery temperature"
       - "Reject swollen, leaking or suspicious packs"
   - h2: "Halal meat delivery: compare the final service"
+    image: "/blog/editorial/cms/halal-meat-singapore-guide-6.webp"
+    imageAlt: "Insulated transport boxes stacked at a fish market."
+    caption: "Transport boxes at Toledo City Public Market illustrate one part of a cold chain. Ask the seller how your own delivery is kept chilled. Photo by QueenCityCebu, CC BY-SA 4.0. Resized for publication. Source https://commons.wikimedia.org/?curid=195386101 Licence https://creativecommons.org/licenses/by-sa/4.0/"
     body:
       - >-
         Same-day claims have a cut-off, postal-code scope and stock condition. Adam's
@@ -179,6 +189,9 @@ sections:
       - "Portion and label before freezing"
       - "Buy bundles only when every cut has a plan"
   - h2: "Storage, thawing and food safety"
+    image: "/blog/editorial/cms/halal-meat-singapore-guide-8.webp"
+    imageAlt: "Keep raw meat separate. Store — Refrigerate raw packs away from ready-to-eat food. Prepare — Use separate utensils and clean work surfaces. Cook — Check the internal temperature for the cut."
+    caption: "Keep raw meat separate. Humble Halal original editorial diagram."
     body:
       - >-
         Refrigerate chilled meat promptly and keep raw packs separate from ready-to-eat

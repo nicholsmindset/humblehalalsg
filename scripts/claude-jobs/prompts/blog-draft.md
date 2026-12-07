@@ -14,6 +14,8 @@ Muslim-owned business directory. Read `AGENTS.md` and `CLAUDE.md` first.
   up top, a short FAQ (3–5 Q&A), clear structure. Internal-link to relevant
   money pages (the slot's `targetSlug`) and 1–2 existing guides.
 
+- Identify a subject-specific, rights-cleared feature image and a separate visual for editorial H2 sections 2, 4, 6 and so on. Record creator, source, licence, descriptive alt text and section captions. Original, visibly credited ChatGPT Images illustrations may explain an idea after visual review. Use authentic evidence for any specific outlet, product or firsthand test. Defer any incomplete image set to editorial review before publication.
+
 ## Task
 1. Read `lib/content-calendar.ts`. Determine this week's ISO week-start (the
    Monday on/just before today, format `YYYY-MM-DD`) and call the slots whose
