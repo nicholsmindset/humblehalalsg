@@ -12,7 +12,6 @@
     { "path": "/api/cron/social-dispatch", "schedule": "0 */6 * * *" },
     { "path": "/api/cron/index-health", "schedule": "0 6 * * *" },
     { "path": "/api/cron/event-payouts", "schedule": "30 6 * * *" },
-    { "path": "/api/cron/lead-retention", "schedule": "0 4 * * 2" },
-    { "path": "/api/cron/verdict-drafts", "schedule": "20 3 * * *" }
+    { "path": "/api/cron/lead-retention", "schedule": "0 4 * * 2" }
   ]
 }
