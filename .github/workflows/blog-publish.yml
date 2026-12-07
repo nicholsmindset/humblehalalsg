@@ -39,17 +39,29 @@ jobs:
       - name: Check for posts due today (SGT)
         id: due
         run: |
-          TODAY=$(TZ=Asia/Singapore date +%F)
-          echo "Today (SGT): $TODAY"
-          DUE=0
-          for f in content/posts/*.yaml; do
-            [ -e "$f" ] || continue
-            if grep -qx "status: scheduled" "$f" && grep -qx "datePublished: $TODAY" "$f"; then
-              echo "Due today: $f"
-              DUE=1
-            fi
-          done
-          echo "due=$DUE" >> "$GITHUB_OUTPUT"
+          # Use Ubuntu's system PyYAML to read quoted and unquoted CMS dates.
+          if ! /usr/bin/python3 -c 'import yaml' 2>/dev/null; then
+            sudo apt-get install -y python3-yaml
+          fi
+          /usr/bin/python3 - <<'PYTHON'
+          import datetime as dt
+          import os
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          import yaml
+
+          today = dt.datetime.now(ZoneInfo("Asia/Singapore")).date().isoformat()
+          due = []
+          for path in sorted(Path("content/posts").glob("*.yaml")):
+              entry = yaml.safe_load(path.read_text())
+              if entry["status"] == "scheduled" and str(entry["datePublished"]) == today:
+                  due.append(path.stem)
+          print(f"{today} Singapore: {due}")
+          if len(due) > 1:
+              raise SystemExit("Multiple new posts are due. Stagger their dates before deploying.")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"due={int(bool(due))}", file=output)
+          PYTHON
       - name: Dispatch production deploy
         if: ${{ steps.due.outputs.due == '1' || github.event.inputs.force == 'true' }}
         env:

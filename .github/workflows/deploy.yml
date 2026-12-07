@@ -100,3 +100,7 @@ jobs:
         # --archive=tgz uploads one archive instead of thousands of files,
         # avoiding the free-plan "api-upload-free" 5,000-file/24h upload cap.
         run: vercel deploy --prebuilt --prod --archive=tgz --token="$VERCEL_TOKEN_CLEAN"
+
+      - name: Verify today's article links on the production site
+        if: steps.gate.outputs.ok == 'true'
+        run: node scripts/verify-published-posts.mjs

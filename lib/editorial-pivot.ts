@@ -34,6 +34,7 @@ function currentLinks(links: NonNullable<BlogPost["sections"][number]["links"]>)
 export function currentEditorialPost(post: BlogPost): BlogPost {
   return {
     ...post,
+    dateModified: post.dateModified && post.dateModified > post.datePublished ? post.dateModified : undefined,
     dek: post.dek.replace(/halal-confidence score/gi, "halal status checks"),
     answer: currentCopy(post.answer),
     leadVertical: undefined,

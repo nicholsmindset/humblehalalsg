@@ -641,6 +641,7 @@ export function Footer() {
             </div>
             <div className="hh-footer-newsletter">
               <h2 className="hh-footer-title">{t("footer.newsletter")}</h2>
+              <p>{t("footer.newsletterDetails")}</p>
               <Newsletter
                 source="weekend-planner:footer"
                 cta="Get the planner"

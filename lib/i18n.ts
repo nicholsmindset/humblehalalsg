@@ -24,7 +24,7 @@ type Key =
   | "footer.link.suggest" | "footer.link.about" | "footer.link.contact"
   | "footer.link.faq"
   // Footer — brand + clouds + legal + base
-  | "footer.intro" | "footer.newsletter" | "footer.operatedBy" | "footer.growthBy"
+  | "footer.intro" | "footer.newsletter" | "footer.newsletterDetails" | "footer.operatedBy" | "footer.growthBy"
   | "footer.browseCategory" | "footer.halalGuides" | "footer.halalDirectory"
   | "footer.allCategories" | "footer.allGuides"
   | "footer.legal.terms" | "footer.legal.privacy" | "footer.legal.pdpa"
@@ -84,6 +84,7 @@ const DICT: Record<Lang, Record<Key, string>> = {
     "footer.link.faq": "FAQ",
     "footer.intro": "Singapore’s most trusted halal & Muslim-owned business directory. A discovery platform, not a certifier.",
     "footer.newsletter": "Get the free weekend planner",
+    "footer.newsletterDetails": "Get the planner when you sign up, then a guide to your halal weekend every Friday.",
     "footer.operatedBy": "Operated by",
     "footer.growthBy": "Growth services by",
     "footer.browseCategory": "Browse by category",
@@ -152,6 +153,7 @@ const DICT: Record<Lang, Record<Key, string>> = {
     "footer.link.faq": "Soalan lazim",
     "footer.intro": "Direktori halal & bisnes milik Muslim paling dipercayai di Singapura. Platform penemuan, bukan pensijil.",
     "footer.newsletter": "Dapatkan perancang hujung minggu percuma",
+    "footer.newsletterDetails": "Daftar untuk menerima perancang sekarang dan panduan hujung minggu halal setiap Jumaat.",
     "footer.operatedBy": "Dikendalikan oleh",
     "footer.growthBy": "Perkhidmatan pertumbuhan oleh",
     "footer.browseCategory": "Lihat mengikut kategori",
