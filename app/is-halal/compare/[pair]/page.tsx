@@ -8,7 +8,6 @@ import { pageMeta } from "@/lib/seo";
 import { JsonLd, articleJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/seo/json-ld";
 import { StatusCard } from "@/components/halal-check/status-card";
 import { Alternatives } from "@/components/halal-check/content-sections";
-import { Newsletter } from "@/components/newsletter";
 
 /* Curated "X vs Y: which is halal?" comparison pages. The pair list in
    lib/brand-compare.ts is the whole universe — dynamicParams=false means an
@@ -138,12 +137,6 @@ export default async function Page({ params }: { params: Promise<{ pair: string 
             </section>
           ) : null}
 
-          <section className="newsletter-card" style={{ marginTop: 26 }}>
-            <span className="eyebrow">The weekly halal guide</span>
-            <h2 style={{ fontSize: "1.25rem", margin: "6px 0 10px" }}>Halal status changes — we track them</h2>
-            <p className="muted" style={{ marginBottom: 12 }}>New certifications, lapses and halal finds, delivered to your inbox.</p>
-            <Newsletter source="is-halal-compare" cta="Subscribe" />
-          </section>
         </div>
       </div>
     </>

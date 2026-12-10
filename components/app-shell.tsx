@@ -5,13 +5,12 @@ import { usePathname } from "next/navigation";
 import { pathToScreen, CHROMELESS_SCREENS } from "@/lib/routes";
 import { useApp } from "./app-context";
 import { BottomNav, Footer, MobileBar, PrayerStrip, TopNav } from "./chrome";
-import { NewsletterPopup } from "./newsletter-popup";
 import { HHTweaks } from "./tweaks-panel";
 import { Toast } from "./ui";
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const { state, toastMsg } = useApp();
+  const { toastMsg } = useApp();
   const [prayerOpen, setPrayerOpen] = useState(false);
 
   // Keystatic supplies its own full-screen application shell. Rendering the
@@ -42,7 +41,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {!isChromeless && <BottomNav />}
       {!isChromeless && !isMapFull && <Footer />}
       <Toast msg={toastMsg} />
-      {state.hydrated && state.prefs.onboarded && pathname !== "/" && !isChromeless && <NewsletterPopup />}
       <HHTweaks />
     </div>
   );

@@ -5,7 +5,6 @@ import { WAKTU_MONTHS, WAKTU_YEAR, sgTodayISO } from "@/lib/waktu-solat";
 import { pageMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/seo/json-ld";
 import { Faq } from "@/components/faq";
-import { Newsletter } from "@/components/newsletter";
 import { WaktuTable, WaktuUnavailable } from "./timetable";
 
 /* Waktu Solat hub — "waktu solat singapore" (9,000/mo, KD 0 per
@@ -200,14 +199,6 @@ export default async function Page() {
 
         <Faq items={faq} title="Waktu solat Singapore — your questions" />
 
-        <div className="hh-wrap" style={{ paddingBottom: 40 }}>
-          <section className="newsletter-card">
-            <span className="eyebrow">The weekly halal guide</span>
-            <h2 style={{ fontSize: "1.25rem", margin: "6px 0 10px" }}>Ramadan dates, prayer guides &amp; halal finds</h2>
-            <p className="muted" style={{ marginBottom: 12 }}>One useful email a week for Muslim Singapore — no spam.</p>
-            <Newsletter source="waktu-solat-hub" cta="Subscribe" />
-          </section>
-        </div>
       </div>
     </>
   );

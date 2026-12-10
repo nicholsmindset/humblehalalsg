@@ -9,7 +9,6 @@ import { pageMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/seo/json-ld";
 import { CheckAnotherSearch } from "@/components/halal-check/check-search";
 import { Faq } from "@/components/faq";
-import { Newsletter } from "@/components/newsletter";
 
 export const metadata: Metadata = pageMeta({
   title: "Is It Halal? Singapore Brand & Restaurant Checker",
@@ -159,14 +158,6 @@ export default async function Page() {
 
         <Faq items={HUB_FAQ} title="Checking halal status in Singapore" />
 
-        <div className="hh-wrap" style={{ paddingBottom: 40 }}>
-          <section className="newsletter-card">
-            <span className="eyebrow">The weekly halal guide</span>
-            <h2 style={{ fontSize: "1.25rem", margin: "6px 0 10px" }}>Halal status changes — we track them</h2>
-            <p className="muted" style={{ marginBottom: 12 }}>New certifications, lapses and halal finds, delivered to your inbox.</p>
-            <Newsletter source="is-halal-hub" cta="Subscribe" />
-          </section>
-        </div>
       </div>
     </>
   );

@@ -104,7 +104,7 @@ export function ContactScreen() {
                   <div className="field"><label htmlFor="contact-name">Your name *</label><input id="contact-name" required value={form.name} onChange={(e) => set("name", e.target.value)} autoComplete="name" /></div>
                   <div className="field"><label htmlFor="contact-email">Email *</label><input id="contact-email" required type="email" value={form.email} onChange={(e) => set("email", e.target.value)} placeholder="you@email.com" autoComplete="email" /></div>
                 </div>
-                <div className="field"><label htmlFor="contact-subject">Subject</label><select id="contact-subject" value={form.subject} onChange={(e) => set("subject", e.target.value)}><option>General enquiry</option><option>Guide correction</option><option>Tool feedback</option><option>Newsletter</option><option>Privacy &amp; data request</option><option>Press / media</option></select></div>
+                <div className="field"><label htmlFor="contact-subject">Subject</label><select id="contact-subject" value={form.subject} onChange={(e) => set("subject", e.target.value)}><option>General enquiry</option><option>Guide correction</option><option>Tool feedback</option><option>Privacy &amp; data request</option><option>Press / media</option></select></div>
                 <div className="field"><label htmlFor="contact-message">Message *</label><textarea id="contact-message" required rows={5} value={form.message} onChange={(e) => set("message", e.target.value)} placeholder="How can we help?" /></div>
                 {state === "error" && <p style={{ color: "var(--danger)", fontSize: ".9rem" }}>Please enter your name, a valid email and a short message.</p>}
                 <Turnstile onToken={setTsToken} />

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbJsonLd } from "@/components/seo/json-ld";
-import { Newsletter } from "@/components/newsletter";
 
 export const metadata: Metadata = pageMeta({
   title: "Free 10-Minute Halal Weekend Planner — Singapore",
@@ -74,25 +73,10 @@ export default function Page() {
               </p>
             </section>
 
-            <section className="newsletter-card" aria-labelledby="planner-form-title">
-              <span className="eyebrow" style={{ color: "var(--emerald)" }}>Get it free</span>
-              <h2 id="planner-form-title" style={{ fontSize: "1.45rem", marginTop: 8 }}>
-                Where should we send your planner?
-              </h2>
-              <p className="muted" style={{ margin: "8px 0 16px" }}>
-                Enter your email and we&apos;ll send it immediately. You&apos;ll also get one short Friday email with fresh Singapore finds and planning ideas.
-              </p>
-              <Newsletter
-                source="weekend-planner:guides"
-                variant="card"
-                cta="Email me the planner"
-                successHref="/guides/halal-weekend-planner-singapore.pdf"
-                successCta="Open the planner now"
-                successMessage="Sent. Check your inbox, or open the planner now."
-              />
-              <p className="muted" style={{ fontSize: ".78rem", marginTop: 12 }}>
-                Four pages · PDF · reusable year-round · unsubscribe anytime
-              </p>
+            <section className="newsletter-card" aria-labelledby="planner-download-title">
+              <h2 id="planner-download-title" style={{ fontSize: "1.45rem" }}>Download the free weekend planner</h2>
+              <p className="muted" style={{ margin: "8px 0 16px" }}>Four printable pages you can reuse throughout the year.</p>
+              <a className="btn btn-primary" href="/guides/halal-weekend-planner-singapore.pdf">Open the planner (PDF)</a>
             </section>
           </div>
 

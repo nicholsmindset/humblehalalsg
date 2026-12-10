@@ -11,7 +11,6 @@ import { pageMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbJsonLd, blogCollectionJsonLd } from "@/components/seo/json-ld";
 import { BlogCard } from "@/components/blog/blog-card";
 import { CategoryChips } from "@/components/blog/category-chips";
-import { BlogNewsletterBand } from "@/components/blog/blog-newsletter-band";
 import { isUnoptimizedImageSrc } from "@/lib/img";
 
 export function generateStaticParams() {
@@ -87,10 +86,6 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               ))}
             </div>
           )}
-
-          <div className="blog-inline-cta">
-            <BlogNewsletterBand source={`blog-cat:${cat.slug}`} />
-          </div>
 
           <div className="blog-section" style={{ marginTop: 8 }}>
             <h2 className="blog-hub-heading">Other topics</h2>

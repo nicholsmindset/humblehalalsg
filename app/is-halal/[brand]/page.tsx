@@ -16,7 +16,6 @@ import { SimilarChecks } from "@/components/halal-check/similar-checks";
 import { StatusExplainer } from "@/components/halal-check/status-explainer";
 import { BrandFaqList } from "@/components/halal-check/brand-faq";
 import { WatchFor, Alternatives } from "@/components/halal-check/content-sections";
-import { Newsletter } from "@/components/newsletter";
 
 // Approved AI-drafted verdicts (when HALAL_VERDICTS_ENABLED) render on demand;
 // ISR keeps newly-approved pages fresh within the hour without a redeploy.
@@ -182,12 +181,6 @@ export default async function Page({ params }: { params: Promise<{ brand: string
 
           <StatusExplainer status={b.status} explainer={b.explainer} />
 
-          <section className="newsletter-card" style={{ marginTop: 26 }}>
-            <span className="eyebrow">The weekly halal guide</span>
-            <h2 style={{ fontSize: "1.25rem", margin: "6px 0 10px" }}>Halal status changes — we track them</h2>
-            <p className="muted" style={{ marginBottom: 12 }}>New certifications, lapses and halal finds, delivered to your inbox.</p>
-            <Newsletter source="is-halal-brand" cta="Subscribe" />
-          </section>
         </div>
       </div>
     </>
