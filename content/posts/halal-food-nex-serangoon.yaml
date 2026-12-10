@@ -1,101 +1,92 @@
-title: "Halal Food at NEX & Serangoon"
+title: 'Halal food at NEX: four places to eat at Serangoon MRT'
 status: scheduled
-dek: "The north-east's biggest mall sits right on top of the MRT interchange — here's where to find halal food at NEX and around Serangoon."
-answer: >-
-  NEX, the largest mall in Singapore's north-east, sits directly above Serangoon MRT
-  interchange and has a wide spread of halal food — MUIS-certified chains,
-  Muslim-owned eateries and food-hall stalls covering local, Western, Japanese and
-  Korean. Look for the MUIS certificate or the Muslim-Owned label, and verify the exact outlet on MUIS HalalSG before visiting.
+dek: Pick nasi lemak or crispy chicken on B2, fish and chips on B1, or Indonesian smashed chicken on Level
+  1. Find each NEX unit and its MUIS record.
+answer: 'For takeaway at NEX, head to CRAVE at #B2-67 for nasi lemak. On the same floor, 4Fingers serves fried
+  chicken at #B2-50/51. For a sit-down meal, choose BatterCatch on B1 or Ayam Penyet Ria on Level 1. All four
+  are inside NEX at 23 Serangoon Central and matched the MUIS register on 10 December 2026.'
 author: The Humble Halal Team
 datePublished: 2026-08-12
-dateModified: 2026-08-12
-readMins: 8
+dateModified: 2026-12-10
+readMins: 3
 category: areas-malls
 tags:
-  - NEX
-  - Serangoon
-  - Areas & malls
-image: "/blog/editorial/places/nex-facade.webp"
-imageAlt: "Green facade and angular glass entrance of NEX in Serangoon"
-imageCredit: "Photographed 2011. Photo: Walter Lin · CC BY 2.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/19847273 · https://creativecommons.org/licenses/by/2.0/"
+- NEX
+- Serangoon
+- Areas & malls
+image: /blog/editorial/places/nex-facade.webp
+imageAlt: Green facade and angular glass entrance of NEX in Serangoon
+imageCredit: 'Photographed 2011. Photo: Walter Lin · CC BY 2.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/19847273
+  · https://creativecommons.org/licenses/by/2.0/'
 sections:
-  - h2: "Is there halal food at NEX?"
-    body:
-      - >-
-        Yes — NEX is the largest mall in the north-east, and its scale means halal
-        food is well represented across a big food hall and many restaurant levels.
-        Sitting on top of the Serangoon interchange, it's a natural meal stop whether
-        you live nearby or are just passing through, with plenty of certified and
-        Muslim-owned choices.
-      - >-
-        As always, confirm before you order: look for the MUIS halal certificate on
-        display or the Muslim-Owned label, and treat a "no pork, no lard" sign as
-        helpful but not the same as MUIS certification.
-    bullets:
-      - "Largest mall in the north-east with a big food hall"
-      - "Halal options across food hall and restaurant levels"
-      - "Look for the MUIS certificate or the Muslim-Owned label"
-  - h2: "Where to eat in the mall"
-    image: "/blog/editorial/places/nex-interior.webp"
-    imageAlt: "View from an upper floor of the shopping galleries inside NEX"
-    caption: "Levels at NEX overlook a shared atrium, making a restaurant’s floor and unit useful meeting details. Photographed 2013. Photo: ProjectManhattan · CC BY-SA 3.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/29839592 · https://creativecommons.org/licenses/by-sa/3.0/"
-    body:
-      - >-
-        NEX's food hall is the fastest place to find halal-friendly stalls, while the
-        restaurant levels lean towards full-service dining and cafés. The mix is broad
-        enough to cover most cravings, so you can eat local one visit and Western,
-        Japanese or Korean the next — many outlets certified or Muslim-owned.
-    bullets:
-      - "Food hall — quick local plates and halal-certified fast food"
-      - "Restaurant levels — full-service dining and cafés"
-      - "Confirm each outlet's certification before ordering"
-  - h2: "Around Serangoon"
-    body:
-      - >-
-        Beyond the mall, the wider Serangoon area is residential and well served for
-        everyday dining, with coffee shops and eateries in the surrounding
-        neighbourhoods. NEX remains the anchor for a big choice under one roof, but
-        it's worth checking current options directly with nearby eateries too.
-    bullets:
-      - "Residential area with everyday dining options"
-      - "NEX is the main anchor for choice under one roof"
-      - "Check nearby neighbourhood eateries directly"
-  - h2: "Getting there & finding halal near you"
-    image: "/blog/editorial/places/serangoon-exit.webp"
-    imageAlt: "Rail and bus interchange signs at Exit F of Serangoon MRT"
-    caption: "Serangoon MRT and the bus interchange serve the NEX complex. Photographed 2020. Photo: zhenkang · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/91487694 · https://creativecommons.org/licenses/by-sa/4.0/"
-    body:
-      - >-
-        Serangoon MRT is an interchange on the North-East and Circle lines, and NEX
-        sits directly above it with the bus interchange attached — so it's easy to
-        reach from across the island. To see exactly which outlets are certified and
-        what's closest, check the current MUIS HalalSG register for certified outlets.
-    links:
-      - label: "Check current MUIS certification"
-        href: "https://halal.muis.gov.sg/halal/establishments"
-      - label: "Is it halal? brand checker"
-        href: "https://www.humblehalal.com/is-halal"
+- h2: Basement 2 for nasi lemak or chicken wings
+  body:
+  - 'CRAVE is a takeaway counter at #B2-67. Choose nasi lemak if you want a rice meal to carry back to the
+    office. When arranging pickup, send the unit number along with the order so the person collecting goes
+    to the right counter.'
+  - 'If the group would rather share chicken, 4Fingers Crispy Chicken is at #B2-50/51. Look for the wingettes
+    and drumettes on its menu. Both stops are on Basement 2, so a group splitting an order can meet on the
+    same level.'
+  links:
+  - label: NEX shop directory
+    href: https://www.nex.com.sg/Directory/ShopName
+  - label: CRAVE nasi lemak menu
+    href: https://cravenasilemak.oddle.me/en_SG
+  - label: 4Fingers menu
+    href: https://www.4fingers.com.sg/menu
+- h2: Basement 1 for fish and chips
+  body:
+  - 'BatterCatch at #B1-34/35 serves battered fish and fries. Choose this branch when you want a sit-down seafood
+    lunch. Its operator, Minor Food Singapore, lists 11:30 am to 10 pm for the NEX restaurant.'
+  - 'Basement 1 and Basement 2 are different dining levels. If half the group is coming from CRAVE, send “BatterCatch,
+    B1, #34/35” as the meeting point.'
+  links:
+  - label: BatterCatch NEX address, hours and food
+    href: https://www.minorfoodsingapore.com/brands/battercatch/
+  image: /blog/editorial/places/nex-interior.webp
+  imageAlt: View from an upper floor of the shopping galleries inside NEX
+  caption: 'Levels at NEX overlook a shared atrium, making a restaurant’s floor and unit useful meeting details.
+    Photographed 2013. Photo: ProjectManhattan · CC BY-SA 3.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/29839592
+    · https://creativecommons.org/licenses/by-sa/3.0/'
+- h2: Level 1 for Indonesian smashed chicken
+  body:
+  - 'Ayam Penyet Ria at #01-57 is the Level 1 option. Order ayam penyet + nasi for smashed fried chicken with
+    rice and sambal. Ayam bakar + nasi is the flame-grilled chicken rice set. Both are listed on the operator’s
+    menu.'
+  - NEX connects to Serangoon MRT on the North East and Circle lines and to the bus interchange. If your group
+    arrives separately, the restaurant unit is a more precise meeting point than the station.
+  links:
+  - label: Ayam Penyet Ria rice sets
+    href: https://www.ayampenyetria.com/our-menu
+  - label: Ayam Penyet Ria branches
+    href: https://www.ayampenyetria.com/branches
+  - label: NEX travel directions
+    href: https://www.nex.com.sg/Information/Location
+- h2: Checking the NEX outlet before your visit
+  body:
+  - 'Search postcode 556083 in the MUIS establishments register. The CRAVE counter at #B2-67 is recorded under
+    Snack Bar / Bakery, number EESB20240000774. The 4Fingers Crispy Chicken restaurant at #B2-50/51 is EERT26040000040.'
+  - 'The records for BatterCatch at #B1-34/35 and Ayam Penyet Ria at #01-57 are EERT26040000058 and EERT20220001058
+    respectively, both under Restaurant. We matched the names and units on 10 December 2026. For a different
+    branch, check its own address.'
+  links:
+  - label: Search MUIS for the exact NEX outlet
+    href: https://halal.muis.gov.sg/halal/establishments
+  image: /blog/editorial/places/serangoon-exit.webp
+  imageAlt: Rail and bus interchange signs at Exit F of Serangoon MRT
+  caption: 'Serangoon MRT and the bus interchange serve the NEX complex. Photographed 2020. Photo: zhenkang
+    · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/91487694
+    · https://creativecommons.org/licenses/by-sa/4.0/'
 faq:
-  - q: "Is there halal food at NEX?"
-    a: >-
-      Yes — NEX has halal options across its large food hall and restaurant levels,
-      covering local, Western, Japanese and Korean. Check each outlet's MUIS
-      certificate or Muslim-Owned label before ordering, as status can vary.
-  - q: "What's the nearest MRT to NEX?"
-    a: >-
-      Serangoon MRT, an interchange on the North-East and Circle lines, sits directly
-      beneath NEX, with the bus interchange attached — making it easy to reach from
-      across Singapore.
-  - q: "Is NEX good for a family meal?"
-    a: >-
-      Yes. As the north-east's largest mall, NEX has a big food hall plus full-service
-      restaurants and cafés, with plenty of halal options suitable for families.
-      Check the current MUIS HalalSG register for each outlet before visiting.
-  - q: "How do I know an outlet is really halal?"
-    a: >-
-      Look for the MUIS halal certificate on display or the Muslim-Owned label. A
-      "no pork, no lard" sign is self-declared and is not the same as MUIS
-      certification. The MUIS HalalSG register is the authoritative source.
+- q: Where can I get nasi lemak at NEX?
+  a: 'CRAVE is at #B2-67, Basement 2.'
+- q: Which NEX floor has Ayam Penyet Ria?
+  a: 'Go to Level 1, #01-57, for its Indonesian chicken and rice sets.'
+- q: Where is BatterCatch at NEX?
+  a: 'BatterCatch is at #B1-34/35. The operator lists an 11:30 am opening for this branch.'
+- q: How do I check certification for a NEX restaurant?
+  a: Search postcode 556083 in the MUIS establishments directory and match 23 Serangoon Central, the trading
+    name and the exact unit.
 related:
-  - halal-food-near-me-singapore
-  - halal-food-suntec-marina-square
+- halal-food-paya-lebar
+- halal-food-jurong-east
