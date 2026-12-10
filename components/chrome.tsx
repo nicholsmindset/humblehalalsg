@@ -11,7 +11,6 @@ import { allCategories } from "@/lib/blog-categories";
 import { track } from "@/lib/analytics";
 import { useApp } from "./app-context";
 import { Badge, Icon, Logo, useBodyScrollLock, useDialog } from "./ui";
-import { Newsletter } from "./newsletter";
 import { ScreenLink } from "./screen-link";
 import Link from "next/link";
 
@@ -638,16 +637,6 @@ export function Footer() {
             <div>
               <Logo light onClick={() => navigate("home")} />
               <p className="hh-footer-intro">Halal guides, Muslim life stories and practical tools for Singapore.</p>
-            </div>
-            <div className="hh-footer-newsletter">
-              <h2 className="hh-footer-title">{t("footer.newsletter")}</h2>
-              <p>{t("footer.newsletterDetails")}</p>
-              <Newsletter
-                source="weekend-planner:footer"
-                cta="Get the planner"
-                successHref="/guides/halal-weekend-planner-singapore.pdf"
-                successCta="Open the planner now"
-              />
             </div>
             <address className="hh-footer-addr">
               <span>{t("footer.operatedBy")} <strong>{SITE.org.legalName}</strong></span>

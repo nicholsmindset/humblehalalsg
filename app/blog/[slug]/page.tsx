@@ -11,9 +11,7 @@ import { allBlogPosts, getBlogPost, relatedBlogPosts, resolveBlogAuthor } from "
 import { getCategory } from "@/lib/blog-categories";
 import { SITE, pageMeta } from "@/lib/seo";
 import { JsonLd, blogPostingJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/seo/json-ld";
-import { Newsletter } from "@/components/newsletter";
 import { BlogCard } from "@/components/blog/blog-card";
-import { BlogNewsletterBand } from "@/components/blog/blog-newsletter-band";
 import { PullQuote } from "@/components/blog/pull-quote";
 import { ArticleFigure, ImageCredit } from "@/components/blog/article-figure";
 import { AuthorBio } from "@/components/blog/author-bio";
@@ -75,14 +73,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const cat = getCategory(p.category);
   const author = await resolveBlogAuthor(p);
   const n = p.sections.length;
-  const midIndex = n >= 4 ? Math.floor(n / 2) - 1 : -1; // newsletter after this section
   const pqIndex = p.pullQuote ? Math.min(1, n - 1) : -1; // pull-quote after this section
-  // Subtle lead-capture teaser (vertical-tagged posts only): placement helper
-  // guarantees ≥2 sections from the newsletter ribbon or omits entirely; the
-  // component itself is flag-gated client-side (renders nothing when off).
-  const leadIndex = p.leadVertical ? leadInlineIndex(n, midIndex, -1) : -1;
+  const leadIndex = p.leadVertical ? leadInlineIndex(n, -1, -1) : -1;
 
-  const ads = articleAdPlan(p.sections, [midIndex, leadIndex, pqIndex], !!p.noindex);
+  const ads = articleAdPlan(p.sections, [leadIndex, pqIndex], !!p.noindex);
 
   return (
     <>
@@ -191,15 +185,6 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 )}
                 {i === 0 && p.leadVertical && <LeadCapturePopup vertical={p.leadVertical} />}
 
-                {i === midIndex && (
-                  <div className="article-ribbon">
-                    <span className="eyebrow">🌙 The weekly halal guide</span>
-                    <strong>Enjoying this guide?</strong>
-                    <p>One useful guide to halal food and Muslim life in Singapore, free every Friday.</p>
-                    <Newsletter source="blog-mid" variant="inline" cta="Get weekly finds" />
-                  </div>
-                )}
-
               </Fragment>
             ))}
           </div>
@@ -228,8 +213,6 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               <Link className="btn btn-outline btn-sm" href="/tools">Explore free tools</Link>
             </div>
           </div>
-
-          <BlogNewsletterBand source="blog" />
 
           <ShareRow url={`${SITE.url}/blog/${p.slug}`} title={p.title} />
 

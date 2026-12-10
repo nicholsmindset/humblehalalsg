@@ -10,7 +10,6 @@ import { SITE, pageMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbJsonLd } from "@/components/seo/json-ld";
 import { BlogCard } from "@/components/blog/blog-card";
 import { CategoryChips } from "@/components/blog/category-chips";
-import { BlogNewsletterBand } from "@/components/blog/blog-newsletter-band";
 import { isUnoptimizedImageSrc } from "@/lib/img";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -111,11 +110,6 @@ export default async function Page() {
               </div>
             </div>
           )}
-
-          {/* Newsletter */}
-          <div className="blog-inline-cta">
-            <BlogNewsletterBand source="blog" />
-          </div>
 
           {/* SEO copy / funnel links */}
           <div className="blog-section blog-foot-copy">

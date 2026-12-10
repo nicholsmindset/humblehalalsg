@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 import { JsonLd, faqJsonLd, breadcrumbJsonLd } from "@/components/seo/json-ld";
-import { Newsletter } from "@/components/newsletter";
 
 /* Malay-language pair of /ramadan (hreflang-lite; see lib/ms-pages.ts).
    Original Bahasa Melayu prose for Malay-first searches ("panduan Ramadan
@@ -122,18 +121,6 @@ export default function Page() {
             <Link href="/ms/hari-raya" className="hub-link"><span>Panduan Hari Raya 2026</span><span className="hub-link-arr" aria-hidden="true">→</span></Link>
             <Link href="/ramadan" className="hub-link"><span lang="en">Ramadan guide in English</span><span className="hub-link-arr" aria-hidden="true">→</span></Link>
           </div>
-
-          <section className="newsletter-card mt24" style={{ maxWidth: 640, marginInline: "auto" }}>
-            <span className="eyebrow" style={{ color: "var(--emerald)" }}>🌙 Percuma — Perancang Ramadan 2026</span>
-            <h2 style={{ fontSize: "1.25rem", marginTop: 8 }}>Dapatkan Perancang Ramadan 2026</h2>
-            <p className="muted" style={{ marginTop: 8 }}>
-              Jadual puasa 30 hari, senarai tempat berbuka, waktu sahur &amp; iftar dan senarai semak zakat — terus ke
-              e-mel anda, bersama panduan halal mingguan kami untuk Singapura.
-            </p>
-            <div style={{ marginTop: 14 }}>
-              <Newsletter source="ms-ramadan" cta="Hantar perancang" />
-            </div>
-          </section>
 
           <div className="seo-prose mt24" style={{ maxWidth: 720, marginInline: "auto" }}>
             <h2 style={{ fontSize: "1.4rem", margin: "8px 0 12px" }}>Soalan lazim</h2>

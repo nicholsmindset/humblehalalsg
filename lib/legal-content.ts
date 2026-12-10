@@ -30,14 +30,14 @@ export const legalDocs: Record<string, LegalDoc> = {
   privacy: {
     slug: "privacy",
     title: "Privacy Policy",
-    updated: UPDATED,
+    updated: "10 December 2026",
     intro: `Humble Halal is operated by ${OPERATOR} (“we”, “us”). This policy explains what personal data we collect, why, and your rights under Singapore's Personal Data Protection Act (PDPA).`,
     caveat: CAVEAT,
     sections: [
       {
         h2: "What we collect",
         bullets: [
-          "Email address — when you subscribe to the halal guide newsletter.",
+          "Email address and signup source — if you previously used a guide signup form.",
           "Name and email — when you contact us or previously used a retired business feature.",
           "Approximate location — only when you use a location-based tool and grant permission.",
           "Usage preferences and consent choices — stored locally in your browser.",
@@ -47,7 +47,6 @@ export const legalDocs: Record<string, LegalDoc> = {
         h2: "How we use it",
         bullets: [
           "To publish guides and operate free tools.",
-          "To send the newsletter you asked for (you can unsubscribe any time).",
           "To respond to contact messages and correction requests.",
           "To retain and resolve records from retired business and transaction features where necessary.",
           "We do not sell your personal data.",
@@ -59,7 +58,7 @@ export const legalDocs: Record<string, LegalDoc> = {
           "We use trusted service providers (data intermediaries) only to the extent needed to operate the service. Each receives only the data required for its purpose:",
         ],
         bullets: [
-          "Beehiiv — newsletter delivery (email address, plus the signup source so we know which page you subscribed from).",
+          "Beehiiv — previously used for guide signups (email address and signup source).",
           "Resend — transactional email such as account and contact emails (email address + message content).",
           "Stripe — records and administration for transactions made before paid features were retired.",
           "Supabase — database and storage for remaining or historical account data.",
@@ -84,7 +83,7 @@ export const legalDocs: Record<string, LegalDoc> = {
         bullets: [
           "Access — request a copy of the personal data we hold about you.",
           "Correction — ask us to correct inaccurate data.",
-          "Withdraw consent — opt out of the newsletter or other processing at any time.",
+          "Withdraw consent — contact us about processing based on your consent.",
           `Contact our data protection contact at ${PRIVACY_EMAIL} to exercise these rights.`,
         ],
       },
@@ -94,7 +93,7 @@ export const legalDocs: Record<string, LegalDoc> = {
           "We keep personal data only as long as needed for the purposes above or as required by law, then delete or anonymise it. As a guide:",
         ],
         bullets: [
-          "Newsletter subscribers — until you unsubscribe, then removed at the next clean-up.",
+          "Past guide signups — contact us to withdraw consent or request removal at the next clean-up.",
           "Contact messages — up to about 12 months after they are resolved.",
           "Historical submissions, reviews and transactions from retired features — retained or removed according to applicable obligations and deletion requests.",
         ],
@@ -118,7 +117,7 @@ export const legalDocs: Record<string, LegalDoc> = {
   pdpa: {
     slug: "pdpa",
     title: "PDPA Notice",
-    updated: UPDATED,
+    updated: "10 December 2026",
     intro: `This notice summarises how ${OPERATOR} complies with Singapore's Personal Data Protection Act (PDPA) when you use Humble Halal. It complements our full Privacy Policy.`,
     caveat: CAVEAT,
     sections: [
@@ -129,7 +128,7 @@ export const legalDocs: Record<string, LegalDoc> = {
         ],
         bullets: [
           "Publishing guides and operating free tools.",
-          "Sending content and emails you asked for (newsletter, account and contact emails).",
+          "Sending account and contact emails you asked for.",
           "Responding to contact messages and correction requests.",
           "Resolving records and obligations from retired features.",
         ],
@@ -156,7 +155,7 @@ export const legalDocs: Record<string, LegalDoc> = {
       {
         h2: "Withdrawing consent",
         body: [
-          `You may withdraw consent at any time (for example, unsubscribe from the newsletter or email ${PRIVACY_EMAIL}). We will stop the relevant processing within a reasonable time; some records may be retained where the law requires.`,
+          `You may withdraw consent at any time by emailing ${PRIVACY_EMAIL}. We will stop the relevant processing within a reasonable time; some records may be retained where the law requires.`,
         ],
       },
       {
