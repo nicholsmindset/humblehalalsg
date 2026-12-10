@@ -79,6 +79,7 @@ export function ingredientRedirects(): Redirect[] {
 
 export function seoRedirects(): Redirect[] {
   return [
+    { source: "/blog/halal-christmas-food-singapore", destination: "/blog/halal-holiday-season-food-singapore", permanent: true },
     { source: "/blog/halal-food-near-me-singapore", destination: "/blog/category/areas-malls", permanent: true },
     ...LEGACY_HALAL_REDIRECTS,
     ...ingredientRedirects(),
