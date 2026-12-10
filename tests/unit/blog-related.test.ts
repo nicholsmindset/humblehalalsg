@@ -20,6 +20,12 @@ describe("related guides", () => {
     expect(relatedPosts(post, 1, candidates)).toEqual([chosen]);
   });
 
+  it("retires old browsing instructions even when the directory phrase ends a sentence", () => {
+    const retired = ["Plan with the directory.", "Browse cafés by area on the directory.", "The directory stays current."];
+    const post = currentEditorialPost({ ...base, sections: [{ h2: "Access", body: retired }] });
+    expect(post.sections[0].body?.join(" ")).not.toMatch(/the directory/i);
+  });
+
   it("preserves factual airport and MUIS directory references in article copy", () => {
     const body = ["The directory lists round-the-clock access.", "The directory shows certificate details for this restaurant."];
     expect(currentEditorialPost({ ...base, sections: [{ h2: "Access", body }] }).sections[0].body).toEqual(body);

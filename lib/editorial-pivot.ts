@@ -2,7 +2,7 @@ import type { BlogPost } from "./blog";
 
 const MUIS_REGISTER = "https://halal.muis.gov.sg/halal/establishments";
 const VERIFY_NOTE = "For current certification, check the exact outlet on the MUIS HalalSG register and confirm details directly before visiting.";
-const OUTDATED_SENTENCE = /Humble Halal(?:’s|'s)? (?:directory|map|“Open now” filter)|on Humble Halal|our directory|(?:use|filter|let|open) the directory\b|(?:search|searching) the directory by station|halal-confidence score|every listing|each listing|browse (?:the|our|halal) directory|filter (?:the|our) directory|filter for them|area and category filters|“Open now” filter|open[- ]now filter|open the map|the map shows|browse them by category on Humble Halal|new certified .* added|sort by (?:rating|halal-confidence)|claim (?:a|the|your) listing/i;
+const OUTDATED_SENTENCE = /Humble Halal(?:’s|'s)? (?:directory|map|“Open now” filter)|on Humble Halal|our directory|(?:use|filter|let|open|plan with) the directory\b|browse [^.!?]*on the directory\b|the directory stays current|(?:search|searching) the directory by (?:the )?station|halal-confidence score|every listing|each listing|browse (?:the|our|halal) directory|filter (?:the|our) directory|filter for them|area and category filters|“Open now” filter|open[- ]now filter|open the map|the map shows|browse them by category on Humble Halal|new certified .* added|sort by (?:rating|halal-confidence)|claim (?:a|the|your) listing/i;
 
 function currentCopy(value: string): string {
   const sentences = value.split(/(?<=[.!?])\s+/);
