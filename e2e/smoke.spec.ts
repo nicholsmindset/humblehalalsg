@@ -10,7 +10,7 @@ test("home renders key sections", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "What would you like to explore?" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Browse by neighbourhood", exact: true })).toHaveAttribute("href", "/blog/category/areas-malls");
   await expect(page.getByRole("link", { name: "Where to eat", exact: true })).toHaveAttribute("href", "/blog/category/restaurants-cafes");
-  await expect(page.locator('input[type="email"]')).toHaveCount(1);
+  await expect(page.locator('input[type="email"]')).toHaveCount(0);
   await expect(page.getByText("Configure your application")).toHaveCount(0);
 });
 
