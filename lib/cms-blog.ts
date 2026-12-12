@@ -2,7 +2,7 @@ import "server-only";
 
 import { createReader } from "@keystatic/core/reader";
 import keystaticConfig from "../keystatic.config";
-import { allPosts as allLegacyPosts, type BlogPost } from "./blog";
+import { allPosts as allLegacyPosts, relatedPosts, type BlogPost } from "./blog";
 import type { BlogCategorySlug } from "./blog-categories";
 import { isPostLive } from "./content-calendar";
 import { DEFAULT_AUTHOR, resolveAuthor, type BlogAuthor } from "./blog-authors";
@@ -119,9 +119,5 @@ export async function featuredBlogPost(): Promise<BlogPost> {
 }
 
 export async function relatedBlogPosts(post: BlogPost, limit = 3): Promise<BlogPost[]> {
-  const posts = await allBlogPosts();
-  const bySlug = new Map(posts.map((candidate) => [candidate.slug, candidate]));
-  const picked = (post.related || []).map((slug) => bySlug.get(slug)).filter(Boolean) as BlogPost[];
-  const rest = posts.filter((candidate) => candidate.slug !== post.slug && !picked.includes(candidate));
-  return [...picked, ...rest].slice(0, limit);
+  return relatedPosts(post, limit, await allBlogPosts());
 }
