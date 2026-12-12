@@ -531,33 +531,19 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "4": {
-        "image": "/blog/editorial/legacy/garden.webp",
-        "imageAlt": "The edge of Symphony Lake and surrounding trees at Singapore Botanic Gardens",
-        "caption": "Singapore Botanic Gardens is extensive. Use the Jacob Ballas Children’s Garden address when heading for Small Batch. Photograph by Velela · CC BY-SA 3.0. Resized and converted to WebP.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Symphony_Lake,_Singapore_Botanic_Gardens_-_20041025.jpg",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-      },
-      "6": {
         "image": "/blog/editorial/legacy/waffle.webp",
         "imageAlt": "Two golden waffles stacked with sliced strawberries",
         "caption": "An illustrative waffle serving. For the Kandahar Street café, confirm that day’s breakfast service before visiting. Photograph by Parkerman & Christie from San Diego, USA · CC BY 2.0. Resized and converted to WebP.",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
       },
-      "8": {
+      "6": {
         "image": "/blog/editorial/legacy/tanjong.webp",
         "imageAlt": "Rows of shophouses along Tanjong Pagar Road with tall buildings behind",
         "caption": "The Tanjong Pagar neighbourhood around Tras Street. The Tree Café entry gives the mall and unit for the stop. Photograph by Deoma12 · CC BY-SA 4.0. Resized and converted to WebP.",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shophouses_along_Tanjong_Pagar_Road.jpg",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
-      "10": {
-        "image": "/blog/editorial/legacy/fika.webp",
-        "imageAlt": "A coiled Swedish cinnamon bun topped with pearl sugar",
-        "caption": "A cinnamon bun photographed in Stockholm illustrates the Swedish fika tradition. Check the Singapore bistro’s own menu. Photograph by Kritzolina · CC BY-SA 4.0. Resized and converted to WebP.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
     }
   },
   "is-it-halal-how-to-tell-singapore": {

@@ -341,7 +341,7 @@ export const AREA_PROFILES: Record<string, AreaProfile> = {
     name: "Arab Street",
     coords: { lat: 1.3021, lng: 103.8595 },
     intro:
-      "Arab Street and the surrounding Kampong Glam quarter are the historic heart of Muslim Singapore, and the food follows. This is the island's densest strip for Middle Eastern, Turkish, Arab and Malay cooking — mezze and shawarma along Bussorah Street, biryani and murtabak near the mosque, and shisha cafés spilling onto Haji Lane after dark. Masjid Sultan, the golden-domed national landmark, anchors the district, so prayer is never far and the whole quarter runs on Muslim-friendly rhythms. Much of the food here is Muslim-run and pork-free by default, but 'default' is not 'certified' — so this guide scores each spot for halal confidence, flagging what carries a MUIS certificate versus what is Muslim-owned or self-declared. A short walk from Bugis MRT, Arab Street is the easiest place in Singapore to eat halal across cuisines in one evening, from a quick kebab to a sit-down Turkish spread.",
+      "Around Sultan Mosque, Bussorah Street and the surrounding Kampong Glam lanes have grills, mezze, Malay rice dishes and coffee shops. Look up the trading name and unit of the restaurant you plan to visit, then check its current source for food preparation or its specific MUIS record.",
     mrts: ["Bugis", "Nicoll Highway"],
     landmarks: [
       { name: "Masjid Sultan", type: "mosque" },
@@ -351,7 +351,7 @@ export const AREA_PROFILES: Record<string, AreaProfile> = {
       { name: "Malay Heritage Centre", type: "attraction" },
     ],
     faqs: [
-      { q: "Is the food at Arab Street halal?", a: "Most eateries around Arab Street and Kampong Glam are Muslim-run and pork-free, and many are MUIS-certified. It is still worth confirming the specific outlet's certificate on the MUIS HalalSG register or via its Humble Halal badge, especially for newer cafés." },
+      { q: "Is the food at Arab Street halal?", a: "Restaurants around Arab Street have different operators. Ask the restaurant about the food served at its premises. It is still worth confirming the specific outlet's certificate on the MUIS HalalSG register or via its Humble Halal badge, especially for newer cafés." },
       { q: "What food is Arab Street known for?", a: "Middle Eastern and Turkish (shawarma, kebab, mezze), Arab biryani and murtabak, and Malay dishes — the widest halal cuisine mix in one walkable district in Singapore." },
       { q: "Is there a mosque at Arab Street?", a: "Yes — Masjid Sultan, the golden-domed national monument on Muscat Street, sits at the centre of the quarter, so prayer facilities are steps from most eateries." },
     ],

@@ -72,11 +72,11 @@ const rawPosts: RawPost[] = [
   {
     slug: "what-is-halal-singapore",
     title: "What Is Halal? A Simple Guide for Singapore",
-    dek: "Halal, haram, MUIS certification and the halal-confidence score — explained plainly for eating out in Singapore.",
+    dek: "Halal food, Muslim ownership and MUIS certification explained for people eating out in Singapore.",
     answer:
-      "Halal (Arabic for “permissible”) describes food and businesses that comply with Islamic law. In Singapore, the official authority is MUIS (Majlis Ugama Islam Singapura), which certifies halal eateries and products. A place is only officially halal if it holds a valid MUIS halal certificate — “no pork, no lard” is self-declared and is not the same thing.",
+      "Halal means permissible. For a meal, it covers the ingredients and how the food is prepared and handled. MUIS offers voluntary halal certification in Singapore. When a restaurant says it holds a certificate, match its name and address on the MUIS register.",
     datePublished: "2026-06-11",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 8,
     tags: ["Halal basics", "MUIS", "Guides"],
@@ -92,21 +92,22 @@ const rawPosts: RawPost[] = [
         h2: "Who decides what’s halal in Singapore?",
         body: [
           "The Islamic Religious Council of Singapore — MUIS — is the sole body that issues halal certification here. MUIS audits the whole operation: ingredients, suppliers, storage, preparation and even cleaning. An establishment that passes gets a MUIS halal certificate, which it must display and renew.",
-          "You can check any establishment on the official MUIS HalalSG register. If it’s not listed, it isn’t MUIS-certified — regardless of any signage.",
+          "Search the MUIS establishments register by trading name, operator or postcode. Match the unit as well as the name. If you cannot find the premises, ask the operator for its current certificate before describing it as certified.",
         ],
       },
       {
         h2: "“No pork, no lard” is not the same as halal",
         body: [
           "Plenty of eateries put up a “no pork, no lard” sign. That’s a helpful signal, but it’s self-declared and only covers those two ingredients. It says nothing about alcohol in sauces, non-halal chicken or beef, shared fryers, or cross-contamination.",
-          "If certification matters to you, treat “no pork, no lard” and “Muslim-owned” as softer signals and confirm the MUIS certificate for the specific outlet.",
+          "An ownership statement tells you who runs the business. Ask separately about the food served at the outlet and whether it holds a current certificate.",
         ],
       },
       {
-        h2: "How Humble Halal’s halal-confidence score works",
+        h2: "How to read an outlet check",
         body: [
-          "Because the real world is more nuanced than a yes/no, every listing on Humble Halal shows a halal-confidence score from 0–100. MUIS-certified places score highest, followed by admin-verified and Muslim-owned, then self-declared “halal-friendly” or “no pork no lard”. It’s a quick way to judge how confident you can be before you go — but the official MUIS register is always the final word.",
+          "A useful outlet check gives the trading name, full unit number, source and date. A MUIS restaurant record covers the named premises. If the source is the operator’s own statement about ownership or food preparation, identify it as such.",
         ],
+        links: [{ label: "How MUIS advises diners to check an outlet", href: "https://ask.gov.sg/muis/questions/clks0tqia00pkl90f9jrg42ea" }],
       },
       {
         h2: "Common haram ingredients to watch for",
@@ -125,7 +126,7 @@ const rawPosts: RawPost[] = [
         h2: "Halal-certified, Muslim-owned or “halal-friendly”?",
         body: [
           "These three labels get used loosely but mean very different things. MUIS halal-certified is the only official verification — the kitchen, ingredients and supply chain have been audited. Muslim-owned tells you about the owner, not necessarily the certification. “Halal-friendly” or “no pork, no lard” is a self-declared courtesy that nobody has checked.",
-          "None of these are wrong to consider — they simply sit at different levels of confidence, which is exactly what the halal-confidence score is built to capture.",
+          "For a food court, look up the named stall and its unit. A neighbouring stall may have a different operator and status.",
         ],
       },
       {
@@ -140,8 +141,8 @@ const rawPosts: RawPost[] = [
       { q: "What does haram mean?", a: "Haram is Arabic for “forbidden” — the opposite of halal. For food, the main haram items are pork and its derivatives, alcohol, and meat not slaughtered according to Islamic rites, along with anything contaminated by them." },
       { q: "Is alcohol in food haram?", a: "Yes. Alcohol is haram, and that includes alcohol used in cooking such as mirin, cooking wine or rum in desserts. A dish can contain no pork yet still be non-halal because of alcohol in the sauce or marinade — MUIS-certified kitchens are audited for this." },
       { q: "Is seafood halal?", a: "Most seafood is considered halal by the majority of scholars. How it is prepared still matters, though — shared fryers, cooking wine or non-halal sides can affect a dish. When in doubt, check the outlet on MUIS HalalSG." },
-      { q: "Is “no pork no lard” halal?", a: "No. “No pork, no lard” is self-declared and only means those two ingredients aren’t used. It is not MUIS halal certification, which verifies the whole kitchen, ingredients and supply chain. Always confirm on the MUIS HalalSG register." },
-      { q: "How do I know if a restaurant is halal in Singapore?", a: "Look it up on the official MUIS HalalSG register at halal.muis.gov.sg, or check for a valid, current MUIS halal certificate displayed at the outlet. On Humble Halal, the halal-confidence score and badges summarise this at a glance." },
+      { q: "Is “no pork no lard” halal?", a: "The sign describes two ingredients. Ask about the meat, stock, sauces and shared equipment. To verify a certification claim, search the MUIS register for the precise outlet." },
+      { q: "How do I know if a restaurant is halal in Singapore?", a: "Match the outlet’s name and address to a current MUIS record or check the certificate displayed at the premises. Where a business describes its food as halal, ask what that claim covers." },
       { q: "Is Muslim-owned the same as halal-certified?", a: "Not necessarily. A Muslim-owned business may not hold a MUIS halal certificate. Muslim-owned is a trust signal; MUIS certification is the official verification." },
     ],
     related: ["how-to-check-muis-halal-certification", "best-halal-restaurants-singapore-2026"],
@@ -401,21 +402,21 @@ const rawPosts: RawPost[] = [
     title: "Best Halal Cafés in Singapore",
     dek: "Specialty coffee, brunch and dessert cafés that are MUIS-certified or Muslim-owned — where to go, and how to tell them apart.",
     answer:
-      "The best halal cafés in Singapore range from specialty-coffee roasters to all-day brunch spots and dessert cafés, many of them Muslim-owned. Look for the MUIS Certified or Muslim-Owned badge, check the halal-confidence score, and filter by neighbourhood on Humble Halal to find one near you. Confirm any certification claim on the MUIS HalalSG register.",
+      "For a café breakfast, check the specific kitchen serving your meal. A MUIS record can be matched to the branch. If a café describes itself as Muslim-owned, read its separate statement on food preparation.",
     datePublished: "2026-06-10",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 7,
     tags: ["Cafés", "Food guides", "Best of"],
     sections: [
       { h2: "What makes a great halal café",
-        body: ["Coffee culture in Singapore is huge, and the halal café scene has kept pace — third-wave espresso, matcha, all-day brunch and elaborate desserts. The trust question is the same as anywhere: is it certified, or Muslim-owned and pork-free? Both can be lovely; only one is officially verified."],
-        bullets: ["MUIS Certified badge for full certification",
-                  "Muslim-Owned for community-run cafés",
-                  "The halal-confidence score at a glance",
+        body: ["For a full brunch, ask about the sausage, stock and sauces. For coffee and cake, the more relevant questions are often about gelatine, flavourings and where the pastries are made."],
+        bullets: ["Match a MUIS record to the café address and unit",
+                  "Attribute Muslim ownership to the operator",
+                  "Check the kitchen or bakery supplying the food",
                   "A prayer space or surau nearby for longer sits"] },
       { h2: "Certified, Muslim-owned or just pork-free?",
-        body: ["Cafés are where the halal-confidence nuance matters most, because many lovely spots are self-declared rather than certified. MUIS-certified means the whole kitchen and supply chain have been checked. Muslim-owned usually means pork-free and community-run, but it isn’t the same as certification. “No pork, no lard” is a self-declaration only.",
+        body: ["A café may describe itself as Muslim-owned. That identifies ownership. For its menu, look for a statement about the food served at that branch or a current MUIS certificate for the premises.",
                "The everyday café pitfalls are worth knowing: bacon and ham on brunch plates, alcohol in desserts like tiramisu and rum cake, gelatine in cheesecakes and mousses, and the occasional boozy affogato. A certified café clears all of these."] },
       { h2: "Café styles worth seeking out",
         body: ["The halal café scene isn’t one thing — it runs from serious coffee to serious cake. Knowing the styles helps you pick the right spot for the mood."],
@@ -444,7 +445,7 @@ const rawPosts: RawPost[] = [
     faq: [
       { q: "Are halal cafés in Singapore MUIS-certified?", a: "Some are MUIS-certified; many are Muslim-owned or self-declared pork-free. Humble Halal labels each café and shows a halal-confidence score — confirm any certification claim on the MUIS HalalSG register before you visit." },
       { q: "How do I find a halal café near me?", a: "Use the area filter or map on Humble Halal, then sort by the halal-confidence score or rating to find the best certified or Muslim-owned cafés nearby. The “Open now” filter helps when you want a coffee right away." },
-      { q: "Is a Muslim-owned café the same as MUIS-certified?", a: "Not quite. Muslim-owned usually means the café is pork-free and community-run, which many diners trust — but MUIS certification is a separate, official check of the whole kitchen and supply chain. Certified sits highest on the halal-confidence score." },
+      { q: "Is a Muslim-owned café the same as MUIS-certified?", a: "Muslim-owned describes who owns the café. MUIS certification is voluntary and independently covers the operation named in the certificate. Check the operator’s statement about preparation if it relies on self-declaration." },
       { q: "Can café desserts contain alcohol?", a: "Yes — tiramisu, rum cake, boozy affogato and some liqueur-laced bakes are common culprits, and gelatine in cheesecakes or mousses can be non-halal. A certified café avoids all of these; with a self-declared spot, it’s worth asking." },
       { q: "Where can I find halal brunch in Singapore?", a: "Browse all-day brunch cafés on Humble Halal, filter by halal status and neighbourhood, and sort by the halal-confidence score. Expect halal-friendly classics like shakshuka, big breakfasts with chicken sausage and beef bacon, and eggs done every way." },
     ],
@@ -519,13 +520,13 @@ const rawPosts: RawPost[] = [
     answer:
       "There are several halal steamboat and hotpot restaurants in Singapore, many MUIS-certified, offering certified broths, meats and seafood. They’re ideal for groups. Check the halal-confidence score and confirm the outlet on MUIS HalalSG before you go.",
     datePublished: "2026-06-08",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 7,
     tags: ["Steamboat", "Hotpot", "Food guides"],
     sections: [
       { h2: "Why steamboat is made for groups",
-        body: ["Steamboat — hotpot to some — is communal by design: a shared simmering broth in the middle of the table, plates of raw meat, seafood, vegetables, tofu and noodles that everyone cooks to their own liking. For halal diners the appeal is simple. At a fully certified steamboat restaurant, every plate on the table is accounted for, so there are no cross-contamination worries and no quiet non-halal ingredient hiding in the spread.",
+        body: ["At steamboat, the ingredients on the table and the broth both matter. Check the stock, dipping sauces and marinated meat before you order. Where several diners share a grill or pot, ask which utensils are used for each dish.",
                "It is also relaxed, unhurried and easy to scale from a family of four to a big birthday table — which is why steamboat is such a popular pick for celebrations, reunions and cold-aircon weeknights."] },
       { h2: "Soup bases, and the mala question",
         body: ["Half the fun of steamboat is the broth, and most places let you split the pot into two or more bases. The flavour of a base does not by itself make a meal halal — what matters is the stock and seasonings used — but it helps to know the usual line-up so you can order with confidence.",
@@ -699,7 +700,7 @@ const rawPosts: RawPost[] = [
     answer:
       "Halal fine dining in Singapore now spans modern European tasting menus, Japanese omakase-style counters, Middle Eastern grills and elevated modern Malay — at MUIS-certified or Muslim-owned restaurants built for celebrations. Expect degustation sets with juice or mocktail pairings instead of wine. Always confirm the specific outlet on the MUIS HalalSG register and book well ahead.",
     datePublished: "2026-06-05",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 7,
     tags: ["Fine dining", "Food guides"],
@@ -744,7 +745,7 @@ const rawPosts: RawPost[] = [
     faq: [
       { q: "Is there halal fine dining in Singapore?", a: "Yes — there is a growing number of halal fine-dining restaurants, including degustation menus, omakase-style counters and halal steakhouses, that are MUIS-certified or Muslim-owned. Because certification is outlet-specific, confirm the exact venue on the MUIS HalalSG register before you book." },
       { q: "What should I check at a halal fine-dining restaurant?", a: "The subtle risks at the high end are alcohol and non-halal meat — wine in sauces, sake or mirin in Japanese courses, liqueur in desserts, and charcuterie on tasting sets. A MUIS-certified kitchen has cleared all of these, which is why certification matters more as the cooking gets fancier." },
-      { q: "Do halal fine-dining restaurants offer wine pairings?", a: "No — certified and Muslim-owned fine-dining restaurants don’t serve alcohol. Instead, many offer thoughtful juice, tea or mocktail pairings designed to match each course of a degustation menu, so you still get the pairing experience without the wine." },
+      { q: "Do halal fine-dining restaurants offer wine pairings?", a: "Ask the restaurant about the pairing offered with your particular set menu. Some menus offer juice, tea or alcohol-free drinks. A statement about Muslim ownership alone does not establish what the restaurant serves." },
       { q: "How much does halal fine dining cost in Singapore?", a: "It spans a wide range. An elevated set dinner typically starts in the mid-double-digits per head at the accessible end and climbs into the hundreds for premium omakase or wagyu-led menus. Confirm the exact set price and number of courses when you reserve." },
       { q: "Where can I celebrate a special occasion with a halal meal?", a: "Filter for fine-dining and certified options on Humble Halal, sort by rating or the halal-confidence score, and open the map to find a special-occasion halal restaurant near you. Book early for weekends and festive dates." },
     ],
@@ -760,7 +761,7 @@ const rawPosts: RawPost[] = [
     answer:
       "Halal steak in Singapore is served at MUIS-certified and Muslim-owned steakhouses and Western grills, from affordable hotplate sets to dry-aged ribeye and wagyu. The details matter: halal-slaughtered beef, no pork or bacon on shared grills, and no wine or alcohol in sauces and marinades. Always confirm the outlet on the MUIS HalalSG register.",
     datePublished: "2026-06-04",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 7,
     tags: ["Steak", "Western", "Food guides"],
@@ -776,7 +777,7 @@ const rawPosts: RawPost[] = [
                   "No red wine, port or brandy in sauces and reductions",
                   "No alcohol in marinades, basting butter or peppercorn sauce"] },
       { h2: "Cuts and grades, decoded",
-        body: ["Part of the fun of a steakhouse is choosing your cut — leaner or richer, everyday or special. Here’s the shorthand, all of it halal when the beef is certified and the kitchen is clean."],
+        body: ["Ribeye, sirloin and tenderloin describe cuts. Before choosing one, check the source of the beef, what goes into the sauce or basting butter, and how the grill is used."],
         bullets: ["Ribeye — richly marbled and forgiving, a crowd favourite",
                   "Sirloin — firmer and beefy, a solid everyday choice",
                   "Tenderloin (fillet) — the leanest and most tender cut",
@@ -803,7 +804,7 @@ const rawPosts: RawPost[] = [
     ],
     faq: [
       { q: "Is there halal steak in Singapore?", a: "Yes — several halal steakhouses and Western grills serve certified beef, from affordable hotplate sets to wagyu. Because grills often handle pork and alcohol too, confirm the outlet is MUIS-certified on HalalSG before dining." },
-      { q: "Is wagyu halal?", a: "Wagyu is halal when the beef is halal-slaughtered and the restaurant is certified — the marbling and grade don’t affect its halal status, only the slaughter and the kitchen do. Look for MUIS-certified halal steakhouses on Humble Halal." },
+      { q: "Is wagyu halal?", a: "Wagyu describes the cattle, not the slaughter or cooking method. Check the beef supply, marinade, sauce and grill at the restaurant. A current MUIS listing for the exact outlet provides independent assurance." },
       { q: "Can steak sauces be non-halal?", a: "Yes — classic steak sauces and reductions often use red wine, port or brandy, and some basting butters contain alcohol. A MUIS-certified kitchen uses halal versions; if in doubt, ask the outlet to confirm the sauce is alcohol-free." },
       { q: "What’s the difference between a halal and a “no pork” steakhouse?", a: "“No pork” only means pork isn’t on the menu — it says nothing about the beef’s slaughter or wine in the sauces. MUIS certification verifies the whole chain, from the meat’s source to the grill and store cupboard. Certified is the only official assurance." },
       { q: "How much does halal steak cost in Singapore?", a: "It ranges widely. Hotplate and sizzling-plate sets sit at the affordable end, dedicated grills with imported cuts are mid-range, and dry-aged or premium wagyu steaks are a splurge. Check the outlet’s menu for current prices before you go." },
@@ -867,224 +868,80 @@ const rawPosts: RawPost[] = [
   {
     slug: "best-halal-breakfast-singapore",
     title: "Best Halal Breakfast Spots in Singapore",
-    dek: "Ten verified halal and Muslim-owned breakfast and brunch spots, with current addresses, opening times and what to order.",
-    answer:
-      "For an early halal breakfast, start with All Things Delicious, Penny University, Small Batch or The Tree Café at 100AM. Weekend brunch standouts include The Secret Garden, Pancake & Waffle Place and Good Bites. Every place below was checked against a current first-party website or live venue source in July 2026; halal claims and outlet details are stated separately so you can choose with confidence.",
+    dek: "Four Singapore breakfast stops with serving times, exact addresses and dated outlet checks, from 8am on Arab Street to weekend brunch in Bishan.",
+    answer: "All Things Delicious serves breakfast from 8am on Arab Street. At weekends, Good Bites has brunch in Bishan from 9am. Both restaurants had matching MUIS records on 10 December 2026. Two Kampong Glam cafés also publish weekend menus and identify themselves as Muslim-owned businesses serving halal food.",
     datePublished: "2026-06-02",
-    dateModified: "2026-07-16",
+    dateModified: "2026-12-10",
     author: AUTHOR,
-    readMins: 13,
+    readMins: 4,
     tags: ["Breakfast", "Brunch", "Food guides", "Best of"],
     sections: [
       {
-        h2: "How we chose these 10 breakfast spots",
+        h2: "How to choose a breakfast stop",
         body: [
-          "A useful breakfast list has to do more than repeat popular café names. We checked that each venue is operating, matched the address to a current outlet source, confirmed that it genuinely serves breakfast or brunch, and separated MUIS certification from Muslim-owned or halal-friendly claims. Opening hours and menus can still change, so use the links below and check again before a special trip.",
-          "The ranking balances food, breakfast relevance, trust signals, location and variety. It includes early openers, weekend-only brunches and a few late-morning choices for readers who use “breakfast” and “brunch” interchangeably.",
+          "For an early weekday breakfast, start on Arab Street. For a weekend meal, there are two other choices within walking distance around Kandahar and Baghdad streets, while Good Bites is an option if you are already in Bishan.",
+          "The first two restaurants below had matching premises and restaurant records in the MUIS register on 10 December 2026. The other two are listed separately on the strength of their operators’ statements about ownership and halal food preparation. Certification and breakfast hours were checked separately.",
         ],
-        bullets: [
-          "MUIS-certified means the specific operation says it holds official Singapore halal certification",
-          "Muslim-owned is an ownership and trust signal, not the same as MUIS certification",
-          "Halal-friendly is the venue’s own description and should be treated as self-declared",
+        links: [{ label: "Search the MUIS establishments register by name and unit", href: "https://halal.muis.gov.sg/halal/establishments" }],
+      },
+      {
+        h2: "All Things Delicious on Arab Street · breakfast from 8am",
+        body: [
+          "All Things Delicious lists all-day breakfast from 8am. If you are meeting friends before the shops open in Kampong Glam, give them the address of the restaurant: 34 Arab Street, #01-01, Singapore 199733. Check the closure calendar if you are planning to visit on the last Monday of the month.",
+          "MUIS listed All Things Delicious at this address as a restaurant, record EERX21070012654, on 10 December 2026.",
+        ],
+        links: [
+          { label: "All Things Delicious restaurant menus", href: "https://allthingsdelicious.sg/pages/restaurant-menus" },
+          { label: "Restaurant opening hours and monthly closure", href: "https://restaurant.allthingsdelicious.sg/pages/our-location" },
         ],
       },
       {
-        h2: "1. All Things Delicious — Arab Street",
+        h2: "Good Bites in Bishan · weekend and public-holiday brunch",
         body: [
-          "All Things Delicious is the strongest all-rounder on this list: it opens early, serves brunch all day and operates from a characterful Kampong Gelam shophouse. The bakery-café states that all its facilities and products are MUIS halal-certified, so it pairs a high-confidence halal signal with a genuinely breakfast-led menu.",
-          "Go for shakshouka, brioche French toast, pastries or one of the substantial all-day brunch plates. It is especially convenient for a breakfast before exploring Sultan Mosque, Haji Lane and the rest of Kampong Gelam.",
+          "Good Bites serves its brunch menu from 9am to 4pm on weekends and public holidays. Find the café on Level 3 of Bishan Sports Hall at 5 Bishan Street 14, #03-01, Singapore 579783. The weekend service is the reason to choose this branch for a morning meal.",
+          "MUIS listed GOOD BITES at this unit as a restaurant, record EERN21060012501, on 10 December 2026.",
         ],
-        bullets: [
-          "34 Arab Street, #01-01, Singapore 199733",
-          "+65 6291 4252",
-          "Daily, 8am–10pm; the venue says it closes on the last Monday of each month",
-          "Halal status: MUIS halal-certified, according to the business",
-        ],
-        links: [
-          { label: "View directory listing", href: "/business/all-things-delicious" },
-          { label: "Official website", href: "https://restaurant.allthingsdelicious.sg/" },
-          { label: "Instagram", href: "https://www.instagram.com/allthingsdelicioussg/" },
-          { label: "TikTok", href: "https://www.tiktok.com/@allthingsdelicioussg" },
-        ],
-        socialUrl: "https://www.tiktok.com/@allthingsdelicioussg/video/7528376445261958407",
-        socialLabel: "All Things Delicious on Arab Street",
+        links: [{ label: "Good Bites brunch service and menu", href: "https://www.goodbites.com.sg/" }],
       },
       {
-        h2: "2. Penny University — Jalan Klapa",
+        h2: "Pancake & Waffle Place · weekend breakfast on Kandahar Street",
         body: [
-          "Penny University has moved on from the old East Coast address found in many older roundups. Its current flagship is at Jalan Klapa, where the specialty coffeehouse serves brunch from 8am to 4pm alongside a serious coffee programme.",
-          "The menu covers Turkish eggs, several eggs Benedict variations, a Builder’s Breakfast, French toast, Moroccan baked eggs and chicken and waffles. This is the pick for diners who care as much about the coffee as the plate.",
+          "For pancakes before noon, the operator lists weekend breakfast from 9am to noon at 56 Kandahar Street, Singapore 198904. The menu includes sambal baked beans with scrambled eggs. Check the breakfast menu specifically when planning a Saturday or Sunday visit.",
+          "The business describes itself as Muslim-owned and says it serves halal food. This entry is based on that operator statement. We did not verify a MUIS restaurant certificate for this address on 10 December 2026.",
         ],
-        bullets: [
-          "17 Jalan Klapa, Singapore 199329",
-          "Second outlet: Wisma Geylang Serai, 1 Engku Aman Turn, #01-06, Singapore 408528",
-          "Brunch is served from 8am–4pm; confirm each outlet’s closing time before visiting",
-          "Halal status: presented as a halal specialty coffee and brunch café by the business",
-        ],
-        links: [
-          { label: "View directory listing", href: "/business/penny-university-jalan-klapa" },
-          { label: "Official website", href: "https://www.pennyuniversitysg.com/" },
-          { label: "Brunch menu", href: "https://www.pennyuniversitysg.com/menu?menu=brunch" },
-        ],
-        socialUrl: "https://www.tiktok.com/@pennyuniversitysg/video/7453106439209454866",
-        socialLabel: "Penny University brunch",
+        links: [{ label: "Operator’s breakfast menu and ownership statement", href: "https://www.pancakeandwaffleplace.com.sg/" }],
       },
       {
-        h2: "3. Small Batch — Singapore Botanic Gardens",
+        h2: "The Secret Garden by Zeekri · pastry or weekend brunch",
         body: [
-          "Small Batch earns its place for setting as much as food. It sits beside Jacob Ballas Children’s Garden and opens at 8am, making it an easy pairing with a morning walk or a family visit to the gardens.",
-          "The Build Your Own Board lets you assemble eggs, proteins, vegetables and something sweet instead of committing to a fixed big breakfast. The Black Hole Group describes Small Batch as halal-friendly; that is a self-declared status rather than a MUIS certification claim.",
-        ],
-        bullets: [
-          "1H Cluny Road, #01-K1, Jacob Ballas Children’s Garden, Singapore 259604",
-          "ask@batch.sg",
-          "Tuesday–Friday, 8am–5pm; Saturday–Sunday, 8am–6pm; closed Monday except public holidays",
-          "Halal status: halal-friendly, according to the business",
+          "The Secret Garden lists pastry and coffee daily from 9am to 11.30am. For its full brunch menu, choose Saturday or Sunday from 9am to 12.30pm. The address is 19 Baghdad Street, #01-19, Singapore 199658.",
+          "The operator describes the brasserie as Muslim-owned and its French cuisine as halal. Its SMCCI Muslim-owned establishment credential relates to ownership. We did not verify a MUIS restaurant certificate for this unit on 10 December 2026.",
         ],
         links: [
-          { label: "View directory listing", href: "/business/small-batch-botanic-gardens" },
-          { label: "Official website", href: "https://www.batch.sg/" },
+          { label: "The Secret Garden’s ownership and service details", href: "https://www.tsgbyzeekri.com/" },
+          { label: "Weekend brunch menu", href: "https://www.tsgbyzeekri.com/menu" },
         ],
       },
       {
-        h2: "4. The Secret Garden by Zeekri — Baghdad Street",
+        h2: "The Tree Café at 100AM · check morning service before travelling",
         body: [
-          "The Secret Garden is the refined weekend choice: a floral French-inspired brasserie with a dedicated Saturday and Sunday brunch menu. The Garden Breakfast, French omelette, smoked salmon eggs Benedict, Croque Madame and buckwheat French Fold make this one of the more distinctive halal brunch menus in Kampong Gelam.",
-          "The restaurant identifies itself as a Muslim-owned establishment certified by the Singapore Malay Chamber of Commerce and Industry. That is not the same scheme as MUIS halal certification, so we label it Muslim-owned rather than MUIS-certified.",
-        ],
-        bullets: [
-          "19 Baghdad Street, #01-19, Singapore 199658",
-          "+65 6980 3330; reservations +65 9189 5663; info@tsgbyzeekri.com",
-          "Pastry and coffee daily from 9am; weekend brunch Saturday–Sunday, 9am–12.30pm",
-          "Halal status: Muslim-owned; SMCCI Muslim-Owned Establishment listing stated by the business",
+          "The Tree Café’s branch page lists an 11.30am opening, while the mall lists an 8am opening on weekdays. We could not confirm an 8am breakfast service. Call the branch on 8027 1776 before planning an early visit.",
+          "Certification is a separate question. MUIS listed The Tree Cafe at 100 Tras Street, #01-01, 100AM, Singapore 079027, as a restaurant under record EERT26050000057 on 10 December 2026.",
         ],
         links: [
-          { label: "View directory listing", href: "/business/the-secret-garden-by-zeekri" },
-          { label: "Official website", href: "https://www.tsgbyzeekri.com/" },
-          { label: "Brunch menu", href: "https://www.tsgbyzeekri.com/menu" },
-          { label: "Social links", href: "https://linktr.ee/tsgbyzeekri" },
-        ],
-      },
-      {
-        h2: "5. Pancake & Waffle Place — Kandahar Street",
-        body: [
-          "Pancake & Waffle Place is built for a proper weekend breakfast rather than a token brunch section. Its Saturday and Sunday breakfast menu lets you choose pancakes or waffles with sambal baked beans, Florentine eggs, beef sausage and beef bacon, country fried chicken, Turkish eggs or kaya and soft-boiled eggs.",
-          "The restaurant states that it is 100% Muslim-owned and serves halal food. It is also close enough to Sultan Mosque to work naturally into a Kampong Gelam morning.",
-        ],
-        bullets: [
-          "56 Kandahar Street, Singapore 198904",
-          "+65 6518 9368; WhatsApp +65 8453 0523",
-          "Weekend breakfast Saturday–Sunday, 9am–12pm; venue open noon–10pm weekdays and 9am–10pm weekends",
-          "Halal status: 100% Muslim-owned, according to the business",
-        ],
-        links: [
-          { label: "View directory listing", href: "/business/pancake-and-waffle-place" },
-          { label: "Official website", href: "https://www.pancakeandwaffleplace.com.sg/" },
-        ],
-      },
-      {
-        h2: "6. Good Bites — Bishan Sports Hall",
-        body: [
-          "Good Bites is the heartland option with unusually long hours. On weekends it opens at 9am and serves brunch plates such as a full breakfast-style waffle, chicken and waffles, pasta, burgers and desserts; it then stays open into the early morning for the supper crowd.",
-          "The venue is commonly presented as halal-certified, but certification is outlet-specific and changes over time. Check the displayed certificate or HalalSG listing if you require current MUIS confirmation.",
-        ],
-        bullets: [
-          "5 Bishan Street 14, #03-01, Bishan Sports Hall, Singapore 579783",
-          "+65 6970 0233; hello@goodbites.com.sg",
-          "Monday–Friday, 11am–5am; Saturday–Sunday and public holidays, 9am–5am; last order is earlier",
-          "Halal status: venue is presented as halal-certified; verify the current outlet record before visiting",
-        ],
-        links: [
-          { label: "View directory listing", href: "/business/good-bites-bishan" },
-          { label: "Official website", href: "https://www.goodbites.com.sg/" },
-          { label: "Instagram", href: "https://www.instagram.com/goodbitessg/" },
-        ],
-      },
-      {
-        h2: "7. The Tree Café — 100AM Mall",
-        body: [
-          "For this guide, choose The Tree Café at 100AM rather than the better-known Century Square branch: 100AM is the outlet with a dedicated 8am to 10am breakfast menu. It is a practical CBD option for local breakfast dishes before work, while the wider menu continues into the day.",
-          "The brand says its outlets are halal-certified except 100AM, which is pending certification. That makes this specific breakfast outlet a lower-confidence choice until the certification is complete, and the distinction matters.",
-        ],
-        bullets: [
-          "100 Tras Street, #01-01, 100AM Mall, Singapore 079027",
-          "+65 8027 1776; thetreecafesg@gmail.com",
-          "Breakfast menu, 8am–10am; main opening hours listed as 11am–9.30pm",
-          "Halal status: 100AM pending certification, according to the brand; other listed outlets are stated as certified",
-        ],
-        links: [
-          { label: "View directory listing", href: "/business/the-tree-cafe-100am" },
-          { label: "Official website", href: "https://www.thetreecafesg.com/" },
-          { label: "Instagram", href: "https://www.instagram.com/thetreecafesg/" },
-          { label: "TikTok", href: "https://www.tiktok.com/@thetreecafesg" },
-        ],
-      },
-      {
-        h2: "8. Wooly’s Bagels — Arab Street",
-        body: [
-          "Wooly’s is a strong late-breakfast choice when you want something portable and filling. The Muslim-owned bagel shop is known for oversized combinations such as the GTFBagel with chicken ham, scrambled egg, hash brown and truffle mayonnaise, plus an otah bagel with egg and coconut chilli mayonnaise.",
-          "It opens at 10.30am, so this is brunch rather than an early start. The Arab Street location also makes it an easy alternative when the traditional breakfast window has already passed.",
-        ],
-        bullets: [
-          "27 Arab Street, Singapore 199726",
-          "Daily, 10.30am–8.30pm",
-          "Halal status: Muslim-owned",
-          "Best for: filled bagels, takeaway brunch and Kampong Gelam café hopping",
-        ],
-        links: [
-          { label: "View directory listing", href: "/business/woolys-bagels-arab-street" },
-          { label: "Instagram", href: "https://www.instagram.com/woolysbagels/" },
-        ],
-      },
-      {
-        h2: "9. Fika Swedish Café & Bistro — Beach Road",
-        body: [
-          "Fika brings something different to the list: Muslim-owned Swedish food in a cosy two-storey shophouse. Swedish pancakes, waffles, pastries and coffee make sense for a late breakfast, while the meatballs and savoury Scandinavian plates suit a more substantial brunch.",
-          "The café opens at 11am, so do not choose it for an early morning meal. Fika’s official site states that it is owned and operated by Muslims.",
-        ],
-        bullets: [
-          "257 Beach Road, Singapore 199539",
-          "+65 6396 9096; info@fikacafe.com",
-          "Sunday–Thursday, 11am–9pm; Friday–Saturday, 11am–10pm",
-          "Halal status: Muslim-owned, according to the business",
-        ],
-        links: [
-          { label: "View directory listing", href: "/business/fika-swedish-cafe-beach-road" },
-          { label: "Official website", href: "https://www.fikacafe.com/" },
-          { label: "Instagram", href: "https://www.instagram.com/fikacafesg/" },
-        ],
-      },
-      {
-        h2: "10. The Malayan Council — Bussorah Street",
-        body: [
-          "The Malayan Council is the indulgent late-brunch entry. It is better known for Malay-Western comfort food, large sharing plates and cakes than for an early breakfast service, but the Bussorah branch works for groups that want their first meal closer to lunchtime.",
-          "The restaurant describes itself as halal dining, and the current Bussorah outlet opens at 11am. Choose this for a substantial group meal, not coffee at sunrise.",
-        ],
-        bullets: [
-          "71 Bussorah Street, Singapore 199484",
-          "Daily, 11am–11pm",
-          "Halal status: presented as halal dining by the business",
-          "Best for: generous fusion plates, group brunch and cakes",
-        ],
-        links: [
-          { label: "View directory listing", href: "/business/the-malayan-council-bussorah" },
-          { label: "Official website", href: "https://themalayancouncil.sg/" },
-          { label: "Instagram", href: "https://www.instagram.com/themalayancouncil.sg/" },
+          { label: "The Tree Café’s 100AM branch hours", href: "https://www.thetreecafesg.com/location-100am" },
+          { label: "100AM mall’s listing for the same unit", href: "https://www.100am.com.sg/directory/the-tree-cafe/" },
         ],
       },
     ],
     faq: [
-      { q: "What is the best early halal breakfast café in Singapore?", a: "All Things Delicious opens at 8am daily, Penny University serves brunch from 8am, and Small Batch opens at 8am from Tuesday to Sunday. The Tree Café at 100AM advertises an 8am–10am breakfast menu, but says that outlet’s halal certification is pending." },
-      { q: "Which halal breakfast places are open on weekends?", a: "All Things Delicious, Penny University, Small Batch, The Secret Garden, Pancake & Waffle Place and Good Bites all serve breakfast or brunch on weekends. Check same-day hours before travelling because public-holiday and private-event schedules can change." },
-      { q: "Which breakfast spots are MUIS halal-certified?", a: "All Things Delicious explicitly states that its facilities and products are MUIS halal-certified. Other entries may be Muslim-owned, self-described as halal or halal-friendly, or pending outlet certification. Always confirm the exact outlet on the official HalalSG register when current MUIS certification is important to you." },
-      { q: "Is Muslim-owned the same as MUIS halal-certified?", a: "No. Muslim-owned identifies the ownership of a business; MUIS certification is an official audit and certificate for a specific operation or outlet. Both are useful signals, but they should not be presented as interchangeable." },
-      { q: "Where can I get halal pancakes or waffles for breakfast?", a: "Pancake & Waffle Place serves a dedicated breakfast menu from 9am to noon on Saturdays and Sundays. Good Bites also serves weekend brunch and chicken and waffles, while Fika offers Swedish pancakes and waffles from 11am." },
-      { q: "How current are the addresses and hours in this guide?", a: "The venue details were checked against current first-party websites or live venue sources on 16 July 2026. Restaurants can still change hours, menus and certification, so follow the official link and verify again before a special journey." },
+      { q: "Where can I have an early halal breakfast in Singapore?", a: "All Things Delicious lists an 8am start for breakfast at 34 Arab Street. Check its monthly closure before travelling." },
+      { q: "Which breakfast stops in this guide have matching MUIS records?", a: "All Things Delicious at 34 Arab Street #01-01 and Good Bites at Bishan Sports Hall #03-01 matched the MUIS register on 10 December 2026. The Tree Café at 100AM also matched, but its early breakfast service could not be confirmed." },
+      { q: "Where can I get weekend pancakes or waffles?", a: "Pancake & Waffle Place on Kandahar Street advertises breakfast from 9am to noon on Saturdays and Sundays. The operator describes itself as Muslim-owned and says it serves halal food." },
+      { q: "How do the Muslim-owned entries differ from the certified ones?", a: "For the certified entries, we matched the restaurant’s name and unit to MUIS. For the other two, we cite the operator’s own statements about ownership and food. These are different sources of evidence." },
     ],
-    related: ["best-halal-restaurants-singapore-2026", "best-halal-cafes-singapore"],
+    related: ["halal-food-bugis-arab-street", "best-halal-cafes-singapore"],
     dropcap: true,
-    pullQuote: "“A useful breakfast guide tells you not only what to order, but which outlet, what time and what its halal claim actually means.”",
-    pullQuoteBy: "The Humble Halal Team",
   },
   {
     slug: "halal-food-jewel-changi-airport",
@@ -1159,13 +1016,13 @@ const rawPosts: RawPost[] = [
     answer:
       "To tell if something is halal in Singapore, check whether it holds MUIS certification on the HalalSG register, and watch for non-halal ingredients like pork-derived gelatine, alcohol used in cooking, and non-halal meat. When in doubt, treat it as not certified and verify on MUIS HalalSG. For popular brands, start with Humble Halal’s “Is it halal?” checker.",
     datePublished: "2026-05-31",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 7,
     tags: ["Halal basics", "How-to", "Guides"],
     sections: [
       { h2: "Start with certification",
-        body: ["The fastest, most reliable check is the MUIS HalalSG register. If a food product or eatery is certified, it’s listed there. If it isn’t listed, it isn’t MUIS-certified — regardless of any “no pork” signage or a Muslim-sounding name. Certification is outlet-specific and expires, so check the exact business or product rather than assuming a brand is halal everywhere it appears."] },
+        body: ["For a Singapore restaurant, search the MUIS establishments register by trading name, operator or postcode and match the unit. For food packages, check the exact product, manufacturer and relevant certification body. A missing search result means you have not yet verified the claim."] },
       { h2: "Reading labels & E-numbers",
         body: ["For packaged food, the ingredient list is your next best tool. A few additives are commonly animal-derived and worth a closer look, though many are plant- or synthetic-sourced too — which is exactly why certification, which traces the actual source, beats guessing from a label alone."],
         bullets: ["E471 (mono- and diglycerides) — can be animal- or plant-derived",
@@ -1181,7 +1038,7 @@ const rawPosts: RawPost[] = [
                   "Non-halal meat, broth or stock — even without any pork",
                   "Cross-contamination — shared fryers, grills and utensils"] },
       { h2: "Eating out vs packaged products",
-        body: ["The two situations call for slightly different habits. For packaged products, read the label and look for the MUIS mark or an approved overseas certification recognised by MUIS. For eateries, the register is what counts — a certified outlet has been assessed end to end, while a “Muslim-owned” or “no pork, no lard” place is self-declared. Remember the nuance: MUIS-certified is not the same as Muslim-owned, which is not the same as self-declared halal-friendly."] },
+        body: ["The two situations call for slightly different habits. For packaged products, read the label and look for the MUIS mark or an approved overseas certification recognised by MUIS. For eateries, the register is what counts — a certified outlet has been assessed end to end, while a “Muslim-owned” or “no pork, no lard” place is self-declared. Remember the nuance: MUIS-certified is not the same as Muslim-owned, which is not the same as self-declared halal-friendly."], links: [{ label: "MUIS guidance on ethanol in flavourings", href: "https://www.muis.gov.sg/resources/khutbah-and-religious-advice/fatwa/ethanol--english/" }] },
       { h2: "Is [brand] halal? Using the checker",
         body: ["For specific brands and products, Humble Halal maintains an “Is it halal?” checker that cites the MUIS HalalSG status of popular Singapore food brands. Use it as a fast starting point, then confirm on the official register — because a brand can be certified for some products or outlets and not others. To search HalalSG directly, look up the exact company or product name and check the certificate is current."] },
       { h2: "When in doubt, default to not certified",
@@ -1190,7 +1047,7 @@ const rawPosts: RawPost[] = [
     faq: [
       { q: "Is gelatin halal?", a: "Gelatine is often pork-derived and therefore not halal, but halal versions made from beef or fish gelatine exist. Check the product’s certification or the stated source — if it just says “gelatine” with no source, treat it as unverified." },
       { q: "Is kombucha halal?", a: "Kombucha contains trace alcohol from fermentation, and scholarly views differ. Some products are certified halal and others are not, so check the specific product and its certification rather than assuming." },
-      { q: "Is vanilla extract halal?", a: "Traditional vanilla extract is made with alcohol, which can make a bake non-halal. Halal bakeries use alcohol-free vanilla or vanilla paste. For packaged goods, check the ingredient list or look for certification." },
+      { q: "Is vanilla extract halal?", a: "Vanilla paste, extract and essence are different forms of flavouring, and their ingredients vary. Check the particular product or ask the bakery which flavouring it uses. MUIS has specific conditions for ethanol used as a solvent in flavourings." },
       { q: "Is soy sauce halal?", a: "Many soy sauces are fine, but some are brewed with added alcohol or list it among the ingredients. Check the label for alcohol content, or choose a MUIS-certified soy sauce to be sure." },
       { q: "Is cheese halal?", a: "It depends on the rennet used. Cheese made with non-halal animal rennet isn’t halal, while cheese using microbial or halal rennet is. Look for certification or a clearly stated rennet source." },
       { q: "How do I know if a brand is halal?", a: "Check the brand on the MUIS HalalSG register, or start with Humble Halal’s “Is it halal?” checker, which cites each brand’s certification status. Certification can be product- or outlet-specific, so always confirm the current certificate on HalalSG." },
@@ -1205,9 +1062,9 @@ const rawPosts: RawPost[] = [
     title: "Halal Food at Bugis & Arab Street",
     dek: "The halal food heartland — Bugis, Kampong Glam, Arab Street and Haji Lane, from Middle Eastern grills to Malay heritage and modern cafés.",
     answer:
-      "Bugis, Kampong Glam and Arab Street are among Singapore’s best areas for halal food — Middle Eastern grills, Turkish kebabs, Malay heritage kitchens, Indian-Muslim classics, shisha cafés and modern dessert spots, many MUIS-certified or Muslim-owned. From Bugis MRT it is a short walk. Browse the area on Humble Halal and sort by halal-confidence score to plan.",
+      "Bugis MRT is a useful starting point for Arab Street and Kampong Glam. Look for Middle Eastern grills around Bussorah Street, Malay rice dishes near the mosque, or coffee and dessert along the surrounding streets. Confirm the exact premises before choosing a halal meal.",
     datePublished: "2026-05-30",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 7,
     tags: ["Bugis", "Areas", "Food guides", "Kampong Glam"],
@@ -1221,7 +1078,7 @@ const rawPosts: RawPost[] = [
                   "Turkish kebabs & baklava — döner, pide and syrup-soaked desserts",
                   "Malay heritage & nasi padang — heartland classics and generous rice spreads",
                   "Indian-Muslim — biryani, murtabak and prata for a hearty, quick meal",
-                  "Shisha cafés & modern dessert spots — late-night lounging and photogenic sweets"] },
+                  "Coffee and dessert — look for a café serving the pastries you want"] },
       { h2: "Certified vs Muslim-owned here",
         body: ["Kampong Glam is heavily Muslim-owned, which is reassuring — but Muslim-owned and MUIS-certified are not the same thing. Certification verifies the whole kitchen, ingredients and supply chain; ownership tells you who runs the place. Both are meaningful, and certified simply sits highest on the halal-confidence score.",
                "Watch the usual quiet culprits even at a Muslim-owned spot: alcohol used in cooking, gelatine in desserts, or non-halal meat at a café that is not certified. When in doubt, ask, and confirm the specific outlet rather than assuming the whole street is uniform."],
@@ -1236,7 +1093,7 @@ const rawPosts: RawPost[] = [
         bullets: ["Date night — atmospheric grills and dessert cafés along the quieter lanes",
                   "Groups & family — Malay rice spreads and mezze platters built for sharing",
                   "Ramadan — the nearby Geylang Serai bazaar and iftar crowds make evenings buzz; book ahead",
-                  "Casual hangs — shisha cafés and coffee spots for lingering after a meal"] },
+                  "After a meal — stop for coffee or share a dessert"] },
       { h2: "Plan it with Humble Halal",
         body: ["Instead of relying on a static list, plan with the directory. Browse the Bugis and Kampong Glam area on Humble Halal, filter by cuisine, and open the map to see grills, cafés and heritage kitchens clustered around the mosque. Sort by halal-confidence score to lead with certified outlets, use the “Open now” filter for late-night dessert runs, and check the “Is it halal?” brand checker if you are unsure — so every stop on your Arab Street crawl is one you can trust."] },
     ],
@@ -1376,7 +1233,7 @@ const rawPosts: RawPost[] = [
     answer:
       "Halal dim sum in Singapore is served at MUIS-certified and Muslim-owned restaurants that recreate siew mai, har gow, bao and carrot cake with halal ingredients and no pork. Traditional dim sum leans heavily on pork and lard, so certification really matters here. Confirm the specific outlet on the MUIS HalalSG register before dining.",
     datePublished: "2026-05-27",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 7,
     tags: ["Dim sum", "Chinese", "Food guides"],
@@ -1397,7 +1254,7 @@ const rawPosts: RawPost[] = [
         bullets: ["Chicken or prawn siew mai — the trolley staple",
                   "Har gow — plump steamed prawn dumplings",
                   "Chicken char siew bao — soft, fluffy barbecue buns",
-                  "Chee cheong fun — silky rice rolls with prawn or char siew",
+                  "Chee cheong fun — steamed rice rolls; ask whether the filling is prawn or verified halal chicken char siew",
                   "Carrot cake & radish cake — pan-fried, savoury and moreish",
                   "Lo mai kai & egg tarts — glutinous chicken rice and a sweet finish"] },
       { h2: "Weekend brunch, families and halal Chinese crossover",
@@ -1420,7 +1277,7 @@ const rawPosts: RawPost[] = [
       { q: "Is there halal dim sum in Singapore?", a: "Yes — several halal dim sum restaurants serve pork-free siew mai, har gow, bao and carrot cake using halal ingredients. Many sit within broader halal Chinese or zi char kitchens. Confirm the outlet is MUIS-certified on the HalalSG register before dining." },
       { q: "Is dim sum halal?", a: "Traditional dim sum often contains pork and lard, so it isn’t halal unless the restaurant is certified halal and uses halal ingredients throughout. The safe move is to look for MUIS-certified halal dim sum rather than assuming from the menu. Check the listing on Humble Halal." },
       { q: "Is char siew halal?", a: "Traditional char siew is barbecued pork, so it isn’t halal. Halal kitchens recreate the sweet-savoury flavour using chicken char siew for bao and rice rolls. If it’s labelled simply as char siew at a non-certified spot, assume it’s pork unless told otherwise." },
-      { q: "Is har gow halal?", a: "Har gow are prawn dumplings, so the filling itself contains no pork. It’s still only halal if the whole kitchen is certified — shared steamers, stocks and pastry can involve non-halal ingredients. Order har gow with confidence at a MUIS-certified halal dim sum restaurant." },
+      { q: "Is har gow halal?", a: "Har gow are prawn dumplings, but the filling can also include pork fat or cooking wine. Ask about the entire filling, not just the prawns, as well as the dough and shared steamers. One way to verify the kitchen is to check its exact outlet in the MUIS register." },
       { q: "What is halal dim sum made of?", a: "Halal dim sum swaps pork for chicken, beef, prawn and vegetable fillings, and uses vegetable oils instead of lard. Expect chicken or prawn siew mai, chicken char siew bao, har gow, carrot cake and egg tarts — the same classics, reworked to be fully halal." },
       { q: "Where can I find halal dim sum in Singapore?", a: "Browse the halal dim sum and Chinese listings on Humble Halal, filter by neighbourhood, and sort by the halal-confidence score to find certified spots near you. New certified places are added over time, so the directory stays current." },
     ],
@@ -1788,7 +1645,8 @@ const rawPosts: RawPost[] = [
     title: "Halal Mala in Singapore: Where to Get Your Mala Xiang Guo Fix",
     dek: "Mala is one of Singapore's favourite flavours — here's how to find genuinely halal mala xiang guo and hotpot, and how to tell if a stall is really halal.",
     answer:
-      "Halal mala is widely available in Singapore through Muslim-run stalls and MUIS-certified outlets that serve mala xiang guo (dry stir-fried) and mala hotpot. Because classic mala stalls often share woks with non-halal meat, look for a dedicated halal-certified or Muslim-owned stall rather than assuming — check for the MUIS certificate or the Muslim-Owned label, and confirm there's no pork or lard in the base.",
+      "For mala xiang guo, check the meat, paste and wok at the stall where your bowl will be cooked. For mala soup, ask about the base stock too. Match the stall’s trading name and unit when checking its MUIS certification.",
+    dateModified: "2026-12-10",
     datePublished: "2026-07-16",
     author: AUTHOR,
     readMins: 7,
@@ -1797,11 +1655,15 @@ const rawPosts: RawPost[] = [
       {
         h2: "Is mala halal?",
         body: [
-          "Mala itself — the numbing-spicy Sichuan seasoning of chillies and peppercorns — is just a spice blend, so the flavour is not the issue. What matters is the meat, the stock and the wok. Many mainstream mala stalls cook pork and non-halal meat in the same equipment, which is why you should seek out a stall that is specifically halal-certified or Muslim-run.",
+          "At Bukit Canberra Hawker Centre, Add More Mala Hot Pot is stall #01-49, 21 Canberra Link, Singapore 756973. On 10 December 2026 it matched MUIS hawker record EEHK20240000124. Chillies and Sichuan peppercorns give mala its heat and numbing flavour. At a pick-and-mix counter, ask how the wok, ladles and stock are used, especially when the kitchen offers several broths.",
+        ],
+        links: [
+          { label: "Bukit Canberra Hawker Centre stall directory", href: "https://bukitcanberrahc.sg/" },
+          { label: "Search the MUIS establishments register", href: "https://halal.muis.gov.sg/halal/establishments" },
         ],
         bullets: [
           "The spice blend is fine — the meat, stock and shared woks are the concern",
-          "Look for a MUIS certificate or the Muslim-Owned label",
+          "Check the specific stall, including its unit or stall number",
           "Confirm no pork, lard or non-halal broth in the base",
         ],
       },
@@ -1839,9 +1701,9 @@ const rawPosts: RawPost[] = [
       },
     ],
     faq: [
-      { q: "Is mala halal in Singapore?", a: "Mala can be halal when it is cooked by a MUIS-certified or Muslim-run stall using halal meat, stock and dedicated equipment. Because many mainstream stalls share woks with pork and non-halal meat, look for certification or the Muslim-Owned label rather than assuming." },
+      { q: "Is mala halal in Singapore?", a: "Mala is a style of seasoning. Whether the dish is halal depends on the stock, meat, sauces and equipment at the stall. Check the exact premises if certification is claimed." },
       { q: "Where can I find halal mala xiang guo?", a: "Halal mala xiang guo is available at Muslim-owned and MUIS-certified stalls across Singapore. Use the Humble Halal directory to filter for halal outlets and open the map to find the nearest one." },
-      { q: "Is mala hotpot halal?", a: "It can be, but the broth matters as much as the ingredients. For hotpot or malatang, confirm the base stock is halal and that no pork or non-halal meat shares the pot — a certified or Muslim-run outlet is the safe choice." },
+      { q: "Is mala hotpot halal?", a: "Ask which ingredients go into the broth and whether the same pot or ladle is used for different stocks. If the operator claims MUIS certification, match its specific location in the register." },
       { q: "What does mala taste like?", a: "Mala is a numbing-and-spicy Sichuan flavour: dried chillies bring the heat while Sichuan peppercorns create a tingling numbness. You can usually choose your spice and numbness level, from mild (xiao la) to very spicy (da la)." },
     ],
     related: ["halal-steamboat-hotpot-singapore", "halal-korean-bbq-singapore"],
@@ -1853,7 +1715,8 @@ const rawPosts: RawPost[] = [
     title: "Halal Mookata in Singapore: The Best Thai BBQ Steamboat Spots",
     dek: "Mookata — the Thai grill-and-steamboat combo — is a halal-friendly favourite. Here's how it works, what to order, and how to find a genuinely halal mookata.",
     answer:
-      "Halal mookata is easy to find in Singapore, with many Muslim-owned and MUIS-certified outlets serving the Thai grill-and-steamboat combo. Mookata pairs a domed charcoal grill with a moat of broth for steamboat, so you cook marinated meats, seafood and vegetables at your table. Look for a MUIS certificate or the Muslim-Owned label and confirm the marinades and broth are halal.",
+      "Mookata combines a domed grill and a channel of broth for meat, seafood and vegetables. When checking a set for two or a larger platter, ask about both the marinated meat and the stock, which share the same pan as the meal cooks.",
+    dateModified: "2026-12-10",
     datePublished: "2026-07-16",
     author: AUTHOR,
     readMins: 7,
@@ -1873,10 +1736,10 @@ const rawPosts: RawPost[] = [
       {
         h2: "Is mookata halal?",
         body: [
-          "The format is naturally suited to halal dining — plenty of Singapore mookata outlets are Muslim-owned or MUIS-certified. The things to verify are the marinated meats, the sauces and the broth, since traditional Thai versions centre on pork. A certified or clearly Muslim-run outlet removes the guesswork.",
+          "Meat juices run from the domed grill into the broth below. Check the source of the sliced meat as well as the marinade, stock and dipping sauces. Match a certificate to the outlet serving your table.",
         ],
         bullets: [
-          "Look for the MUIS certificate or the Muslim-Owned label",
+          "Match the restaurant name and unit to its MUIS record",
           "Confirm marinades, dipping sauces and broth are halal",
           "Halal mookata typically features chicken, beef and seafood",
         ],
@@ -1905,7 +1768,7 @@ const rawPosts: RawPost[] = [
       },
     ],
     faq: [
-      { q: "Is mookata halal in Singapore?", a: "Some mookata outlets in Singapore are MUIS-certified; others are Muslim-owned with self-declared halal sets. Because traditional Thai mookata centres on pork, look for the MUIS certificate or the Muslim-Owned label on each listing and confirm the marinades and broth are halal." },
+      { q: "Is mookata halal in Singapore?", a: "Check the exact restaurant, meat supply and ingredients in the marinade, stock and dipping sauces. Some operators describe their sets as halal; a MUIS record independently confirms certification for the premises it names." },
       { q: "What is the difference between mookata and steamboat?", a: "Mookata combines both: a domed grill in the centre for barbecuing meats and a surrounding moat of broth that works like steamboat for vegetables and seafood. Plain steamboat only simmers ingredients in broth, with no grill." },
       { q: "What do you eat with halal mookata?", a: "Grill marinated chicken, beef and lamb on top while cooking prawns, squid, fishball, vegetables and glass noodles in the broth. Thai seafood dip (nam jim) and chilli sauce are the classic accompaniments." },
       { q: "Where can I find halal mookata near me?", a: "Halal mookata is available across Singapore in coffeeshops and dedicated restaurants. Use the Humble Halal directory to filter for halal outlets and open the map to find the closest one." },
@@ -1918,7 +1781,8 @@ const rawPosts: RawPost[] = [
     title: "Halal Korean BBQ in Singapore: Where to Grill Halal Samgyeopsal Style",
     dek: "Korean BBQ, minus the pork and alcohol — here's how to find genuinely halal KBBQ in Singapore and what to order for the full grill-at-your-table experience.",
     answer:
-      "Halal Korean BBQ is available in Singapore at Muslim-owned and MUIS-certified restaurants that serve marinated beef and chicken (in place of pork) grilled at your table, with the full spread of banchan side dishes. Look for the MUIS certificate or the Muslim-Owned label, and confirm the marinades and sauces contain no mirin, rice wine or other alcohol.",
+      "For Korean barbecue, ask about the meat supplier, marinades, side dishes and how the tabletop grill is used. A certificate for the exact Singapore branch provides independent assurance about the named operation.",
+    dateModified: "2026-12-10",
     datePublished: "2026-07-17",
     author: AUTHOR,
     readMins: 7,
@@ -1927,12 +1791,12 @@ const rawPosts: RawPost[] = [
       {
         h2: "Can Korean BBQ be halal?",
         body: [
-          "Yes — with two swaps. Traditional Korean BBQ leans on pork (samgyeopsal) and often uses alcohol-based marinades and soups, so halal KBBQ replaces the pork with beef, chicken and seafood and uses alcohol-free seasoning. The tabletop-grill experience, the banchan and the lettuce wraps all stay exactly the same.",
+          "At a Korean barbecue table, a beef or chicken order still leaves several things to check: the supplier, seasoning, side dishes, and use of the grill and tongs. Ask before ordering a marinated platter.",
         ],
         bullets: [
           "Pork is swapped for marinated beef, chicken and seafood",
           "Marinades and stews must be free of mirin, soju and rice wine",
-          "Look for the MUIS certificate or the Muslim-Owned label",
+          "Confirm which restaurant and unit a certification claim covers",
         ],
       },
       {
@@ -1970,7 +1834,7 @@ const rawPosts: RawPost[] = [
       },
     ],
     faq: [
-      { q: "Is Korean BBQ halal in Singapore?", a: "It can be. Halal Korean BBQ restaurants swap pork for beef, chicken and seafood and use alcohol-free marinades, and several in Singapore are Muslim-owned or MUIS-certified. Confirm the certificate or Muslim-Owned label before dining, as many mainstream KBBQ chains are not halal." },
+      { q: "Is Korean BBQ halal in Singapore?", a: "Korean BBQ can be prepared with halal ingredients. Check the specific branch, including meat sourcing, marinades, banchan and shared grilling equipment. An operator can also explain its preparation directly." },
       { q: "What do you eat at halal Korean BBQ?", a: "Grill marinated beef (bulgogi, galbi) and chicken (dak-galbi) at the table, wrap them in lettuce with rice and ssamjang, and enjoy free-flow banchan like kimchi and pickled sides. Many outlets offer a buffet." },
       { q: "Is there a halal Korean BBQ buffet?", a: "Yes, several halal-certified and Muslim-owned outlets in Singapore run Korean BBQ buffets with free-flow marinated meats and side dishes. Use the directory to find one near you and check its halal status first." },
       { q: "Why isn't all Korean BBQ halal?", a: "Traditional Korean BBQ features pork (samgyeopsal) and frequently uses alcohol-based marinades and soups such as mirin, soju or rice wine. Halal versions remove both, which is why certification matters." },
@@ -1983,7 +1847,8 @@ const rawPosts: RawPost[] = [
     title: "Halal Western Food in Singapore: Steaks, Burgers & Brunch",
     dek: "From juicy burgers to sizzling steaks and all-day brunch — here's where to find halal Western food in Singapore, and how to be sure it's genuinely halal.",
     answer:
-      "Halal Western food is easy to find in Singapore, from MUIS-certified steakhouses and burger joints to Muslim-owned cafés doing all-day brunch. Because Western menus often include pork (bacon, ham) and alcohol, look for a MUIS certificate or the Muslim-Owned label and check that meats are halal and dishes are cooked without wine or pork stock.",
+      "When ordering steak, burgers or pasta, ask about the meat supplier, stock, basting butter and sauces. Check the preparation surface too, especially if the kitchen also handles pork. Verify a certification claim at the branch serving you.",
+    dateModified: "2026-12-10",
     datePublished: "2026-07-17",
     author: AUTHOR,
     readMins: 7,
@@ -1992,12 +1857,12 @@ const rawPosts: RawPost[] = [
       {
         h2: "Is Western food halal-friendly?",
         body: [
-          "Western food covers a lot of ground — steaks, burgers, pasta, brunch — and much of it is naturally halal-friendly once you remove pork and alcohol. The classic pitfalls are bacon and ham, pork-based stocks, and wine used in sauces and cooking. A certified or Muslim-run kitchen handles all of that for you.",
+          "The description “Western” covers many different kitchens. A burger may have a halal beef patty while its sauce contains cooking wine, or it may share a grill with other meats. Ask about the complete dish.",
         ],
         bullets: [
           "Watch for pork (bacon, ham) and alcohol in sauces",
           "Halal steakhouses use halal-slaughtered beef and lamb",
-          "Look for the MUIS certificate or the Muslim-Owned label",
+          "Look up the exact kitchen when checking a certification claim",
         ],
       },
       {
@@ -2038,7 +1903,7 @@ const rawPosts: RawPost[] = [
       },
     ],
     faq: [
-      { q: "Is Western food halal in Singapore?", a: "Much of it is available halal. Look for MUIS-certified or Muslim-owned steakhouses, burger joints and cafés. The things to check are pork items like bacon and ham, pork-based stocks, and wine used in cooking — a certified or Muslim-run kitchen avoids all three." },
+      { q: "Is Western food halal in Singapore?", a: "Western dishes can be prepared with halal ingredients. At the outlet, check the meat source, stock and cooking surfaces as well as the sauce. A restaurant’s ownership does not tell you the recipe for a particular dish." },
       { q: "Where can I find halal steak in Singapore?", a: "There are dedicated halal steakhouses across Singapore serving ribeye, sirloin and tenderloin with classic sides. See our halal steak guide for specifics, or filter the Humble Halal directory for halal Western outlets." },
       { q: "Are fast-food burger chains halal in Singapore?", a: "Some are MUIS-certified and some are not, and it can vary by outlet. Check each brand's certification before ordering — our “Is it halal?” brand checker and roundups cover the popular chains." },
       { q: "Is there halal Western brunch in Singapore?", a: "Yes — all-day halal brunch is popular, with Muslim-owned cafés serving big breakfasts, pancakes, eggs and coffee. Our halal café and breakfast guides list where to go." },
@@ -2049,11 +1914,11 @@ const rawPosts: RawPost[] = [
   {
     slug: "is-it-halal-popular-chains-singapore",
     title: "Is It Halal? Popular Food Chains in Singapore, Checked (2026)",
-    dek: "Direct answers for MOS Burger, Genki Sushi, Yoshinoya, Sukiya and Pepper Lunch in Singapore, based on the status records maintained in our halal checker.",
+    dek: "Dated outlet checks for Yoshinoya, Sukiya and Pepper Lunch, and how to verify a branch when a brand search produces no match.",
     answer:
-      "As last checked in July 2026: Yoshinoya, Sukiya and Pepper Lunch have MUIS-certified Singapore outlets; MOS Burger and Genki Sushi are not MUIS halal-certified. The latter two describe their menus as no pork/no lard, which is not certification. Certification is renewable and premises-specific, so confirm the exact outlet on MUIS HalalSG before ordering.",
+      "On 10 December 2026, the MUIS establishments register returned restaurant records for Yoshinoya at Bedok Mall, Sukiya at Funan and Pepper Lunch at Bedok Mall. Searches for MOS Burger and Genki Sushi under those brand names did not return a match. Check the operator name and exact unit when looking up a different branch.",
     datePublished: "2026-07-18",
-    dateModified: "2026-08-14",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 8,
     tags: ["Is it halal", "Brands", "Halal basics"],
@@ -2061,10 +1926,11 @@ const rawPosts: RawPost[] = [
       {
         h2: "What we checked — and when",
         body: [
-          "This roundup uses the same status records as the Humble Halal brand checker, last checked in July 2026 against the MUIS HalalSG register and publicly available business information. We distinguish official MUIS certification from a business's own no-pork/no-lard statement, and we link each chain to its full status page.",
+          "We searched the official MUIS establishments register by brand and matched named restaurant records to the units in the mall or operator’s own listings. The records below were checked on 10 December 2026. A search by brand can miss an operator trading under another name.",
           "A chain-level summary is not a substitute for checking the premises you will visit. MUIS certification is renewable and tied to named premises, so use the official register or the current certificate displayed at that outlet before ordering.",
         ],
         links: [
+          { label: "Search the MUIS establishments register", href: "https://halal.muis.gov.sg/halal/establishments" },
           { label: "Is it halal? brand checker", href: "/is-halal" },
           { label: "How to check MUIS halal certification", href: "/blog/how-to-check-muis-halal-certification" },
         ],
@@ -2075,47 +1941,50 @@ const rawPosts: RawPost[] = [
         ],
       },
       {
-        h2: "MOS Burger — not MUIS halal-certified",
+        h2: "MOS Burger · no match under the brand name",
         body: [
-          "The Humble Halal status record lists MOS Burger Singapore as not MUIS halal-certified. Menu information indicates no pork or lard is used, but that is a business claim rather than official certification, and cross-handling has not been verified. Check the latest status on HalalSG if certification is important to you.",
+          "A search for MOS Burger on 10 December did not return a matching MUIS entry under that name. Ask the branch for the name on its current certificate and match the premises on the register before describing it as certified.",
         ],
         links: [
           { label: "Full MOS Burger halal-status check", href: "/is-halal/mos-burger" },
         ],
       },
       {
-        h2: "Genki Sushi — no pork/no lard, but not certified",
+        h2: "Genki Sushi · verify the premises",
         body: [
-          "Genki Sushi Singapore is recorded as not MUIS halal-certified. The chain states that its menu uses no pork and no lard, but some sauces contain mirin and it does not guarantee against cross-contamination. That makes the no-pork claim materially different from MUIS certification.",
+          "The Genki Sushi brand-name search on 10 December did not return a matching entry. That result does not establish the ingredients in a particular dish. If certification matters to you, ask for the certificate issued to the restaurant at the address you plan to visit.",
         ],
         links: [
           { label: "Full Genki Sushi halal-status check", href: "/is-halal/genki-sushi" },
         ],
       },
       {
-        h2: "Yoshinoya — MUIS halal-certified",
+        h2: "Yoshinoya · Bedok Mall #B2-30",
         body: [
-          "Yoshinoya Singapore is recorded as MUIS halal-certified since December 2024, covering its outlets islandwide at the time of the July 2026 check. Because certificates are renewable and premises-specific, confirm the current certificate for the outlet you plan to visit.",
+          "The MUIS restaurant entry for YOSHINOYA at 311 New Upper Changi Road, #B2-30, Bedok Mall, Singapore 467360, was listed under EERT20240001203 on 10 December. Bedok Mall’s dining directory gives the same unit.",
         ],
         links: [
+          { label: "Bedok Mall outlet listing", href: "https://www.capitaland.com/sg/malls/bedokmall/en/stores/yoshinoya.html" },
           { label: "Full Yoshinoya halal-status check", href: "/is-halal/yoshinoya" },
         ],
       },
       {
-        h2: "Sukiya — MUIS halal-certified",
+        h2: "Sukiya · Funan #B1-32",
         body: [
-          "Sukiya's Singapore outlets are recorded as MUIS halal-certified since May 2023. The status covers its gyudon, sides and the operation of the certified premises; confirm the branch's current listing on HalalSG before you travel.",
+          "The register listed Sukiya Gyudon & Curry at 107 North Bridge Road, #B1-32, Funan, Singapore 179105, under restaurant record EERT20230000465 on 10 December. Sukiya lists the same Funan branch in its outlet finder.",
         ],
         links: [
+          { label: "Sukiya’s outlet finder", href: "https://www.sukiya.com.sg/location" },
           { label: "Full Sukiya halal-status check", href: "/is-halal/sukiya" },
         ],
       },
       {
-        h2: "Pepper Lunch — MUIS halal-certified",
+        h2: "Pepper Lunch · Bedok Mall #01-05/08",
         body: [
-          "Pepper Lunch's Singapore restaurants and express outlets are recorded as MUIS halal-certified since February 2021. That status was last checked for this guide in July 2026; confirm the specific premises on the official register because certification can be renewed, lapse or change.",
+          "At 311 New Upper Changi Road, Singapore 467360, the register listed Pepper Lunch at #01-05/08 under restaurant record EERN22010013431 on 10 December. The mall lists units 01-05 to 08 for this tenant. Look up express counters separately.",
         ],
         links: [
+          { label: "CapitaLand’s outlet list", href: "https://www.capitaland.com/sg/en/shop/malls/discover/curated-for-you/participating-stores.html" },
           { label: "Full Pepper Lunch halal-status check", href: "/is-halal/pepper-lunch" },
         ],
       },
@@ -2136,9 +2005,9 @@ const rawPosts: RawPost[] = [
       },
     ],
     faq: [
-      { q: "Is MOS Burger halal in Singapore?", a: "As last checked in July 2026, MOS Burger Singapore was not MUIS halal-certified. Its menu is described as no pork/no lard, but that is self-declared and cross-handling is unverified. Check the latest status on MUIS HalalSG." },
-      { q: "Is Genki Sushi halal?", a: "As last checked in July 2026, Genki Sushi Singapore was not MUIS halal-certified. It states that it uses no pork or lard, but some sauces contain mirin and cross-contamination is not guaranteed against." },
-      { q: "Are Yoshinoya, Sukiya and Pepper Lunch halal in Singapore?", a: "Their Singapore operations were recorded as MUIS halal-certified when this guide's source records were last checked in July 2026. Certification is renewable and premises-specific, so confirm the branch you will visit on HalalSG." },
+      { q: "Is MOS Burger halal in Singapore?", a: "The 10 December 2026 MUIS search under MOS Burger did not verify a branch. Ask the operator for its certificate name, address and unit, and compare those details to the register." },
+      { q: "Is Genki Sushi halal?", a: "The 10 December 2026 MUIS search under Genki Sushi did not produce a premises match. Ask the branch for a current record if you need independent certification." },
+      { q: "Are Yoshinoya, Sukiya and Pepper Lunch halal in Singapore?", a: "The guide verified the specific Yoshinoya and Pepper Lunch restaurants at Bedok Mall and Sukiya at Funan on 10 December. Look up any other branch separately." },
       { q: "How can I tell if a chain is really halal?", a: "Check for a valid MUIS halal certificate for that specific outlet, using the MUIS HalalSG register or the certificate on display. A “no pork, no lard” sign is self-declared and does not mean the outlet is certified." },
       { q: "Does halal status differ between outlets of the same chain?", a: "Yes. A brand can have some MUIS-certified outlets and others that are not, and certification can change. Always check the specific branch you are visiting." },
     ],

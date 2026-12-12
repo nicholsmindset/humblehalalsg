@@ -1,15 +1,10 @@
 title: "Mediterranean Restaurants in Singapore (Halal-Friendly Guide)"
 status: scheduled
-dek: "Hummus, grilled meats, mezze and fresh pita — Mediterranean food is one of the most halal-friendly cuisines around. Here's where to eat it in Singapore."
-answer: >-
-  Mediterranean food is one of the most halal-friendly cuisines in Singapore: many
-  dishes are naturally pork-free, and Muslim-owned and MUIS-certified spots cluster
-  around Arab Street/Kampong Glam and the CBD. Look for the MUIS certificate or the
-  Muslim-Owned label, and check that grilled meats are halal and no wine is used in
-  cooking.
+dek: "A guide to mezze, shawarma and sharing dishes around Kampong Glam, with questions to ask about meat, marinades and cooking wine."
+answer: "For a Mediterranean meal, start with the dishes you want to share. Ask about the supplier for shawarma or lamb kebabs, the stock in rice and the oil used for falafel. Check a claim of MUIS certification against the exact restaurant and unit."
 author: The Humble Halal Team
 datePublished: 2026-07-29
-dateModified: 2026-07-29
+dateModified: 2026-12-10
 readMins: 7
 category: cuisines
 tags:
@@ -22,26 +17,17 @@ imageCredit: "Pita, hummus and chopped vegetables are common components of a mez
 sections:
   - h2: "Is Mediterranean food halal?"
     body:
-      - >-
-        Much of it is naturally halal-friendly. Mediterranean and Middle Eastern menus
-        centre on grilled meats, rice, flatbreads, hummus, falafel and mezze — no pork
-        in sight. The things to check are whether the meat is halal-slaughtered and
-        whether any wine is used in sauces or cooking, both of which a certified or
-        Muslim-run kitchen handles for you.
+      - "Mezze can include hummus, flatbread and grilled meat on the same table. Ask which stock goes into rice and whether meat is marinated or cooked with wine. A cuisine name alone tells you little about an individual kitchen."
     bullets:
-      - "Naturally pork-free — the base cuisine is halal-friendly"
-      - "Confirm halal-slaughtered meat and no wine in cooking"
-      - "Look for the MUIS certificate or the Muslim-Owned label"
+      - "Ask which dishes share a grill or fryer"
+      - "Check the meat supplier and what goes into sauces"
+      - "Match a certification claim to the exact branch"
   - h2: "Where to find it — Arab Street & Kampong Glam"
     image: "/blog/editorial/cms/mediterranean-food-singapore-2.webp"
     imageAlt: "Shophouses along Arab Street in Singapore."
     caption: "The shophouses around Arab Street form part of the neighbourhood’s dining streetscape. Photo by Nicolas Lannuzel from Singapore, Singapore, CC BY-SA 2.0. Resized for publication. Source https://commons.wikimedia.org/?curid=45047850 Licence https://creativecommons.org/licenses/by-sa/2.0/"
     body:
-      - >-
-        The heart of Mediterranean and Middle Eastern dining in Singapore is Kampong
-        Glam and Arab Street, behind the Sultan Mosque. It's the easiest area to eat
-        your way through mezze, shawarma, kebabs and Turkish and Lebanese mains, much of
-        it Muslim-owned.
+      - "Around Sultan Mosque, Arab Street and Bussorah Street have restaurants serving Turkish and Lebanese dishes. Find the address of the restaurant you want, then check its menu and the source for any halal claim."
     bullets:
       - "Arab Street / Bussorah Street — the densest cluster"
       - "Turkish, Lebanese, Egyptian and North African spots"
@@ -71,21 +57,11 @@ sections:
         href: "https://www.humblehalal.com/blog/halal-food-bugis-arab-street"
 faq:
   - q: "Is Mediterranean food halal?"
-    a: >-
-      Mediterranean food is largely halal-friendly — it is naturally pork-free and built
-      on grilled meats, rice, flatbread and mezze. Confirm the meat is halal-slaughtered
-      and no wine is used in cooking, and look for a MUIS certificate or the Muslim-Owned
-      label.
+    a: "It depends on the dish and kitchen. A hummus platter, a grilled kebab and rice cooked in stock raise different ingredient questions. Ask about the complete dish, including sauces, and match a certification claim to the outlet."
   - q: "Where is the best Mediterranean food in Singapore?"
-    a: >-
-      Kampong Glam and Arab Street, behind the Sultan Mosque, have the densest cluster of
-      Muslim-owned Turkish, Lebanese and Middle Eastern spots. You'll also find halal
-      Mediterranean in the CBD and several malls.
+    a: "Arab Street and the neighbouring lanes in Kampong Glam are useful places to start if you want mezze, shawarma or grilled meats. Check the menu and exact restaurant before making the trip."
   - q: "Is shawarma halal in Singapore?"
-    a: >-
-      Shawarma from Muslim-owned and MUIS-certified outlets — common around Arab Street —
-      is halal. As always, check the outlet's certification or Muslim-Owned label if you
-      are unsure.
+    a: "Ask the restaurant about the meat supplier, marinade and how the spit and utensils are used. To confirm MUIS certification, look up the branch address and unit."
   - q: "What should I order at a Mediterranean restaurant?"
     a: >-
       Share a spread: hummus and baba ghanoush with pita, falafel and kibbeh, grilled
