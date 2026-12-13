@@ -154,9 +154,9 @@ const rawPosts: RawPost[] = [
     title: "MUIS Halal Certification Explained: How to Check if a Place Is Really Halal",
     dek: "What MUIS certification covers, how to read a certificate, and how to verify any eatery on the HalalSG register in under a minute.",
     answer:
-      "To check if a place is halal in Singapore, search for it on the official MUIS HalalSG register at halal.muis.gov.sg. A valid MUIS halal certificate names the company, the certified premises and an expiry date. If an outlet isn’t on the register — or the certificate has expired — it is not currently MUIS halal-certified.",
+      "To check if a place is halal in Singapore, search for it on the official MUIS HalalSG register. A valid MUIS halal certificate names the company, the certified premises and an expiry date. If your search returns no matching premises, ask the outlet for the name and address on its current certificate.",
     datePublished: "2026-06-11",
-    dateModified: "2026-07-06",
+    dateModified: "2026-12-10",
     author: AUTHOR,
     readMins: 8,
     tags: ["MUIS", "How-to", "Guides"],
@@ -176,13 +176,17 @@ const rawPosts: RawPost[] = [
       {
         h2: "How to verify on HalalSG (step by step)",
         body: [
-          "The fastest way is the official register. It’s free and authoritative.",
+          "For example, to check the CRAVE counter at Jurong Point, search postcode 648886. Look for CRAVE at 1 Jurong West Central 2, unit #B1-03. A result for another mall or unit does not establish the status of this counter.",
         ],
         bullets: [
           "Go to halal.muis.gov.sg and open the establishments register",
           "Search by the business or outlet name",
           "Check the certificate is current (not expired) and matches the exact outlet you’re visiting",
           "For chains, confirm the specific branch — not every outlet of a brand is certified",
+        ],
+        links: [
+          { label: "Search the MUIS halal-certified establishments register", href: "https://halal.muis.gov.sg/halal/establishments" },
+          { label: "See the Jurong Point guide with outlet records", href: "/blog/jurong-point-halal-food" },
         ],
       },
       {
@@ -229,14 +233,14 @@ const rawPosts: RawPost[] = [
       { q: "What is HalalSG?", a: "HalalSG (halal.muis.gov.sg) is MUIS’s official online register of halal-certified establishments and products in Singapore. It’s the authoritative place to confirm whether a specific outlet currently holds MUIS halal certification." },
       { q: "Can I trust a halal certificate from another country?", a: "Not for Singapore outlets. Certification from another body (for example a Malaysian or overseas authority) does not mean the Singapore branch is MUIS-certified. Always verify the local outlet on MUIS HalalSG." },
       { q: "What if a place lost or didn’t renew its certification?", a: "If a certificate has lapsed or been withdrawn, the outlet is not currently MUIS halal-certified — even if it was before and the old signage remains. The HalalSG register reflects the current status." },
-      { q: "How do I check MUIS halal certification?", a: "Search the establishment on the official MUIS HalalSG register at halal.muis.gov.sg. A valid certificate shows the company, certified premises and an expiry date. If it’s not listed or has expired, it isn’t currently certified." },
+      { q: "How do I check MUIS halal certification?", a: "Search the establishment on the official MUIS HalalSG register. A valid certificate shows the company, certified premises and an expiry date. If the search is inconclusive, ask for the exact premises name and a current certificate." },
       { q: "Can I check halal certification online for free?", a: "Yes. The MUIS HalalSG register at halal.muis.gov.sg is free and open to the public — search any establishment or product to see its current certification. You don’t need an account, and it is the authoritative source, so there is no need to pay for a third-party check." },
       { q: "Does a MUIS certificate expire?", a: "Yes. MUIS halal certificates are valid for a fixed period and must be renewed. Always check the certificate is current, not just present." },
       { q: "Is every outlet of a halal-certified chain also halal?", a: "No. MUIS certification is outlet-specific. Confirm the exact branch you’re visiting on HalalSG, as some outlets of a brand may not be certified." },
     ],
     related: ["what-is-halal-singapore", "best-halal-restaurants-singapore-2026"],
     dropcap: true,
-    pullQuote: "If an outlet isn’t on the HalalSG register — or the certificate has expired — it is not currently MUIS halal-certified.",
+    pullQuote: "Match the unit on the certificate to the unit where you are ordering. A record for another branch covers different premises.",
     pullQuoteBy: "The Humble Halal Team",
   },
   {
@@ -2403,12 +2407,30 @@ export function getAnyPost(slug: string): BlogPost | undefined {
   return BY_SLUG_ALL.get(slug);
 }
 
-export function relatedPosts(post: BlogPost, limit = 3): BlogPost[] {
-  const picked = (post.related || []).map((s) => BY_SLUG.get(s)).filter(Boolean) as BlogPost[];
-  if (picked.length >= limit) return picked.slice(0, limit);
-  // Pad the shortfall with the NEWEST posts, not raw authored-array order.
-  const rest = allPosts().filter((p) => p.slug !== post.slug && !picked.includes(p));
-  return [...picked, ...rest].slice(0, limit);
+const GENERAL_BLOG_TAGS = new Set(["guides", "food guides", "halal food", "singapore", "best of", "areas", "cuisines"]);
+
+/** The input is the live catalogue in newest-first order. Author picks take
+ * precedence; related location or topic tags rank ahead of category alone. */
+export function relatedPosts(post: BlogPost, limit = 3, candidates = allPosts()): BlogPost[] {
+  if (limit <= 0) return [];
+  const bySlug = new Map(candidates.map((candidate) => [candidate.slug, candidate]));
+  bySlug.delete(post.slug);
+  const picked: BlogPost[] = [];
+  for (const slug of post.related || []) {
+    const candidate = bySlug.get(slug);
+    if (candidate) {
+      picked.push(candidate);
+      bySlug.delete(slug);
+    }
+  }
+  const tags = new Set(post.tags.map((tag) => tag.trim().toLowerCase()));
+  const ranked = [...bySlug.values()].map((candidate) => {
+    const candidateTags = new Set(candidate.tags.map((tag) => tag.trim().toLowerCase()));
+    const sharedTags = [...candidateTags].filter((tag) => tag && tags.has(tag) && !GENERAL_BLOG_TAGS.has(tag)).length;
+    const sameCategory = candidate.category === post.category;
+    return { candidate, score: 2 * sharedTags + Number(sameCategory) };
+  }).filter(({ score }) => score > 0).sort((a, b) => b.score - a.score);
+  return [...picked, ...ranked.map(({ candidate }) => candidate)].slice(0, limit);
 }
 
 /** Plain-text word count for reading time / schema. */
