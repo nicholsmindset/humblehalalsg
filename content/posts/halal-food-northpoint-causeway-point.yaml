@@ -1,15 +1,10 @@
 title: "Halal Food at Northpoint & Causeway Point (Yishun/Woodlands)"
 status: scheduled
 dek: "The north's two biggest heartland malls sit right on the MRT — here's where to find halal food at Northpoint City in Yishun and Causeway Point in Woodlands."
-answer: >-
-  Northpoint City in Yishun and Causeway Point in Woodlands are the north's two
-  biggest heartland malls, and both are strong for halal food — MUIS-certified
-  chains, Muslim-owned eateries and food-hall stalls covering local, Western,
-  Japanese and Korean. Each sits directly on the MRT. Look for the MUIS certificate
-  or the Muslim-Owned label, and check current options and verify the specific outlet on MUIS HalalSG.
+answer: "Northpoint City in Yishun and Causeway Point in Woodlands are the north's two biggest heartland malls, and both are strong for halal food — individual MUIS-certified outlets, Muslim-owned eateries and food-hall stalls covering local, Western, Japanese and Korean. Each sits directly on the MRT. Match the name and unit of your chosen outlet to its MUIS record. A statement about Muslim ownership describes who runs it."
 author: The Humble Halal Team
 datePublished: 2026-08-08
-dateModified: 2026-08-08
+dateModified: 2026-12-10
 readMins: 8
 category: areas-malls
 tags:
@@ -28,14 +23,11 @@ sections:
         Causeway Point anchors Woodlands, and each has a sizeable food hall alongside
         restaurant levels, giving you a broad choice of certified and Muslim-owned
         options.
-      - >-
-        As always, confirm before you order: look for the MUIS halal certificate on
-        display or the Muslim-Owned label, and treat a "no pork, no lard" sign as
-        helpful but not the same as MUIS certification.
+      - "Use the outlet name and unit from the mall directory to identify the correct MUIS record. If the restaurant describes itself as Muslim-owned, ask separately about the food it prepares."
     bullets:
       - "Both are major heartland malls with big food halls"
       - "Local, Western, Japanese and Korean options"
-      - "Look for the MUIS certificate or the Muslim-Owned label"
+      - "Match the restaurant or stall name and unit to the MUIS certificate."
   - h2: "Northpoint City, Yishun"
     image: "/blog/editorial/places/northpoint-wing.webp"
     imageAlt: "Low curved entrance of Northpoint City’s South Wing in Yishun"
@@ -78,10 +70,7 @@ sections:
         href: "https://www.humblehalal.com/is-halal"
 faq:
   - q: "Is there halal food at Causeway Point?"
-    a: >-
-      Yes — Causeway Point in Woodlands has halal options across its food hall and
-      restaurant levels, covering local, Western, Japanese and Korean. Check each
-      outlet's MUIS certificate or Muslim-Owned label before ordering.
+    a: "Yes — Causeway Point in Woodlands has halal options across its food hall and restaurant levels, covering local, Western, Japanese and Korean. Match the stall or restaurant unit to its own MUIS record before ordering."
   - q: "Is there halal food at Northpoint City?"
     a: >-
       Yes. Northpoint City in Yishun is one of the north's largest malls and has a
@@ -93,10 +82,7 @@ faq:
       Northpoint City, and Woodlands MRT sits beneath Causeway Point, next to the bus
       interchange.
   - q: "How do I know an outlet is really halal?"
-    a: >-
-      Look for the MUIS halal certificate on display or the Muslim-Owned label. A
-      "no pork, no lard" sign is self-declared and is not the same as MUIS
-      certification. The MUIS HalalSG register is the authoritative source.
+    a: "Verify the exact branch or stall on the MUIS register. If an operator identifies as Muslim-owned, its ownership statement and its food preparation are separate questions."
 related:
   - halal-food-near-me-singapore
   - halal-food-jurong-east

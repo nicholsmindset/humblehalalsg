@@ -9,7 +9,7 @@ answer: >-
   linked record and reconfirm on MUIS HalalSG before visiting.
 author: The Humble Halal Team
 datePublished: 2026-08-13
-dateModified: 2026-08-14
+dateModified: 2026-12-10
 readMins: 8
 category: areas-malls
 image: "/blog/editorial/places/tampines-one.webp"
@@ -28,14 +28,11 @@ sections:
         Tampines MRT, plus the large Our Tampines Hub community complex a short walk
         away. Between them there's an extensive spread of certified and Muslim-owned
         options across food halls and restaurants.
-      - >-
-        As always, confirm before you order: look for the MUIS halal certificate on
-        display or the Muslim-Owned label, and treat a "no pork, no lard" sign as
-        helpful but not the same as MUIS certification.
+      - "Use the outlet name and unit from the mall directory to identify the correct MUIS record. If the restaurant describes itself as Muslim-owned, ask separately about the food it prepares."
     bullets:
       - "Three malls plus a community hub in one cluster"
       - "Food halls hold the densest cluster of halal stalls"
-      - "Look for the MUIS certificate or the Muslim-Owned label"
+      - "Match the restaurant or stall name and unit to the MUIS certificate."
   - h2: "The three malls: Tampines Mall, Century Square & Tampines 1"
     image: "/blog/editorial/places/tampines-mall.webp"
     imageAlt: "Looking down through the balconies of Tampines Mall’s main atrium"
@@ -79,11 +76,7 @@ sections:
         href: "https://www.humblehalal.com/is-halal"
 faq:
   - q: "Is there halal food in Tampines?"
-    a: >-
-      Yes — Tampines has three malls and the Our Tampines Hub community complex
-      clustered around the MRT, all with halal options across food halls and
-      restaurants. Check each outlet's MUIS certificate or Muslim-Owned label before
-      ordering.
+    a: "Yes — Tampines has three malls and the Our Tampines Hub community complex clustered around the MRT, all with halal options across food halls and restaurants. Match the stall or restaurant unit to its own MUIS record before ordering."
   - q: "Is there halal food at Our Tampines Hub?"
     a: >-
       Yes. Our Tampines Hub has its own hawker centre and dining outlets, a short walk
@@ -95,10 +88,7 @@ faq:
       three malls, with a large bus interchange attached. Tampines West and Tampines
       East on the Downtown line are also nearby.
   - q: "How do I know an outlet is really halal?"
-    a: >-
-      Look for the MUIS halal certificate on display or the Muslim-Owned label. A
-      "no pork, no lard" sign is self-declared and is not the same as MUIS
-      certification. The MUIS HalalSG register is the authoritative source.
+    a: "Verify the exact branch or stall on the MUIS register. If an operator identifies as Muslim-owned, its ownership statement and its food preparation are separate questions."
 related:
   - halal-food-near-me-singapore
   - halal-food-nex-serangoon
