@@ -1,14 +1,11 @@
-title: "Finding halal food in Jurong East at JEM, Westgate and IMM"
+title: "Halal food in Jurong East: six places at JEM, Westgate and IMM"
 status: scheduled
-dek: "Choose a mall from Jurong East MRT, then match the restaurant or stall to its MUIS record. Visiting Jurong Point instead? Its station is Boon Lay."
-answer: >-
-  JEM and Westgate sit beside Jurong East MRT. IMM is a separate mall in the same area.
-  When checking a halal dining option, match the business name, mall address and unit or stall number
-  to the current MUIS directory. For Jurong Point, use Boon Lay MRT and the separate outlet guide linked below.
+dek: "Find nasi lemak at JEM, crispy duck at Westgate and a shared Thai-Indonesian meal at IMM. Each choice has a floor, unit and dated MUIS record."
+answer: "From Jurong East MRT, JEM and Westgate are the two adjacent malls. At JEM, choose CRAVE for a takeaway or So Pho for noodles. At Westgate, head to Bebek Goreng Pak Ndut for fried duck or Curry Times for chicken curry. If you’re already shopping at IMM, Bali Thai and ANDES are both on Level 1. Jurong Point is a different mall at Boon Lay."
 author: The Humble Halal Team
 datePublished: '2026-08-05'
-dateModified: '2026-12-06'
-readMins: 2
+dateModified: '2026-12-10'
+readMins: 3
 category: areas-malls
 tags:
   - Jurong East
@@ -19,29 +16,33 @@ image: "/blog/editorial/places/jem-exterior.webp"
 imageAlt: "Jem signage on the curved mall facade below the towers at Jurong East"
 imageCredit: "Photographed 2018. Photo: B.B.25 · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/68635643 · https://creativecommons.org/licenses/by-sa/4.0/"
 sections:
-  - h2: "Meeting someone at JEM or Westgate"
+  - h2: "JEM and Westgate from Jurong East MRT"
     body:
-      - >-
-        JEM and Westgate are neighbours. For a lunch meeting, send the mall name, floor and unit
-        together. If a chain operates in both malls, a search for the trading name alone can turn up the
-        other branch. Use the mall directory to get the unit, then use that unit to identify the MUIS record.
+      - "JEM is at 50 Jurong Gateway Road, Singapore 608549. For a takeaway, CRAVE at #B1-K3 sells nasi lemak and teh tarik; its MUIS snack-bar record is EEBN21050012333. For a sit-down bowl, So Pho is upstairs at #03-22 (restaurant record EERN21070012677). Its online ordering menu listed sliced beef pho at S$14.75 on 10 December 2026. Check the dine-in menu for the restaurant price."
+      - "Westgate is next door at 3 Gateway Drive, Singapore 608532. Bebek Goreng Pak Ndut at #B1-11 serves Indonesian crispy fried duck (MUIS restaurant record EERN22020013460). If chicken curry sounds better, Curry Times is at #02-08 (EERN20090011844). Send the mall name with the unit when meeting someone: both malls have a Basement 1."
     links:
-      - label: "Browse shops and dining at JEM"
-        href: "https://www.jem.sg/"
-      - label: "Westgate mall directory"
-        href: "https://www.capitaland.com/sg/malls/westgate/en.html"
-  - h2: "Checking an outlet at IMM"
+      - label: CRAVE at JEM
+        href: https://www.jem.sg/store-directory/crave/
+      - label: So Pho at JEM
+        href: https://www.jem.sg/store-directory/so-pho/
+      - label: So Pho online noodle menu
+        href: https://order.sopho.com.sg/Category/main-course.html
+      - label: Bebek Goreng Pak Ndut at Westgate
+        href: https://www.capitaland.com/sg/malls/westgate/en/stores/bebek-goreng-pakndut.html
+      - label: Curry Times at Westgate
+        href: https://www.capitaland.com/sg/en/shop/malls/stores/curry-times.html
+  - h2: "Two choices on Level 1 at IMM"
     image: "/blog/editorial/places/imm-outlets.webp"
     imageAlt: "Welcome sign above the glass entrance to the IMM outlet mall"
     caption: "The IMM entrance identifies the mall. Match a restaurant to its own unit once inside. Photographed 2025. Photo: Chainwit · CC BY 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/162973931 · https://creativecommons.org/licenses/by/4.0/"
     body:
-      - >-
-        For a meal during an IMM shopping trip, use IMM's own store listing to find the dining level.
-        In a food court, note the stall name and number as well as the food court's unit. The shared seating
-        area may serve several businesses with different certification records.
+      - "IMM is at 2 Jurong East Street 21, Singapore 609601. Bali Thai at #01-21 serves Thai and Indonesian dishes; the mall highlights pandan leaf chicken and Assam curry fish head. Its MUIS restaurant entry is EERN21070012696. For individual plates instead of a shared order, ANDES by Astons at #01-96 serves steak, chicken and seafood; most mains come with two sides. Its restaurant record is EERT20240001249."
+      - "On 10 December 2026 we matched each of these six names and units to the MUIS establishments register. To repeat the check, search the relevant mall’s postcode, then match the restaurant or kiosk and unit."
     links:
-      - label: "IMM mall directory"
-        href: "https://www.capitaland.com/sg/malls/imm/en.html"
+      - label: Bali Thai at IMM
+        href: https://www.capitaland.com/sg/en/shop/malls/stores/balithai.html
+      - label: ANDES by Astons at IMM
+        href: https://www.capitaland.com/sg/en/shop/malls/stores/andes-by-astons.html
       - label: "Search the MUIS halal establishments directory"
         href: "https://halal.muis.gov.sg/halal/establishments"
   - h2: "If you meant Jurong Point"
