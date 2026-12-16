@@ -45,11 +45,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "is-it-halal-bakeries-cafes-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/bakery.webp",
-      "imageAlt": "A street-facing bakery window displaying rows of bread",
-      "imageCredit": "A bakery shopfront in Belgium. At a Singapore chain, the outlet and product on the certificate matter. Photograph by Bryan Ledgard · CC BY 2.0. Resized and converted to WebP.",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belgium_2013_(11620905224).jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "image": "/blog/editorial/illustrations/bakery.webp",
+      "imageAlt": "Fresh rolls and filled buns on bakery display trays.",
+      "imageCredit": "A bakery display cannot tell you which kitchen made the buns. Editorial illustration created with ChatGPT Images for Humble Halal."
     },
     "sections": {
       "2": {
@@ -252,11 +250,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "halal-buffet-guide-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/buffet.webp",
-      "imageAlt": "A service line of covered buffet dishes with chefs behind the counter",
-      "imageCredit": "A shipboard buffet illustrates the full-service format. Certification at a Singapore buffet depends on the named operation. Photograph by Joe Ross from Lansing, Michigan · CC BY-SA 2.0. Resized and converted to WebP.",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_Buffet_line_aboard_Celebrity_Equinox.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      "image": "/blog/editorial/illustrations/buffet.webp",
+      "imageAlt": "Rice and chicken served from hot buffet trays.",
+      "imageCredit": "A buffet line with hot dishes. Editorial illustration created with ChatGPT Images for Humble Halal."
     },
     "sections": {
       "2": {
@@ -338,11 +334,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "halal-steamboat-hotpot-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/steamboat.webp",
-      "imageAlt": "A shabu-shabu table with sliced ingredients surrounding the pot",
-      "imageCredit": "Shabu-shabu illustrates the shared-pot dinner format. Ask about the broth and the utensils used for each ingredient. Photograph by jimg944 · CC BY 2.0. Resized and converted to WebP.",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shabu-shabu-01.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "image": "/blog/editorial/illustrations/steamboat.webp",
+      "imageAlt": "A steel pot of broth, mushrooms and cabbage with thinly sliced beef on a separate plate.",
+      "imageCredit": "A shared steamboat with a clear broth. Editorial illustration created with ChatGPT Images for Humble Halal."
     },
     "sections": {
       "2": {
@@ -388,11 +382,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "6": {
-        "image": "/blog/editorial/legacy/wagash.webp",
-        "imageAlt": "Four flower-shaped Japanese sweets on a narrow wooden board",
-        "caption": "Wagashi vary by recipe; ask about the individual sweet and its preparation before ordering. Photograph by Douglas Perkins · CC0. Resized and converted to WebP.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wagashi_closeup_14.jpg",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "image": "/blog/editorial/illustrations/ramen.webp",
+        "imageAlt": "A bowl of chicken ramen with spring onions and half a soft-boiled egg.",
+        "caption": "Chicken ramen illustrates one meal option. Ask the restaurant about the stock and seasoning. Editorial illustration created with ChatGPT Images for Humble Halal."
       }
     }
   },
@@ -484,11 +476,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "halal-cakes-bakeries-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/cake.webp",
-      "imageAlt": "A slice of layered Dobos cake with a caramel top",
-      "imageCredit": "Dobos cake at Gerbeaud in Budapest has distinct sponge and filling layers. Ask a Singapore bakery which recipe and preparation site it uses. Photograph by Savannah Grandfather · CC BY 2.0. Resized and converted to WebP.",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dobos_cake_(Gerbeaud_Confectionery_Budapest_Hungary).jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "image": "/blog/editorial/illustrations/cake.webp",
+      "imageAlt": "A slice cut from a green pandan layer cake with coconut cream.",
+      "imageCredit": "A pandan layer cake for a celebration. Editorial illustration created with ChatGPT Images for Humble Halal."
     },
     "sections": {
       "2": {
@@ -616,11 +606,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "halal-catering-singapore-guide": {
     "hero": {
-      "image": "/blog/editorial/legacy/picnic-bento.webp",
-      "imageAlt": "A two-tier wooden bento box resting on its open wrapping cloth outdoors",
-      "imageCredit": "A homemade bento packed in a furoshiki cloth illustrates individual portions. For a catered order, confirm the supplying kitchen. Photograph by Kraig Donald (uploaded by Kunchan on English Wikipedia) · CC BY-SA 3.0. Resized and converted to WebP.",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Home_made_Bento.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "image": "/blog/editorial/illustrations/catering.webp",
+      "imageAlt": "Individual packed lunches with chicken, rice and pickles.",
+      "imageCredit": "One way to portion a group lunch. Editorial illustration created with ChatGPT Images for Humble Halal."
     },
     "sections": {
       "2": {

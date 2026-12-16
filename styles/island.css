@@ -1,0 +1,357 @@
+.hh-app .isle,
+.isle-strip,
+.isle-near {
+  --field: #073e3e;
+  --paper: #f0f5f1;
+  --signal: #dfff80;
+  --wire: #bdcdc8;
+  --ink: #122c2e;
+}
+.hh-app .reg-north {
+  --field: #183c51;
+  --paper: #e6f2f7;
+}
+.hh-app .reg-east {
+  --field: #71351c;
+  --paper: #fff0d9;
+  --signal: #ffe19a;
+}
+.hh-app .reg-west {
+  --field: #16413a;
+  --paper: #e4f2ef;
+}
+.hh-app .reg-north-east {
+  --field: #433153;
+  --paper: #f1ebf4;
+  --signal: #ffe4b0;
+}
+.hh-app .isle-strip,
+.hh-app .isle-tools,
+.hh-app .isle-crumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 1.25rem;
+  row-gap: 0;
+  font-weight: 700;
+  font-size: 1rem;
+  margin: 1.6rem 0;
+  border-block: 1px solid var(--wire, #b3c3bf);
+}
+.hh-app .isle-strip a,
+.hh-app .isle-tools a,
+.hh-app .isle-crumb a {
+  padding: 12px 0;
+  color: #07545b;
+  min-height: 44px;
+  text-underline-offset: 4px;
+}
+.hh-app .isle-strip a:first-child {
+  background: var(--field);
+  color: white;
+  padding: 12px 18px;
+}
+.hh-app .isle-strip a[aria-current] {
+  color: var(--ink);
+  text-decoration-thickness: 3px;
+}
+.hh-app .isle-crumb {
+  margin: 0 0 0.9rem;
+  gap: 0.55rem;
+  border: 0;
+  font-size: 0.92rem;
+}
+.hh-app .isle-crumb a:not(:last-child):after {
+  content: "/";
+  color: #56716c;
+  display: inline-block;
+  margin-left: 0.55rem;
+}
+.hh-app .isle-heading,
+.hh-app .isle-ticket > div {
+  background: var(--field);
+  padding: clamp(1.35rem, 4.5vw, 3.75rem);
+  color: white;
+}
+.hh-app .isle-heading > span,
+.hh-app .isle-ticket span {
+  font-size: 0.88rem;
+  letter-spacing: 0.05em;
+  font-weight: 750;
+  text-transform: uppercase;
+  color: var(--signal);
+}
+.hh-app .isle h1 {
+  font:
+    700 clamp(2.2rem, 4.6vw, 4.5rem)/1.04 var(--font-spectral),
+    Georgia,
+    serif;
+  letter-spacing: -0.047em;
+  text-wrap: balance;
+  color: inherit;
+  margin: 1rem 0;
+  max-width: 19ch;
+}
+.hh-app .isle h2,
+.hh-app .isle-near h2 {
+  font-size: clamp(1.45rem, 2.7vw, 2rem);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+  margin: 1.5rem 0 0.65rem;
+}
+.hh-app .isle h3 {
+  font-size: 1.28rem;
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  margin: 1.3rem 0 0.5rem;
+}
+.hh-app .isle p {
+  font-size: 1.04rem;
+  line-height: 1.55;
+  margin: 0.5rem 0 1rem;
+  max-width: 66ch;
+  color: inherit;
+}
+.hh-app .isle-heading p,
+.hh-app .isle-ticket p {
+  font-size: clamp(1.02rem, 1.6vw, 1.23rem);
+  margin-bottom: 0;
+}
+.hh-app .isle-ticket > div + div {
+  background: var(--paper);
+  color: var(--ink);
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  border-left: 2px dashed var(--wire);
+}
+.hh-app .isle-ticket strong {
+  font-size: 1.3rem;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+.hh-app .isle-ticket a {
+  margin-top: 1rem;
+}
+.hh-app .isle a:not(.isle-strip a),
+.hh-app .isle-near a {
+  font-weight: 680;
+  color: #06545a;
+  text-underline-offset: 0.18em;
+}
+.hh-app .isle a:hover,
+.hh-app .isle-near a:hover {
+  text-decoration: underline;
+}
+.hh-app .isle-index {
+  margin-top: 1.6rem;
+  border-top: 3px solid var(--ink);
+}
+.hh-app .isle-index > a {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr 1.65fr;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1.15rem 0;
+  border-bottom: 1px solid var(--wire);
+  text-decoration: none;
+}
+.hh-app .isle-index b {
+  font-variant-numeric: tabular-nums;
+  color: #526c68;
+}
+.hh-app .isle-index strong {
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  letter-spacing: -0.04em;
+}
+.hh-app .isle-index span,
+.hh-app .isle-route span {
+  font-size: 1rem;
+  color: #344e4a;
+  font-weight: 500;
+}
+.hh-app .isle-lines {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(15.5rem, 100%), 1fr));
+  gap: 1rem;
+}
+.hh-app .isle-route {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  border-top: 3px solid var(--field);
+  margin: 0.9rem 0;
+  background: var(--paper);
+  padding: 1.2rem;
+  text-decoration: none;
+}
+.hh-app .isle-route strong {
+  font-size: 1.42rem;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+.hh-app .isle-route span:first-child,
+.hh-app .line-codes {
+  font-weight: 700;
+  font-size: 0.87rem;
+  line-height: 1.2;
+}
+.hh-app .line-codes {
+  display: block;
+  color: #46615d;
+  margin-top: 0.4rem;
+}
+.hh-app .isle-spread,
+.hh-app .isle-ticket,
+.hh-app .isle-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+.hh-app .isle-spread figure {
+  position: relative;
+  margin: 0;
+  min-height: 295px;
+}
+.hh-app .isle-spread figure > div {
+  position: absolute;
+  inset: 0;
+}
+.hh-app .isle-spread :is(img, picture) {
+  display: block;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.hh-app .isle-spread figcaption {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  max-width: 100%;
+  max-height: 85%;
+  overflow: auto;
+  padding: 0.6rem 1rem;
+  background: white;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.hh-app .isle .photo-note summary {
+  color: var(--ink);
+  cursor: pointer;
+}
+.hh-app .isle-columns {
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  gap: clamp(1.2rem, 5vw, 4rem);
+  align-items: start;
+}
+.hh-app .isle-columns > aside {
+  margin-top: 1.5rem;
+  background: var(--paper);
+  padding: clamp(1.1rem, 2.5vw, 2rem);
+  border-top: 3px solid var(--field);
+}
+.hh-app .isle-columns > aside h2 {
+  margin-top: 0;
+}
+.hh-app .isle-verify {
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+  border-left: 4px solid var(--field);
+  background: var(--paper);
+}
+.hh-app .isle-verify p,
+.hh-app .isle .plan-unit {
+  font-size: 0.98rem;
+}
+.hh-app .isle-note {
+  padding: 0 0 0.45rem;
+  border-bottom: 1px solid var(--wire);
+}
+.hh-app .isle-near {
+  margin: 1.6rem 0;
+}
+.hh-app .isle-near > a {
+  display: block;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--wire);
+}
+.hh-app .isle :is(.plan-row, #locations, #facilities),
+.hh-app .isle-near {
+  scroll-margin-top: 90px;
+}
+@media (max-width: 760px) {
+  .hh-app .isle-spread,
+  .hh-app .isle-ticket,
+  .hh-app .isle-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hh-app .isle-ticket > div + div {
+    border: 0;
+    border-top: 2px dashed var(--wire);
+    padding: 1.1rem 1.25rem;
+  }
+  .hh-app .isle-strip,
+  .hh-app .isle-tools {
+    column-gap: 1rem;
+    font-size: 0.94rem;
+    margin-block: 1rem;
+  }
+  .hh-app .isle-index > a {
+    grid-template-columns: 2rem minmax(0, 1fr);
+  }
+  .hh-app .isle-index span {
+    grid-column: 2;
+  }
+  .hh-app .isle-spread figure {
+    min-height: 205px;
+  }
+  .hh-app .isle-tools a {
+    font-size: 0.94rem;
+  }
+  .hh-app .isle .plan-row h3 {
+    margin: 0;
+  }
+  .hh-app .isle .isle-crumb {
+    row-gap: 0;
+  }
+}
+
+.report-brief{background:#f1f5ee;border-top:4px solid #0a4140;color:#102e2d;margin:1.5rem 0 2rem;padding:clamp(15px,3vw,28px);font:500 1rem/1.55 var(--font-hanken),sans-serif}
+.report-brief>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;font-size:.80rem;letter-spacing:.045em;text-transform:uppercase}
+.report-brief nav{margin:14px 0 18px;border-bottom:1px solid #b1c9c4}
+.report-brief nav a{display:grid;grid-template-columns:minmax(4.5em,31%) 1fr auto;gap:10px;text-decoration:none;color:#0a4140;align-items:center;border-top:1px solid #b1c9c4;padding:12px 0;min-height:48px;overflow-wrap:anywhere}
+.report-brief nav a:hover span:first-of-type{text-decoration:underline;text-underline-offset:4px}
+.report-brief>a,.report-brief details a,.report-stop>a,.dispatches nav a{color:#0a514b;font-weight:750;text-decoration:underline;text-underline-offset:4px}
+.report-brief summary{cursor:pointer;padding:13px 0 5px;font-size:.94rem;min-height:44px}
+.report-brief details p,.service-comparison p{font-size:.97rem;line-height:1.56;margin:10px 0}
+.report-brief h2{margin:20px 0 14px;line-height:1.15}
+.report-stop,.service-comparison,.plan-row[id],.guide-stops{scroll-margin-top:100px}
+.report-stop{border-top:2px solid #094241;padding:22px 0;margin:20px auto}
+.report-stop>span{font-size:.83rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#823827}
+.dispatches nav{display:flex;gap:6px 20px;flex-wrap:wrap}
+.dispatches nav a{display:inline-flex;align-items:center;min-height:44px}
+
+.order-table { margin:2rem 0; color:#123838; background:#fffdf6; border:1px solid #b7cdc7; border-radius:12px; overflow:hidden; font:1rem/1.45 var(--font-hanken),sans-serif }
+.order-table fieldset { margin:1rem 0 0; border:0; padding:0 4% }
+.order-table legend { font-weight:750; font-size:1.13em }
+.order-table label { display:inline-flex; align-items:center; gap:.24rem; margin-right:3%; min-height:44px; cursor:pointer }
+.order-table input { accent-color:#075249; margin:0; width:1rem; height:1rem }
+.order-table p { margin:.75rem 4% 1rem; font-size:.94rem }
+.order-table table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:clamp(.8rem,2.9vw,1rem) }
+.order-table caption { background:#073e3e; color:white; padding:.75rem 3%; text-align:left }
+.order-table td,.order-table th { padding:.85rem 2%; text-align:left; vertical-align:top; border-bottom:1px solid #c3d5d0 }
+.order-table th:first-child { width:53%; padding-left:4%; overflow-wrap:anywhere }
+.order-table thead { background:#e7f1ea }
+.order-table a { color:#075249; text-decoration:underline; text-underline-offset:.17em }
+.order-table span,.order-table small { display:block; font-weight:450; margin-top:.25em }
+.order-table small { font-size:max(.74rem,.82em) }
+.order-table td small { font-weight:700 }
+.order-table .early { color:#07564b }
+.order-table .late { color:#92381c }
+.order-table [data-time] { display:none }
+.order-table:has(input[value="40"]:checked) [data-time="40"],
+.order-table:has(input[value="70"]:checked) [data-time="70"],
+.order-table:has(input[value="95"]:checked) [data-time="95"] { display:block }
+@media(max-width:420px){.order-table label{font-size:.85rem;margin-right:2%}}

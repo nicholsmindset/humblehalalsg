@@ -1,3 +1,6 @@
+import {guideContext} from "./guide-context";
+import { refresh } from "./refresh";
+import { chooseRelated } from "./guide-links";
 import "server-only";
 import { cache } from "react";
 
@@ -83,7 +86,7 @@ export const allBlogPosts = cache(async function allBlogPosts(): Promise<BlogPos
   for (const post of await cmsPosts()) merged.set(post.slug, post);
   return [...merged.values()]
     .filter((post) => post.category !== "muslim-travel")
-    .map(currentEditorialPost)
+    .map(currentEditorialPost).map(refresh).map(guideContext)
     .sort((a, b) => b.datePublished.localeCompare(a.datePublished));
 });
 
@@ -121,9 +124,5 @@ export async function featuredBlogPost(): Promise<BlogPost> {
 }
 
 export async function relatedBlogPosts(post: BlogPost, limit = 3): Promise<BlogPost[]> {
-  const posts = await allBlogPosts();
-  const bySlug = new Map(posts.map((candidate) => [candidate.slug, candidate]));
-  const picked = (post.related || []).map((slug) => bySlug.get(slug)).filter(Boolean) as BlogPost[];
-  const rest = posts.filter((candidate) => candidate.slug !== post.slug && !picked.includes(candidate));
-  return [...picked, ...rest].slice(0, limit);
+  return chooseRelated(post, await allBlogPosts(), limit);
 }

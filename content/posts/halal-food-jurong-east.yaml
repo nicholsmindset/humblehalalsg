@@ -1,67 +1,89 @@
-title: "Finding halal food in Jurong East at JEM, Westgate and IMM"
+title: Halal food in Jurong East at Jem, Westgate and IMM
 status: scheduled
-dek: "Choose a mall from Jurong East MRT, then match the restaurant or stall to its MUIS record. Visiting Jurong Point instead? Its station is Boon Lay."
-answer: >-
-  JEM and Westgate sit beside Jurong East MRT. IMM is a separate mall in the same area.
-  When checking a halal dining option, match the business name, mall address and unit or stall number
-  to the current MUIS directory. For Jurong Point, use Boon Lay MRT and the separate outlet guide linked below.
+dek: Compare 11 outlets, including the Westgate lift that skips B1, the route to IMM and two kitchens with different
+  last orders.
+answer: At 9.10pm, JINJJA Chicken at Westgate still lists takeaway, but its last order for a table has passed. Across
+  at Jem, So Pho lists a 9.30pm last order. If you’re coming from IMM, check the time before setting out along the
+  linkway.
 author: The Humble Halal Team
 datePublished: '2026-08-05'
-dateModified: '2026-12-06'
-readMins: 2
+dateModified: '2026-12-16'
+readMins: 5
 category: areas-malls
 tags:
-  - Jurong East
-  - JEM
-  - Westgate
-  - IMM
-image: "/blog/editorial/places/jem-exterior.webp"
-imageAlt: "Jem signage on the curved mall facade below the towers at Jurong East"
-imageCredit: "Photographed 2018. Photo: B.B.25 · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/68635643 · https://creativecommons.org/licenses/by-sa/4.0/"
+- Jurong East
+- JEM
+- Westgate
+- IMM
+image: /blog/editorial/places/jem-exterior.webp
+imageAlt: Jem signage on the curved mall facade below the towers at Jurong East
+imageCredit: 'Photographed 2018. Photo: B.B.25 · CC BY-SA 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/68635643
+  · https://creativecommons.org/licenses/by-sa/4.0/'
 sections:
-  - h2: "Meeting someone at JEM or Westgate"
-    body:
-      - >-
-        JEM and Westgate are neighbours. For a lunch meeting, send the mall name, floor and unit
-        together. If a chain operates in both malls, a search for the trading name alone can turn up the
-        other branch. Use the mall directory to get the unit, then use that unit to identify the MUIS record.
-    links:
-      - label: "Browse shops and dining at JEM"
-        href: "https://www.jem.sg/"
-      - label: "Westgate mall directory"
-        href: "https://www.capitaland.com/sg/malls/westgate/en.html"
-  - h2: "Checking an outlet at IMM"
-    image: "/blog/editorial/places/imm-outlets.webp"
-    imageAlt: "Welcome sign above the glass entrance to the IMM outlet mall"
-    caption: "The IMM entrance identifies the mall. Match a restaurant to its own unit once inside. Photographed 2025. Photo: Chainwit · CC BY 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/162973931 · https://creativecommons.org/licenses/by/4.0/"
-    body:
-      - >-
-        For a meal during an IMM shopping trip, use IMM's own store listing to find the dining level.
-        In a food court, note the stall name and number as well as the food court's unit. The shared seating
-        area may serve several businesses with different certification records.
-    links:
-      - label: "IMM mall directory"
-        href: "https://www.capitaland.com/sg/malls/imm/en.html"
-      - label: "Search the MUIS halal establishments directory"
-        href: "https://halal.muis.gov.sg/halal/establishments"
-  - h2: "If you meant Jurong Point"
-    body:
-      - >-
-        Take the East-West Line west to Boon Lay (EW27) for Jurong Point. The mall spans JP1 and JP2.
-        The Jurong Point guide gives the wing and unit for each recommended outlet so you can go straight
-        to your chosen counter or restaurant.
-    links:
-      - label: "Five MUIS-listed places to eat at Jurong Point"
-        href: "https://www.humblehalal.com/blog/jurong-point-halal-food"
+- h2: Two people at the same station, one floor apart
+  body:
+  - 'Ask which entrance your friend is standing at. Entrance G brings you straight into Jem on Level 2. So Pho is
+    one floor up at #03-22. For Go-Ang Pratunam Chicken Rice, go down to B1 and look for #B1-08. Both floors have
+    family rooms, which makes these two useful choices if a child needs changing during lunch.'
+  - 'For Westgate, follow the signs to the mall from Jurong East MRT. JINJJA Chicken is at #02-05, on the link level.
+    If the group decides on Sanook Kitchen at #B1-25 instead, head for Lift Lobby A with the pushchair. Westgate’s
+    access notice says the lifts at Lobby B skip B1.'
+  links:
+  - label: Jem visitor information
+    href: https://www.jem.sg/accessibility-guide/
+  - label: Westgate visitor information
+    href: https://www.capitaland.com/sg/malls/westgate/en/concierge.html
+- h2: Following the J-Walk to IMM
+  body:
+  - From Westgate Level 2, follow the sheltered link towards Ng Teng Fong General Hospital and Devan Nair Institute,
+    then continue to IMM. If a driver is joining you, name the lobby as well as the shop. IMM lists nursing rooms
+    by lobbies C and D on Level 2.
+  - 'Here’s where a message saying “meet at Old Chang Kee” goes wrong. The IMM shop is on Level 1 at #01-35. The
+    Jem kiosk is down on B1 at #B1-K05. For a sit-down alternative inside IMM, Saap Saap Thai serves noodles at
+    #01-48. For a grill, head upstairs to Yakiniku Shokudo at #02-53.'
+  links:
+  - label: IMM visitor information
+    href: https://www.capitaland.com/sg/malls/imm/en/concierge.html
+  image: /blog/editorial/places/imm-outlets.webp
+  imageAlt: Welcome sign above the glass entrance to the IMM outlet mall
+  caption: 'The IMM entrance identifies the mall. Match a restaurant to its own unit once inside. Photographed 2025.
+    Photo: Chainwit · CC BY 4.0. Resized to WebP. Source: https://commons.wikimedia.org/wiki/Special:Redirect/page/162973931
+    · https://creativecommons.org/licenses/by/4.0/'
+- h2: What a 9.30pm finish actually buys you
+  body:
+  - At Westgate, the last half-hour of JINJJA’s published day is for takeaway orders. The dine-in cut-off is 9pm.
+    So Pho at Jem lists a 10pm close and takes its last order at 9.30pm. At 9.10pm that leaves 20 minutes to reach
+    the counter and have an order accepted. A queue can use up that margin.
+  - At IMM, Swensen’s lists a 10.30pm close. The listing does not establish the kitchen cut-off, so call the branch
+    before crossing over for a late meal.
+  - Check for JP1 or JP2 in the address before leaving the train. Both wings of Jurong Point are at Boon Lay. Neither
+    is part of the three-mall route above.
+  links:
+  - label: JINJJA branch opening and last orders
+    href: https://www.jinjjachicken.com/find-us-sg
+  - label: Which kitchens still take orders at 9.10pm on Sunday?
+    href: /blog/halal-food-singapore-last-orders
+  - label: So Pho outlet times
+    href: https://www.sopho.com.sg/stores/
+  - label: Swensen’s at IMM
+    href: https://swensens.com.sg/outlets/swensens-imm/
+  - label: Find the right wing at Jurong Point
+    href: /blog/jurong-point-halal-food
+  - label: Compare the earlier JINJJA cut-off at Bugis+
+    href: /blog/halal-food-bugis-arab-street
 faq:
-  - q: "Which MRT station serves JEM and Westgate?"
-    a: "Use Jurong East MRT. JEM and Westgate sit next to each other, so include the mall name when sharing a meeting point."
-  - q: "Is Jurong Point at Jurong East MRT?"
-    a: "Jurong Point is at Boon Lay MRT. The Jurong East shopping cluster includes JEM, Westgate and IMM."
-  - q: "How do I check a food-court stall?"
-    a: "Look for the stall name and number, then match them to the mall address in the MUIS directory. The displayed certificate should identify the same premises."
-  - q: "Can I use a chain's listing for a different branch?"
-    a: "Check the entry for the exact branch where you intend to eat. Match the unit and mall address before ordering."
+- q: Which lift goes to Westgate B1?
+  a: The mall directs visitors to Lift Lobby A for B1. The lifts at Lobby B skip that floor.
+- q: Where can I get a takeaway on the way to IMM?
+  a: 'JINJJA Chicken is at Westgate #02-05 on the link level. If you are already at IMM, Old Chang Kee is at #01-35.'
+- q: Where can I get a Japanese grill at IMM?
+  a: 'Yakiniku Shokudo is at #02-53. Allow time for cooking at the table.'
+- q: How do I get to So Pho from Entrance G at Jem?
+  a: 'Entrance G brings you into Jem on Level 2. Go up one floor to #03-22. If you arrive at 9.10pm, allow for
+    the queue before the listed 9.30pm last order.'
 related:
-  - jurong-point-halal-food
-  - how-to-check-muis-halal-certification
+- jurong-point-halal-food
+- halal-korean-food-singapore
+metaDescription: Compare 11 outlets, including the Westgate lift that skips B1, the route to IMM and two kitchens
+  with different last orders.
+dropcap: false

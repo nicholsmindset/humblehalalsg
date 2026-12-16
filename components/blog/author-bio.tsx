@@ -23,7 +23,7 @@ export function AuthorBio({ author, name }: { author?: BlogAuthor; name?: string
       )}
       <div>
         <div className="role">{role}</div>
-        <h4>{displayName}</h4>
+        <h2>{displayName}</h2>
         <p>{bio}</p>
         {links.length > 0 && (
           <div className="author-links">

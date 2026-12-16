@@ -1,5 +1,6 @@
 /* Humble Halal — SEO helpers + site constants */
 import type { Metadata } from "next";
+import { publicationImage } from "./publication-media";
 
 export const SITE = {
   name: "Humble Halal",
@@ -28,6 +29,7 @@ interface PageMetaInput {
   description?: string;
   path?: string;
   image?: string;
+  imageAlt?: string;
   index?: boolean;
   /** When true, bypass the "%s | Humble Halal" template to keep a precise,
       keyword-first <title> (used for programmatic/SEO pages). */
@@ -52,6 +54,7 @@ export function pageMeta({
   description = SITE.description,
   path = "/",
   image,
+  imageAlt,
   index = true,
   absoluteTitle = false,
   article,
@@ -74,15 +77,24 @@ export function pageMeta({
   // render NO og:image at all (breaks social/chat link previews). Per-page
   // images (e.g. business/listing photos) still win when passed in.
   const ogImage = image || `${SITE.url}/opengraph-image`;
-  const images = [{ url: ogImage }];
+  const media = publicationImage(ogImage);
+  const preview = {
+    url: new URL(ogImage, SITE.url).href,
+    ...(imageAlt?.trim() ? { alt: imageAlt.trim() } : {}),
+  };
+  const images = [{
+    ...preview,
+    ...(media ? { width: media.width, height: media.height, type: media.type } : {}),
+  }];
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
     alternates: {
       canonical,
+      types: { "application/rss+xml": "/blog/feed.xml" },
       ...(languageAlternates ? { languages: languageAlternates } : {}),
     },
-    robots: index ? undefined : { index: false, follow: false },
+    robots: index ? { index: true, follow: true, "max-image-preview": "large" } : { index: false, follow: false },
     openGraph: {
       siteName: SITE.name,
       title,
@@ -103,7 +115,7 @@ export function pageMeta({
       card: "summary_large_image",
       title,
       description,
-      images: [ogImage],
+      images: [preview],
     },
   };
 }

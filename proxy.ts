@@ -2,6 +2,7 @@ import { clerkMiddleware, createRouteMatcher } from "@clerk/nextjs/server";
 import { NextResponse, type NextRequest } from "next/server";
 import { isBlockedFoodListing } from "@/lib/listing-safety";
 import { redirectFor } from "@/lib/gone-redirect-map";
+import { brandPaths } from "@/lib/brand-slugs";
 
 /* Next.js 16: "proxy" is the renamed "middleware" file convention. Clerk's
    clerkMiddleware() runs here so auth() is populated downstream. Do NOT set a
@@ -42,6 +43,13 @@ const RETIRED_PUBLIC_PATH = /^\/(?:explore|map|halal|halal-food|hawker|business|
 const RETIRED_LANDING_PATH = /^\/(?:halal-food-singapore|halal-food-near-me|best-halal-restaurants-singapore|new-halal-restaurants-singapore|muis-halal-certified-directory|halal-business-directory-singapore|muslim-owned-businesses-singapore|halal-marketing-services)$/;
 const RETIRED_API_PATH = /^\/api\/(?:tools|prayer-times|flags|geocode|badge|checkout|events|owner|ads|offers|coupons|claims|listing|listings|tickets|submissions|rsvp|passport|connect|leads|concierge|referral)(?:\/|$)/;
 
+// Only these editorial guides survive the old brand directory. Keep nested
+// paths, comparisons and unknown slugs on the standard retired response.
+const EDITORIAL_BRAND_PATHS = new Set([
+  "/is-halal",
+  ...brandPaths.map((slug) => `/is-halal/${slug}`),
+]);
+
 // Older standalone guides were built around the directory or expired event
 // inventory. Send their existing links to maintained editorial hubs.
 const LEGACY_GUIDE_DESTINATIONS: Record<string, string> = {
@@ -70,6 +78,7 @@ export function retiredFeatureResponse(req: NextRequest): NextResponse | null {
     return NextResponse.json({ ok: false, error: "feature_retired" }, { status: 410 });
   }
   if (Object.prototype.hasOwnProperty.call(LEGACY_GUIDE_DESTINATIONS, path)) return null;
+  if (EDITORIAL_BRAND_PATHS.has(path.replace(/\/$/, ""))) return null;
   if (!RETIRED_PUBLIC_PATH.test(path) && !RETIRED_LANDING_PATH.test(path) &&
       !/^\/(?:ms|c|e|i|r)(?:\/|$)/.test(path)) return null;
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page retired | Humble Halal</title><style>body{font:18px/1.6 system-ui,sans-serif;background:#f8f6f1;color:#18383c;max-width:700px;margin:12vh auto;padding:24px}h1{font:700 2.4rem Georgia,serif}a{color:#12525b;font-weight:700}</style></head><body><p>Humble Halal</p><h1>This page has been retired.</h1><p>Read our guides to halal food and Muslim life in Singapore.</p><p><a href="/blog">Read the guides</a></p></body></html>`;
@@ -168,5 +177,6 @@ export const config = {
     // Skip Next internals and static files unless found in search params; always run on API/trpc.
     "/((?!_next|.well-known/workflow/|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)",
     "/(api|trpc)(.*)",
+    "/is-halal/:path*",
   ],
 };

@@ -1,0 +1,15 @@
+.hh-calendar{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;background:#eaf0e5;color:#163c35;margin:28px 0;padding:clamp(16px,3vw,32px);border-top:4px solid #174b44;scroll-margin-top:96px}
+.hh-calendar>*{min-width:0}
+.hh-calendar span{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.hh-app .hh-calendar h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.08;margin:10px 0 17px}
+.hh-calendar label{font-weight:650;font-size:.89rem}
+.hh-calendar input{display:block;max-width:100%;box-sizing:border-box;margin-top:6px;min-height:46px;padding:6px 14px;font:inherit;background:white;color:#143733;border:1px solid #607870;border-radius:5px}
+.hh-calendar a{text-decoration:underline;color:#07524a}
+.hh-calendar p{margin:0 0 14px;line-height:1.5}
+.hh-calendar small{font-size:.83rem;line-height:1.48;display:block}
+.hh-trip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:24px 0;}
+.hh-trip a{background:#0d423b;color:white;display:grid;padding:20px;gap:7px}
+.hh-trip a:hover,.hh-trip a:focus-visible{background:#235d50;text-decoration:underline}
+.hh-trip b{font-family:var(--serif);font-size:1.5rem;color:#e2ff97}
+.hh-trip span{font-size:.94rem}
+@media(max-width:700px){.hh-calendar,.hh-trip{grid-template-columns:1fr}.hh-calendar{gap:15px}.hh-trip a{padding:15px}}

@@ -1,3 +1,4 @@
+import { brandPaths } from "../lib/brand-slugs";
 import { test, expect } from "@playwright/test";
 
 for (const path of [
@@ -37,7 +38,15 @@ test("sitemaps keep the article and exclude the retired tools", async ({ request
     const res = await request.get(path);
     expect(res.status()).toBe(200);
     const xml = await res.text();
-    expect(xml).not.toMatch(/\/(?:tools|is-halal|mosques|prayer-rooms)(?:\/|<)/);
-    if (path === "/sitemap/blog.xml") expect(xml).toContain(article);
+    expect(xml).not.toMatch(/\/(?:tools|mosques|prayer-rooms)(?:\/|<)/);
+    if (path === "/sitemap/blog.xml") {
+      expect(xml).toContain(article);
+      const restored = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
+        .map((match) => new URL(match[1]).pathname)
+        .filter((name) => name === "/is-halal" || name.startsWith("/is-halal/"));
+      expect(restored.sort()).toEqual(["/is-halal", ...brandPaths.map((slug) => "/is-halal/" + slug)].sort());
+    } else {
+      expect(xml).not.toContain("/is-halal");
+    }
   }
 });

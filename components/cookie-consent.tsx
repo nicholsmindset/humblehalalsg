@@ -3,43 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 
-const KEY = "hh_consent_v1";
-
-type Consent = { analytics: boolean; marketing: boolean; ts: number; v: 1 };
-
-/** Read a valid v1 consent object, or null (missing / legacy string / malformed). */
-function readConsent(): Consent | null {
-  try {
-    const raw = localStorage.getItem(KEY);
-    if (!raw) return null;
-    const c = JSON.parse(raw);
-    if (c && typeof c === "object" && c.v === 1) return c as Consent;
-    return null; // legacy "accepted"/"essential" string → re-ask so we can capture granular choice
-  } catch {
-    return null;
-  }
-}
-
-/** Push Google Consent Mode v2 updates + a dataLayer event GTM can trigger on. */
-function applyConsentMode(analytics: boolean, marketing: boolean) {
-  if (typeof window === "undefined") return;
-  window.dataLayer = window.dataLayer || [];
-  // GTM only honors Consent Mode commands pushed as a REAL `arguments` object;
-  // an Array (from a rest parameter) is silently ignored, so the granted/denied
-  // update wouldn't take effect until the next full page load. Keep it a classic
-  // function that pushes `arguments`.
-  function gtag() {
-    // eslint-disable-next-line prefer-rest-params
-    window.dataLayer!.push(arguments as unknown as Record<string, unknown>);
-  }
-  (gtag as unknown as (...args: unknown[]) => void)("consent", "update", {
-    analytics_storage: analytics ? "granted" : "denied",
-    ad_storage: marketing ? "granted" : "denied",
-    ad_user_data: marketing ? "granted" : "denied",
-    ad_personalization: marketing ? "granted" : "denied",
-  });
-  window.dataLayer.push({ event: "consent_update", analytics_consent: analytics, marketing_consent: marketing });
-}
+import { readSiteConsent, writeSiteConsent } from "@/lib/site-consent";
 
 /* On-demand site preferences, opened only from the footer. AdSense uses
    Google Privacy & messaging for regional consent; never auto-open a duplicate
@@ -48,12 +12,12 @@ export function CookieConsent() {
   const pathname = usePathname();
   const [show, setShow] = useState(false);
   const [customize, setCustomize] = useState(false);
-  const [analytics, setAnalytics] = useState(true);
+  const [analytics, setAnalytics] = useState(false);
   const [marketing, setMarketing] = useState(false);
 
   useEffect(() => {
     const reopen = () => {
-      const saved = readConsent();
+      const saved = readSiteConsent();
       setAnalytics(saved?.analytics ?? false);
       setMarketing(saved?.marketing ?? false);
       setCustomize(true);
@@ -64,12 +28,7 @@ export function CookieConsent() {
   }, []);
 
   const save = (a: boolean, m: boolean) => {
-    try {
-      localStorage.setItem(KEY, JSON.stringify({ analytics: a, marketing: m, ts: Date.now(), v: 1 } satisfies Consent));
-    } catch {
-      /* storage blocked — still apply for this session */
-    }
-    applyConsentMode(a, m);
+    writeSiteConsent({ analytics: a, marketing: m, ts: Date.now(), v: 1 });
     window.dispatchEvent(new Event("hh:consent-change"));
     setShow(false);
   };
@@ -92,7 +51,7 @@ export function CookieConsent() {
           </label>
           <label className="flex g10 center" style={{ cursor: "pointer" }}>
             <input type="checkbox" checked={analytics} onChange={(e) => setAnalytics(e.target.checked)} />
-            <span><strong>Analytics</strong> — anonymous usage stats (GA4, Clarity)</span>
+            <span><strong>Analytics</strong> — usage and page performance statistics</span>
           </label>
           <label className="flex g10 center" style={{ cursor: "pointer" }}>
             <input type="checkbox" checked={marketing} onChange={(e) => setMarketing(e.target.checked)} />

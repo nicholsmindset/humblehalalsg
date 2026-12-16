@@ -1,18 +1,8 @@
 "use client";
 
-// First-party event tracker. Writes through the rate-limited /api/analytics-event
-// boundary; the browser never receives direct access to the database write RPC.
-//
-// Graceful by design (matches the "Supabase last" project convention): when the
-// backend isn't configured, getSupabaseBrowser() returns null and every call is
-// a silent no-op, so the UI works identically in mock mode. Calls are
-// fire-and-forget and never throw into the UI.
+import { analyticsConsented, marketingConsented } from "./site-consent";
 
-// --- GTM dataLayer bridge -------------------------------------------------
-// The site pushes platform-agnostic events into one dataLayer; Google Tag
-// Manager translates each into GA4 / Meta / TikTok / LinkedIn / Ads tags.
-// Every track.* method mirrors its Supabase write into a dataLayer.push so
-// there is a single source of truth. No-op during SSR.
+// First-party events and the optional mixed-purpose GTM bridge have distinct gates.
 declare global {
   interface Window {
     dataLayer?: Record<string, unknown>[];
@@ -20,7 +10,7 @@ declare global {
 }
 
 function dl(payload: Record<string, unknown>) {
-  if (typeof window === "undefined") return;
+  if (!analyticsConsented() || !marketingConsented() || process.env.NEXT_PUBLIC_GTM_ENABLED !== "1") return;
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push(payload);
 }
@@ -48,7 +38,7 @@ function postServerEvent(
   eventId: string,
   opts: { user_data?: ServerUserData; custom_data?: Record<string, unknown> } = {},
 ) {
-  if (typeof window === "undefined") return;
+  if (!marketingConsented()) return;
   if (process.env.NEXT_PUBLIC_SERVER_EVENTS !== "1") return; // Phase-2 opt-in
   try {
     const clean = opts.user_data && Object.values(opts.user_data).some(Boolean) ? opts.user_data : undefined;
@@ -59,7 +49,7 @@ function postServerEvent(
       body: JSON.stringify({
         event,
         event_id: eventId,
-        event_source_url: window.location.href,
+        event_source_url: window.location.origin + window.location.pathname,
         user_data: clean,
         custom_data: opts.custom_data,
       }),
@@ -95,7 +85,7 @@ export function getSessionId(): string | null {
  *  Protocol, so server-side purchases land in the SAME GA4 user journey.
  *  Null when GA hasn't set the cookie (no consent / blocked). */
 export function getGaClientId(): string | null {
-  if (typeof document === "undefined") return null;
+  if (!analyticsConsented() || typeof document === "undefined") return null;
   try {
     const m = document.cookie.match(/(?:^|;\s*)_ga=([^;]+)/);
     if (!m) return null;
@@ -113,21 +103,9 @@ export function checkoutMeta(): { ga_client_id: string | null; hh_session_id: st
   return { ga_client_id: getGaClientId(), hh_session_id: getSessionId() };
 }
 
-/** Has the visitor granted analytics consent? (banner writes hh_consent_v1 —
- *  see components/cookie-consent.tsx). Used to gate the GA4 user_id push. */
-function analyticsConsented(): boolean {
-  if (typeof window === "undefined") return false;
-  try {
-    const c = JSON.parse(localStorage.getItem("hh_consent_v1") || "null");
-    return !!(c && typeof c === "object" && c.analytics);
-  } catch {
-    return false;
-  }
-}
-
 /** Stable per-browser-session id (sessionStorage). Null during SSR. */
 function sessionId(): string | null {
-  if (typeof window === "undefined") return null;
+  if (!analyticsConsented()) return null;
   try {
     let sid = window.sessionStorage.getItem(SESSION_KEY);
     if (!sid) {
@@ -167,11 +145,11 @@ function device(): string {
 }
 
 function emit(args: Partial<EventArgs> & { p_event_type: string }) {
-  if (typeof window === "undefined") return;
+  if (!analyticsConsented()) return;
   const payload: EventArgs = {
     p_session_id: sessionId(),
     p_path: window.location.pathname,
-    p_referrer: document.referrer || null,
+    p_referrer: document.referrer.split(/[?#]/)[0] || null,
     p_device: device(),
     ...args,
   };
@@ -197,7 +175,7 @@ export const track = {
     dl({
       event: "page_view",
       page_path: path ?? (typeof window !== "undefined" ? window.location.pathname : undefined),
-      page_location: typeof window !== "undefined" ? window.location.href : undefined,
+      page_location: typeof window !== "undefined" ? window.location.origin + window.location.pathname : undefined,
       page_title: typeof document !== "undefined" ? document.title : undefined,
     });
   },
@@ -228,14 +206,14 @@ export const track = {
   },
   search(query: string, resultsCount?: number) {
     if (!query.trim()) return;
-    emit({ p_event_type: "search", p_query: query, ...(typeof resultsCount === "number" ? { p_results_count: resultsCount } : {}) });
-    dl({ event: "search", search_term: query, results_count: resultsCount });
+    emit({ p_event_type: "search", ...(typeof resultsCount === "number" ? { p_results_count: resultsCount } : {}) });
+    dl({ event: "search", results_count: resultsCount });
   },
   // A search-results card was opened — powers search→click rate and, per
-  // session, the owner-facing "search terms that led to your listing".
-  searchResultClick(slug: string, category?: string, query?: string) {
-    emit({ p_event_type: "search_result_click", p_listing_slug: slug, p_category: category ?? null, p_query: query ?? null });
-    dl({ event: "search_result_click", listing_id: slug, search_term: query });
+  // session, the click count. Never forward the raw query.
+  searchResultClick(slug: string, category?: string, _query?: string) {
+    emit({ p_event_type: "search_result_click", p_listing_slug: slug, p_category: category ?? null });
+    dl({ event: "search_result_click", listing_id: slug });
   },
   // Commercial-intent filters: near_me, open_now, prayer_space, muis_certified,
   // muslim_owned, halal_friendly, family_friendly, hotels, mosques, …
@@ -249,7 +227,7 @@ export const track = {
   },
   aiQuery(query: string) {
     if (!query.trim()) return;
-    emit({ p_event_type: "ai_query", p_query: query.slice(0, 300) });
+    emit({ p_event_type: "ai_query" });
     dl({ event: "ai_query" }); // no query text to third parties
   },
   aiResultClick(slug: string, category?: string) {

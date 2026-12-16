@@ -1,0 +1,91 @@
+author: The Humble Halal Team
+datePublished: '2026-05-31'
+category: halal-basics
+tags:
+- Halal basics
+- How-to
+- Guides
+image: /blog/editorial/legacy/diagram-foodlabel.webp
+imageAlt: Illustrated food packet with callouts for the product, ingredients and manufacturer
+imageCredit: Use the exact variety, ingredient list and manufacturer when checking a packaged product. Original
+  editorial diagram by Humble Halal.
+title: Is it halal? How to check a pack, a plate or a delivery
+status: published
+dateModified: '2026-12-16'
+dek: Choose the right evidence for a packaged snack, food prepared at a counter or a meal sent from a different
+  kitchen.
+answer: For sealed food, start with the exact product and maker. For a prepared dish, identify the premises.
+  For delivery, identify the kitchen after entering your postcode. If all you have is a logo in an old photograph,
+  the status is still unresolved.
+readMins: 2
+sections:
+- h2: At the supermarket
+  body:
+  - Turn the packet over. Save the front, flavour, weight, country of manufacture, producer and mark together.
+    Another size under the same brand can come from another factory. An online photograph may describe a previous
+    version of the pack.
+  links:
+  - label: Compare two chocolate boxes
+    href: /blog/halal-chocolate-singapore
+- h2: When an ingredient code raises a question
+  body:
+  - An additive code can identify an ingredient without telling you how this manufacturer sourced it. Ask the
+    maker about the exact product, quoting the manufacturing site and batch printed on your pack. Keep that
+    reply with the label rather than applying it to other brands.
+  links:
+  - label: Check imported groceries
+    href: /blog/halal-imported-groceries-singapore
+  image: /blog/editorial/legacy/diagram-label-e.webp
+  imageAlt: When an ingredient number is not enough. E471, E920 and Gelatine.
+  caption: Mono- and diglycerides can have different sources. Original editorial diagram by Humble Halal.
+- h2: At the counter
+  body:
+  - A restaurant buying meat from a certified supplier still prepares a whole dish with stock, sauce and other
+    ingredients. Ask about the counter’s own coverage. If the record you find has a different unit number, ask
+    for help matching the premises.
+  links:
+  - label: Search MUIS establishments
+    href: https://halal.muis.gov.sg/halal/establishments
+  - label: Follow a branch lookup
+    href: /blog/how-to-check-muis-halal-certification
+- h2: When the order changes hands
+  body:
+  - A rider collects the meal. A marketplace takes payment. Neither detail identifies the cooking address. Set
+    your delivery postcode, read the selected branch and ask who produces any add-ons. Recheck if the app offers
+    a replacement kitchen.
+  links:
+  - label: Compare MUIS certification schemes
+    href: https://www.muis.gov.sg/halal/for-business/scheme-types---eligibility-criteria/
+  - label: Check an online order
+    href: /blog/halal-food-delivery-singapore
+  image: /blog/editorial/legacy/diagram-food-tracks.webp
+  imageAlt: Eating out or buying a packet?. Restaurant meal, Packaged food and Imported product.
+  caption: Match the named outlet and its exact premises. Original editorial diagram by Humble Halal.
+- h2: What to tell the group
+  body:
+  - “I found the same brand at a different address. I’m still checking our branch.” This gives friends a chance
+    to choose another dinner without turning an incomplete search into a public verdict.
+  links:
+  - label: Understand the terms
+    href: /blog/what-is-halal-singapore
+faq:
+- q: Can I use another branch’s certificate?
+  a: Only rely on a document that covers your actual order and location. Ask for the relevant scope when several
+    sites share a brand.
+- q: What if the app switches stores?
+  a: Save the new store and repeat the branch check before confirming payment.
+- q: Can the same snack in two pack sizes come from different factories?
+  a: Yes. Compare the producer and country of manufacture on both wrappers. Save the flavour, weight and
+    certification mark for the pack you’re checking.
+- q: How do I check the source of an additive?
+  a: An additive code alone may leave its source unclear. Give the manufacturer the batch number and
+    production site from your packet and ask about that specific ingredient.
+dropcap: false
+metaTitle: Is it halal? How to check a pack, a plate or a delivery
+metaDescription: Choose the right evidence for a packaged snack, food prepared at a counter or a meal sent from
+  a different kitchen.
+canonicalUrl: https://www.humblehalal.com/blog/is-it-halal-how-to-tell-singapore
+noindex: false
+related:
+- what-is-halal-singapore
+- how-to-check-muis-halal-certification

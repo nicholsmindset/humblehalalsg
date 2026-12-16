@@ -1,0 +1,2046 @@
+[
+  {
+    "slug": "wingstop",
+    "name": "Wingstop",
+    "question": "Is Wingstop halal in Singapore?",
+    "answer": "MUIS lists Wingstop at Jem, Tampines Mall and Our Tampines Hub as halal-certified restaurants.",
+    "detail": "The two Tampines branches are easy to confuse. The mall restaurant is on level four, while the Hub restaurant is in the basement.",
+    "tip": "For takeaway, check the street on your order. Tampines Central 5 takes you to the mall. Tampines Walk takes you to the Hub.",
+    "sources": [
+      {
+        "label": "Wingstop · Pickup locations",
+        "url": "https://www.wingstop.com.sg/locations/"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Jem, 50 Jurong Gateway Road #05-05/K01, Singapore 608549",
+        "ref": "EERT20240001253"
+      },
+      {
+        "unit": "Tampines Mall, 4 Tampines Central 5 #04-23/24/25, Singapore 529510",
+        "ref": "EERT26070000039"
+      },
+      {
+        "unit": "Our Tampines Hub, 1 Tampines Walk #B1-08/09/10, Singapore 528523",
+        "ref": "EERT20240000750"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "genki-sushi",
+    "name": "Genki Sushi",
+    "question": "Is Genki Sushi halal in Singapore?",
+    "answer": "We couldn’t verify MUIS halal certification for Genki Sushi in Singapore. A search for the brand name returned no matching establishment.",
+    "detail": "We also checked Bugis+ by address. Genki Sushi lists its restaurant at 201 Victoria Street, #01-08. The MUIS directory showed other businesses at postal code 188067, but we found no match for #01-08.",
+    "tip": "If you’re organising a group meal at Bugis+, the restaurant’s listed number is +65 6957 2732. Ask whether it holds a current MUIS certificate for that unit before confirming plans.",
+    "sources": [
+      {
+        "label": "Genki Sushi Singapore · Bugis+ address and telephone",
+        "url": "https://www.genkisushi.com.sg/locate-us/"
+      },
+      {
+        "label": "MUIS halal establishments directory · search 188067",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 2
+  },
+  {
+    "slug": "four-leaves",
+    "name": "Four Leaves",
+    "question": "Is Four Leaves halal in Singapore?",
+    "answer": "We couldn’t verify MUIS halal certification for Four Leaves in Singapore. For cake orders, the product and the kitchen that makes it both matter.",
+    "detail": "Four Leaves lists Original Strawberry Cake and Strawberry Shortcake as separate products. Its order FAQ gives a central factory address at 37 Chin Bee Crescent. That address alone doesn’t establish where a particular order is made or which products a certificate covers.",
+    "tip": "Send the bakery the product link, size and collection branch. Ask whether the filling and decorations are covered too. If the shop offers a different cake on collection day, check that one separately.",
+    "sources": [
+      {
+        "label": "Four Leaves · cake selection",
+        "url": "https://shoponline.fourleaves.com.sg/shop.aspx?categoryId=1"
+      },
+      {
+        "label": "Four Leaves · online order support and factory address",
+        "url": "https://shoponline.fourleaves.com.sg/FAQ.aspx"
+      },
+      {
+        "label": "MUIS · retail, product and whole plant schemes",
+        "url": "https://www.muis.gov.sg/halal/for-business/scheme-types---eligibility-criteria/"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "sushiro",
+    "name": "Sushiro",
+    "question": "Is Sushiro halal in Singapore?",
+    "answer": "We couldn’t verify a current MUIS certificate for Sushiro in Singapore. In Tampines alone, there are two separate restaurant addresses to check.",
+    "detail": "Even “Sushiro Tampines” could mean two different kitchens. Sushiro lists Tampines 1 at #02-15/16/17, 10 Tampines Central 1, and Our Tampines Hub at #01-103/103A, 1 Tampines Walk. Use the address on your booking when checking the record.",
+    "tip": "For sushi, ask the branch how it seasons the rice and what goes into the sauces. If you need a certified restaurant, match the certificate at that specific unit with the MUIS record before booking.",
+    "sources": [
+      {
+        "label": "Sushiro Singapore · Tampines 1 and Our Tampines Hub addresses",
+        "url": "https://www.sushiro.com.sg/contact-location/"
+      },
+      {
+        "label": "Sushiro Singapore · sushi and sashimi menus",
+        "url": "https://www.sushiro.com.sg/menu/"
+      },
+      {
+        "label": "MUIS · verifying a food outlet’s certificate",
+        "url": "https://ask.gov.sg/muis/questions/clks0tqia00pkl90f9jrg42ea"
+      }
+    ],
+    "outlets": [],
+    "group": 2
+  },
+  {
+    "slug": "potato-corner",
+    "name": "Potato Corner",
+    "question": "Is Potato Corner halal in Singapore?",
+    "answer": "We couldn’t verify a current MUIS listing for Potato Corner in Singapore. Jem’s directory labels its kiosk halal-certified, but we couldn’t match that claim to a MUIS entry.",
+    "detail": "Jem lists Potato Corner at #B1-06. We searched the MUIS directory for the brand name, then checked the entries for the mall’s postal code, 608549. We found no match for that unit.",
+    "tip": "At Jem, ask to see the current certificate for #B1-06. Match the address and expiry date. If the operator shares the original PDF, you can verify it with MUIS.",
+    "sources": [
+      {
+        "label": "Jem · Potato Corner unit and halal label",
+        "url": "https://www.jem.sg/store-directory/potato-corner2/"
+      },
+      {
+        "label": "MUIS halal establishments directory · search 608549",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Potato Corner · Singapore overview",
+        "url": "https://potatocorner.com/countries-and-territories/singapore/"
+      },
+      {
+        "label": "MUIS · verify a certificate PDF",
+        "url": "https://halal.muis.gov.sg/verify"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "dominos",
+    "name": "Domino’s Pizza",
+    "question": "Is Domino’s Pizza halal in Singapore?",
+    "answer": "MUIS lists the Domino’s Pizza outlets at Greenridge Shopping Centre, Sumang Walk and Hillview Rise as halal-certified. We matched all three addresses with Domino’s Singapore.",
+    "detail": "Greenridge and Sumang Walk both use unit #01-02. Use the road name or postal code to tell the two apart when checking the certificate.",
+    "tip": "If you switch from collection to delivery, check the store name again before you pay. The kitchen preparing the order may change.",
+    "sources": [
+      {
+        "label": "Domino’s · Greenridge",
+        "url": "https://www.dominos.com.sg/store/sg-greenridge-96940"
+      },
+      {
+        "label": "Domino’s · Sumang Walk",
+        "url": "https://www.dominos.com.sg/store/sg-sumang-walk-96943"
+      },
+      {
+        "label": "Domino’s · Hillview",
+        "url": "https://www.dominos.com.sg/store/singapore-hillview-96933"
+      },
+      {
+        "label": "MUIS halal establishments · search Domino",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Greenridge Shopping Centre, 524A Jelapang Road #01-02, Singapore 671524",
+        "ref": "EERN21060012523"
+      },
+      {
+        "unit": "322 Sumang Walk #01-02, Singapore 820322",
+        "ref": "EERN21060012521"
+      },
+      {
+        "unit": "1 Hillview Rise #01-03, Singapore 667970",
+        "ref": "EERN21060012528"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "takagi-ramen",
+    "name": "Takagi Ramen",
+    "question": "Is Takagi Ramen halal in Singapore?",
+    "answer": "Takagi Ramen lists pork in its Goma Shoyu Soup Ramen and Tonmeshi rice bowl. We couldn’t verify MUIS certification for a Singapore branch.",
+    "detail": "The sesame broth in the Goma Shoyu bowl comes with pulled pork. Switching to rice doesn’t solve that problem if you choose Tonmeshi, which the restaurant describes as rice topped with ginger-braised pork.",
+    "tip": "For another bowl, ask about the stock and seasoning as well as the toppings. Leaving out slices of chashu won’t change a broth that was prepared earlier.",
+    "sources": [
+      {
+        "label": "Takagi Ramen · Goma Shoyu Soup Ramen ingredients",
+        "url": "https://takagiramen.com/menu_item/nia-shoyu-ramen-2/"
+      },
+      {
+        "label": "Takagi Ramen · Tonmeshi rice ingredients",
+        "url": "https://takagiramen.com/menu_item/tonmeshi-rice/"
+      },
+      {
+        "label": "Takagi Ramen · signature bowl and chashu",
+        "url": "https://takagiramen.com/menu_item/takagi-ramen/"
+      },
+      {
+        "label": "MUIS · verifying a food outlet’s certificate",
+        "url": "https://ask.gov.sg/muis/questions/clks0tqia00pkl90f9jrg42ea"
+      }
+    ],
+    "outlets": [],
+    "group": 2
+  },
+  {
+    "slug": "chateraise",
+    "name": "Chateraise",
+    "question": "Is Chateraise halal in Singapore?",
+    "answer": "We could not verify a Singapore Chateraise outlet under that name in the MUIS directory. A wrapped ice cream and a cake from the display case need separate checks.",
+    "detail": "The Westgate ordering menu includes a Fruity Alcohol section alongside cakes and ice cream. That tells you what the shop sells, but it does not tell you what goes into a particular cake.",
+    "tip": "For a birthday order, give the shop the exact cake name and ask about the sponge syrup, filling and glaze before paying. For a sealed item, check the pack for a certification mark.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Chateraise",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Chateraise Singapore · Westgate ordering menu",
+        "url": "https://www.chateraisesg.getz.co/Category"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "bengawan-solo",
+    "name": "Bengawan Solo",
+    "question": "Is Bengawan Solo halal in Singapore?",
+    "answer": "We couldn’t verify a Singapore Bengawan Solo outlet in the MUIS directory. A box of kueh and a whole cake also need separate ingredient checks.",
+    "detail": "Neither “Bengawan Solo” nor “Bengawan” returned a match. The bakery lists both pineapple tarts and kueh lapis online, but a product name alone tells you little about the recipe.",
+    "tip": "For a gift, ask the bakery about flavourings and fillings in the exact cake you plan to buy. Keep the label with the box.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Bengawan Solo · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Bengawan Solo · product range",
+        "url": "https://bengawansolo.sg/"
+      },
+      {
+        "label": "Bengawan Solo · shops",
+        "url": "https://bengawansolo.sg/stores/"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "mos-burger",
+    "name": "MOS Burger",
+    "question": "Is MOS Burger halal in Singapore?",
+    "answer": "We could not verify a Singapore MOS Burger branch in the MUIS directory. The search for “MOS Burger” returned no result.",
+    "detail": "The local menu includes a Fish Burger and an Ebi Katsu Rice Burger. The seafood filling tells you little about the sauce or how the kitchen prepares the meal.",
+    "tip": "Ask the branch for the name on its certificate. Use the MOS locator to check the unit against any record you find.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search MOS Burger",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "MOS Foods Singapore · menu",
+        "url": "https://www.mosburger.com.sg/mos-menu/"
+      },
+      {
+        "label": "MOS Foods Singapore · outlets",
+        "url": "https://www.mosburger.com.sg/mos-outlets/"
+      }
+    ],
+    "outlets": [],
+    "group": 2
+  },
+  {
+    "slug": "saizeriya",
+    "name": "Saizeriya",
+    "question": "Is Saizeriya halal in Singapore?",
+    "answer": "We couldn’t verify a MUIS listing for Saizeriya in Singapore. Its March 2026 Singapore menu includes pork.",
+    "detail": "The hamburger with cheddar sausage is one dish to watch. The menu identifies pork in the sausage and also lists grilled pork rib with barbecue sauce.",
+    "tip": "Check the description beneath the dish name. If your group needs a certified restaurant, choose one with a current MUIS entry for the branch.",
+    "sources": [
+      {
+        "label": "Saizeriya · March 2026 Singapore menu",
+        "url": "https://www.saizeriya.com.sg/pdf/GrandMenu202603S_single.pdf#page=12"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "ferrero-rocher",
+    "name": "Ferrero Rocher",
+    "question": "Is Ferrero Rocher halal in Singapore?",
+    "answer": "We couldn’t verify halal certification for the Ferrero Rocher T32 box sold in Singapore. Check the certification mark on the box you’re buying.",
+    "detail": "FairPrice lists China as the country of origin for its 400 g T32 box. MUIS directs shoppers checking imported foods to the overseas certification bodies it recognises.",
+    "tip": "Keep the outer box when splitting a gift pack. If the logo is unclear, send Ferrero a photo of the label, country of origin and batch code.",
+    "sources": [
+      {
+        "label": "FairPrice · T32 box, 400 g and country of origin",
+        "url": "https://www.fairprice.com.sg/product/ferrero-rocher-chocolate-t32-400g-13030407"
+      },
+      {
+        "label": "Ferrero Singapore · product enquiries",
+        "url": "https://www.ferrero.com/sg/en/contact-us"
+      },
+      {
+        "label": "MUIS · recognised foreign certification bodies",
+        "url": "https://www.muis.gov.sg/halal/fhcb/"
+      }
+    ],
+    "outlets": [],
+    "group": 5
+  },
+  {
+    "slug": "awfully-chocolate",
+    "name": "Awfully Chocolate",
+    "question": "Is Awfully Chocolate halal in Singapore?",
+    "answer": "Awfully Chocolate says its company and products are not halal-certified. Its terms explain that some items contain alcohol.",
+    "detail": "The bakery also says it uses no pork or lard. Those ingredient details can help narrow down a gift, but the company’s certification statement still applies to its products.",
+    "tip": "For a mixed box, ask for the ingredients of each filling. If the recipient needs certified chocolates, choose a box with a verifiable mark.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Awfully Chocolate",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Awfully Chocolate · terms of service",
+        "url": "https://www.awfullychocolate.com/policies/terms-of-service"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "sushi-express",
+    "name": "Sushi Express",
+    "question": "Is Sushi Express halal in Singapore?",
+    "answer": "We couldn’t verify a Sushi Express restaurant in Singapore. The Changi City Point address shows why a unit number alone can mislead.",
+    "detail": "Sushi Express lists #B1-35 at Changi City Point. Searching the mall’s postal code in MUIS brought up Uncle John’s Makan Place for that unit. Neither “Sushi Express” nor “Sushiexpress” returned a match.",
+    "tip": "Read the business name on any certificate at the counter. A record for another restaurant at that address cannot establish coverage for Sushi Express.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Sushi Express or 486038 · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Sushi Express · Singapore locations",
+        "url": "https://sushiexpress.com.sg/locations"
+      }
+    ],
+    "outlets": [],
+    "group": 2
+  },
+  {
+    "slug": "pizza-hut",
+    "name": "Pizza Hut",
+    "question": "Is Pizza Hut halal in Singapore?",
+    "answer": "MUIS lists the Pizza Hut at Downtown East, #01-342, as halal-certified.",
+    "detail": "There is a naming wrinkle at Pasir Ris. Downtown East’s shop guide places Pizza Hut in E!Avenue, while MUIS uses E!Hub. Both give the same unit at Downtown East.",
+    "tip": "For directions, follow the mall’s E!Avenue listing. For delivery, check the dispatch outlet before relying on this record.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Pizza Hut",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Downtown East · Pizza Hut",
+        "url": "https://www.downtowneast.com.sg/experience/shops/details/pizza-hut"
+      },
+      {
+        "label": "Pizza Hut Singapore · delivery and self-collection",
+        "url": "https://www.pizzahut.com.sg/delivery/locator/index.asp"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Downtown East, 1 Pasir Ris Close #01-342, Singapore 519599",
+        "ref": "EERN21080012767"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "krispy-kreme",
+    "name": "Krispy Kreme",
+    "question": "Is Krispy Kreme halal in Singapore?",
+    "answer": "We found Krispy Kreme Doughnuts in the MUIS directory under both restaurants and bakeries.",
+    "detail": "The Suntec City entry is a restaurant. The Bugis Junction entry appears under Snack Bar / Bakery, so a restaurant-only search misses it.",
+    "tip": "Try “Krispy Kreme” with no category selected. For a box ordered through a third party, ask which shop is supplying it.",
+    "sources": [
+      {
+        "label": "Manna 360 · Krispy Kreme in Singapore",
+        "url": "https://www.manna360.com.sg/our-story"
+      },
+      {
+        "label": "CapitaLand · Bugis Junction kiosk",
+        "url": "https://www.capitaland.com/sg/en/shop/malls/stores/krispy-kreme.html"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "shake-shack",
+    "name": "Shake Shack",
+    "question": "Is Shake Shack halal in Singapore?",
+    "answer": "We couldn’t verify a current MUIS certificate for Shake Shack in Singapore, including the outlet at 89 Neil Road.",
+    "detail": "Shake Shack’s locator gives the Neil Road address as #01-01, Singapore 088849. Searches for the brand and the postal code both returned no matching establishment.",
+    "tip": "The Singapore breakfast menu includes a bacon and egg sandwich. If you’re asking about another item, check how staff prepare it and whether they share the griddle.",
+    "sources": [
+      {
+        "label": "Shake Shack Singapore · Neil Road location",
+        "url": "https://www.shakeshack.com.sg/locations/"
+      },
+      {
+        "label": "Shake Shack Singapore · breakfast menu",
+        "url": "https://www.shakeshack.com.sg/menu/"
+      },
+      {
+        "label": "MUIS halal establishments · search Shake Shack",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "emicakes",
+    "name": "Emicakes",
+    "question": "Is Emicakes halal in Singapore?",
+    "answer": "Emicakes says in its FAQ that it is not halal-certified. The bakery also says it excludes pork, lard and alcohol from its products and production process.",
+    "detail": "We found no matching establishment under Emicakes or Emi Cakes in the MUIS directory. For a school celebration, the bakery’s own FAQ gives you a clear answer to the certification question.",
+    "tip": "Check the school’s cake policy before you personalise the order. An eggless cake still falls under the same bakery statement.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Emicakes",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Emicakes · product and certification FAQ",
+        "url": "https://emicakes.com.sg/pages/faq"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "starbucks",
+    "name": "Starbucks",
+    "question": "Is Starbucks halal in Singapore?",
+    "answer": "We found no Starbucks outlet under that name in the Singapore MUIS directory. A sign at Parkland Green prompted questions earlier in 2026.",
+    "detail": "On 14 May, CNA reported that MUIS had received no application from Starbucks Singapore at that point. Our December search checked published listings, which cannot tell us whether an application is pending.",
+    "tip": "If you see the East Coast Park sign circulating again, check the date. A seating policy gives no information about what a café’s certificate covers.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Starbucks · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "CNA · MUIS clarification on Parkland Green",
+        "url": "https://www.channelnewsasia.com/lifestyle/dining/muis-starbucks-singapore-ecp-halal-no-pets-6118436"
+      },
+      {
+        "label": "Starbucks Singapore · outdoor seating policy",
+        "url": "https://www.starbucks.com.sg/pet-friendly-stores"
+      }
+    ],
+    "outlets": [],
+    "group": 0
+  },
+  {
+    "slug": "tiong-bahru-bakery",
+    "name": "Tiong Bahru Bakery",
+    "question": "Is Tiong Bahru Bakery halal in Singapore?",
+    "answer": "We could not verify halal certification for Tiong Bahru Bakery. Searching its full name in the MUIS directory returned no result.",
+    "detail": "The bakery describes the flour, butter and fermentation behind its croissants. That description leaves questions about filled pastries and where they are made.",
+    "tip": "For a pastry box, ask which bakery prepares it and whether any certificate covers the fillings and dips you chose.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Tiong Bahru Bakery",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Tiong Bahru Bakery · croissants and dips",
+        "url": "https://tiongbahrubakery.com/"
+      },
+      {
+        "label": "Tiong Bahru Bakery · café contacts",
+        "url": "https://tiongbahrubakery.com/pages/locations"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "cedele",
+    "name": "Cedele",
+    "question": "Is Cedele halal in Singapore?",
+    "answer": "Cedele says in its own FAQ that it is not halal-certified.",
+    "detail": "The answer is under General Order Enquiry, alongside the information for online customers. Our MUIS search for “Cedele” also returned no match.",
+    "tip": "If you’re buying a birthday cake for a group that needs certification, settle that requirement before placing the order. Cedele says checkout confirms an order once it issues a number.",
+    "sources": [
+      {
+        "label": "Cedele · General order enquiries",
+        "url": "https://www.cedele.com/pages/faq"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "yoshinoya",
+    "name": "Yoshinoya",
+    "question": "Is Yoshinoya halal in Singapore?",
+    "answer": "Yoshinoya says its Singapore restaurants are halal-certified. We confirmed the Bedok Mall, Bugis Junction and HomeTeamNS Khatib outlets in the MUIS directory.",
+    "detail": "At Bedok Mall, the restaurant is on Basement 2. At Bugis Junction, look on Basement 1. MUIS includes the word ‘Towers’ in the Bugis address, but the street, unit and postal code match Yoshinoya’s listing.",
+    "tip": "For a Bugis meetup, use 230 Victoria Street and #B1-10 to find the right building. The nearby Bugis+ mall has a different postal code.",
+    "sources": [
+      {
+        "label": "Yoshinoya Singapore · certification statement",
+        "url": "https://yoshinoya.com.sg/"
+      },
+      {
+        "label": "Yoshinoya · addresses and opening hours",
+        "url": "https://yoshinoya.com.sg/locations/"
+      },
+      {
+        "label": "MUIS halal establishments · search Yoshinoya",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Bedok Mall, 311 New Upper Changi Road #B2-30, Singapore 467360",
+        "ref": "EERT20240001203"
+      },
+      {
+        "unit": "Bugis Junction, 230 Victoria Street #B1-10, Singapore 188024",
+        "ref": "EERT20240001205"
+      },
+      {
+        "unit": "HomeTeamNS Khatib, 2 Yishun Walk #01-07, Singapore 767944",
+        "ref": "EERT20240001204"
+      }
+    ],
+    "group": 2
+  },
+  {
+    "slug": "swee-heng",
+    "name": "Swee Heng",
+    "question": "Is Swee Heng halal in Singapore?",
+    "answer": "MUIS lists Swee Heng at 682 Hougang Avenue 4 as a halal-certified bakery. The address matches Swee Heng’s store finder.",
+    "detail": "The directory specifies the right-hand part of unit #01-354. A search for Swee Heng also brings up Crolo by Swee Heng and Swee Heng 1989 Bakery Cafe, each with separate entries.",
+    "tip": "If you are collecting a cake, use the postcode on the confirmation to find the right shop. For this Hougang bakery, use 530682.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Swee Heng",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Swee Heng Bakery · store finder",
+        "url": "https://www.sweeheng.com.sg/Find-a-Store/"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Hougang Village, 682 Hougang Avenue 4 #01-354 (right side), Singapore 530682",
+        "ref": "EESB20230001345"
+      }
+    ],
+    "group": 1
+  },
+  {
+    "slug": "tim-hortons",
+    "name": "Tim Hortons",
+    "question": "Is Tim Hortons halal in Singapore?",
+    "answer": "MUIS lists the Tim Hortons restaurants at NEX and Suntec City Mall as halal-certified. We matched both counters against the Singapore store locator.",
+    "detail": "Both are on level one. Look for #01-10 at NEX in Serangoon and #01-314 at Suntec City Mall. MUIS files both under restaurants.",
+    "tip": "The locator lists dine-in and takeaway for these two cafés. If you order delivery, check which branch appears before payment.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Tim Hortons · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Tim Hortons · Singapore restaurant locator",
+        "url": "https://timhortons.sg/restaurants"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "NEX, 23 Serangoon Central #01-10, Singapore 556083",
+        "ref": "EERT26020000002"
+      },
+      {
+        "unit": "Suntec City Mall, 3 Temasek Boulevard #01-314, Singapore 038983",
+        "ref": "EERT26020000003"
+      }
+    ],
+    "group": 0
+  },
+  {
+    "slug": "breadtalk",
+    "name": "BreadTalk",
+    "question": "Is BreadTalk halal in Singapore?",
+    "answer": "We could not verify a BreadTalk bakery in the MUIS directory. The result for “BreadTalk” belonged to Subway.",
+    "detail": "BreadTalk IHQ is the building name in that entry. The listed establishment is Subway at 30 Tai Seng Street, #02-02. The record cannot establish certification for a bakery in the same building.",
+    "tip": "When buying buns, check the shop name above the address in the directory. Ask the bakery for its registered name if the signboard differs.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search BreadTalk",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "BreadTalk Singapore · locations",
+        "url": "https://www.breadtalk.com.sg/locations/"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "sukiya",
+    "name": "SUKIYA",
+    "question": "Is SUKIYA halal in Singapore?",
+    "answer": "MUIS lists SUKIYA’s gyudon and curry restaurants at Suntec City, Century Square and Changi City Point as halal-certified.",
+    "detail": "Look for “Sukiya Gyudon • Curry” in the directory. The similarly spelled “Suki-Ya” search returned no match.",
+    "tip": "For an early breakfast in Tampines, check Century Square’s breakfast hours on SUKIYA’s location page. The separate Changi City Point listing has its own opening time.",
+    "sources": [
+      {
+        "label": "SUKIYA · Singapore shops and breakfast hours",
+        "url": "https://www.sukiya.com.sg/location"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Suntec City, 3 Temasek Boulevard #01-647, Singapore 038983",
+        "ref": "EERT20240000362"
+      },
+      {
+        "unit": "Century Square, 2 Tampines Central 5 #01-21, Singapore 529509",
+        "ref": "EERT20240000360"
+      },
+      {
+        "unit": "Changi City Point, 5 Changi Business Park Central 1 #01-12, Singapore 486038",
+        "ref": "EERT20240000365"
+      }
+    ],
+    "group": 2
+  },
+  {
+    "slug": "royce",
+    "name": "ROYCE’ Chocolate",
+    "question": "Is ROYCE’ Chocolate halal in Singapore?",
+    "answer": "ROYCE’ Singapore says its chocolates are not halal-certified. The company also identifies which varieties contain liquor.",
+    "detail": "The Singapore Nama Chocolate page marks both Au Lait and White as containing liquor. Even the plain-sounding names can be misleading when choosing a gift.",
+    "tip": "Read the description for each flavour in an assortment. A liquor-free label answers an ingredient question, while the company’s certification statement covers the range.",
+    "sources": [
+      {
+        "label": "ROYCE’ Singapore · halal certification FAQ",
+        "url": "https://www.royce.com.sg/faq"
+      },
+      {
+        "label": "ROYCE’ · Nama Chocolate flavour notes",
+        "url": "https://www.royce.com.sg/nama-chocolate"
+      },
+      {
+        "label": "MUIS · recognised foreign certification bodies",
+        "url": "https://www.muis.gov.sg/halal/fhcb/"
+      }
+    ],
+    "outlets": [],
+    "group": 5
+  },
+  {
+    "slug": "famous-amos",
+    "name": "Famous Amos",
+    "question": "Is Famous Amos halal in Singapore?",
+    "answer": "The Famous Amos cookie shops at AMK Hub and Compass One both have halal-certified bakery entries in the MUIS directory.",
+    "detail": "Famous Amos lists the AMK Hub shop on level one and the Compass One shop in the basement. Each counter has its own MUIS reference.",
+    "tip": "If you are buying packaged cookies in a supermarket, look for the manufacturer and certification mark on the bag. These two entries cover the mall counters.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Famous Amos",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Famous Amos Singapore · store locator",
+        "url": "https://www.famous-amos.com.sg/pages/store-locator"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "AMK Hub, 53 Ang Mo Kio Avenue 3 #01-32A, Singapore 569933",
+        "ref": "EESB20220000830"
+      },
+      {
+        "unit": "Compass One, 1 Sengkang Square #B1-19, Singapore 545078",
+        "ref": "EESB20220000831"
+      }
+    ],
+    "group": 1
+  },
+  {
+    "slug": "sushi-tei",
+    "name": "Sushi Tei",
+    "question": "Is Sushi Tei halal in Singapore?",
+    "answer": "We couldn’t verify a Singapore Sushi Tei outlet under either “Sushi Tei” or “Sushitei” in the MUIS directory.",
+    "detail": "Sushi Tei’s website separates its Singapore outlets from those in Malaysia and Indonesia. A certificate pictured at an overseas restaurant cannot establish the status of your Singapore branch.",
+    "tip": "For a takeaway platter, select the Singapore pickup branch first. Ask that restaurant about rice seasoning, glazes and how it prepares the rolls.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Sushi Tei · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Sushi Tei · outlets by country",
+        "url": "https://sushitei.com/our-outlets/"
+      },
+      {
+        "label": "Sushi Tei · Singapore menu and collection",
+        "url": "https://sushitei.com/"
+      }
+    ],
+    "outlets": [],
+    "group": 2
+  },
+  {
+    "slug": "mr-bean",
+    "name": "Mr Bean",
+    "question": "Is Mr Bean halal in Singapore?",
+    "answer": "MUIS lists three Mr Bean outlets we checked as halal-certified. They are at Bedok Mall, Canberra Plaza and Causeway Point. Check other branches and packaged products separately.",
+    "detail": "Leave the category filter blank when you search for Mr Bean in the MUIS directory. Canberra Plaza appears as a restaurant, while Causeway Point appears under snack bars and bakeries. We matched Bedok Mall’s basement kiosk to the mall directory.",
+    "tip": "For delivery, check which outlet will prepare your order. Match that address to the MUIS entry, even if a different Mr Bean is closer to home.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Mr Bean",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Mr Bean Singapore · store locator",
+        "url": "https://www.mrbean.com.sg/store-locator/"
+      },
+      {
+        "label": "CapitaLand · Mr Bean at Bedok Mall",
+        "url": "https://www.capitaland.com/sg/en/shop/malls/stores/mr-bean.html"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Bedok Mall, 311 New Upper Changi Road #B2-K2, Singapore 467360",
+        "ref": "EESB20220000162"
+      },
+      {
+        "unit": "Canberra Plaza, 133 Canberra View #01-16, Singapore 750133",
+        "ref": "EERT20220000164"
+      },
+      {
+        "unit": "Causeway Point, 1 Woodlands Square #01-K6, Singapore 738099",
+        "ref": "EESB20220000171"
+      }
+    ],
+    "group": 0
+  },
+  {
+    "slug": "pepper-lunch",
+    "name": "Pepper Lunch",
+    "question": "Is Pepper Lunch halal in Singapore?",
+    "answer": "MUIS lists Pepper Lunch at Jem and Pepper Lunch Express at VivoCity as halal-certified under separate records.",
+    "detail": "Jem’s fourth-floor outlet appears as a restaurant. At VivoCity, the operator identifies the Express stall as MR30 inside Kopitiam. MUIS puts it in the hawker category.",
+    "tip": "At VivoCity, look for MR30 inside #B2-40. The food court unit alone could point to several stalls.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Pepper Lunch",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Pepper Lunch Singapore · restaurants and Express stalls",
+        "url": "https://pepperlunch.com/sg/en/locations"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Pepper Lunch, Jem, 50 Jurong Gateway Road #04-10/11/12, Singapore 608549",
+        "ref": "EERN22010013432"
+      },
+      {
+        "unit": "Pepper Lunch Express, Kopitiam stall MR30, VivoCity, 1 HarbourFront Walk #B2-40, Singapore 098585",
+        "ref": "EEHK25100000058"
+      }
+    ],
+    "group": 2
+  },
+  {
+    "slug": "haribo",
+    "name": "HARIBO",
+    "question": "Is HARIBO halal in Singapore?",
+    "answer": "Check the individual bag. We couldn’t verify a halal certificate covering every HARIBO product sold in Singapore.",
+    "detail": "HARIBO’s Asia page lists beef gelatine for Goldbears and says this recipe has no pork ingredients. The ingredient list alone doesn’t confirm certification of the bag in your hand.",
+    "tip": "Find the country of manufacture and halal logo on the pack. For imported sweets, compare the certifier with the bodies MUIS recognises for that country.",
+    "sources": [
+      {
+        "label": "HARIBO Asia · Goldbears ingredients",
+        "url": "https://www.haribo.com/en-asia/products/goldbears"
+      },
+      {
+        "label": "MUIS · Recognised foreign certifiers",
+        "url": "https://www.muis.gov.sg/halal/fhcb/"
+      }
+    ],
+    "outlets": [],
+    "group": 5
+  },
+  {
+    "slug": "beard-papa",
+    "name": "Beard Papa’s",
+    "question": "Is Beard Papa’s halal in Singapore?",
+    "answer": "We couldn’t verify MUIS halal certification for Beard Papa’s in Singapore. The MUIS directory returned no matches for “Beard Papa” or “Beard”.",
+    "detail": "CapitaLand lists the cream puff kiosks under “Beard Papa”, without the possessive. Its Bugis Junction listing gives the unit as #B1-K05A.",
+    "tip": "Buying a box for a gathering? Ask the kiosk to show you its current MUIS certificate before placing the order.",
+    "sources": [
+      {
+        "label": "CapitaLand · Beard Papa kiosk locations",
+        "url": "https://www.capitaland.com/sg/en/shop/malls/stores/beard-papa.html"
+      },
+      {
+        "label": "MUIS · Search certified establishments",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "MUIS · Checking the original certificate",
+        "url": "https://ask.gov.sg/muis/questions/clks0tqia00pnl90f1itpuddr?from=relatedquestions"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "kfc",
+    "name": "KFC",
+    "question": "Is KFC halal in Singapore?",
+    "answer": "MUIS lists KFC at City Square Mall as halal-certified. The mall directory confirms the same basement unit, #B1-29/30.",
+    "detail": "The certificate entry uses the longer name Kentucky Fried Chicken Management Pte Ltd (KFC). Search for KFC and check that the address is 180 Kitchener Road.",
+    "tip": "City Square Mall lists 6509 1042 for the restaurant. For a large collection order, confirm the pickup unit and time with the branch.",
+    "sources": [
+      {
+        "label": "City Square Mall · KFC unit and telephone",
+        "url": "https://www.citysquaremall.com.sg/shops/shop-list/kfc/"
+      },
+      {
+        "label": "KFC Singapore · ordering",
+        "url": "https://www.kfc.com.sg/"
+      },
+      {
+        "label": "MUIS halal establishments · search KFC",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "City Square Mall, 180 Kitchener Road #B1-29/30, Singapore 208539",
+        "ref": "EERN21110012972"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "chocolate-origin",
+    "name": "Chocolate Origin",
+    "question": "Is Chocolate Origin halal in Singapore?",
+    "answer": "We could not verify a Chocolate Origin shop under that name in the MUIS establishments directory. The search leaves the status of individual products open.",
+    "detail": "Chocolate Origin lists its Waterway Point kiosk at #01-K11. If you are buying a boxed cake there, ask to see the certificate covering that cake and its manufacturer.",
+    "tip": "For a scoop of gelato, check whether the certificate covers the tub alone or also the serving counter. Ask separately about any toppings.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Chocolate Origin",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Chocolate Origin · Singapore locations",
+        "url": "https://chocolate-origin.com/pages/our-locations"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "monster-curry",
+    "name": "Monster Curry",
+    "question": "Is Monster Curry halal in Singapore?",
+    "answer": "We couldn’t verify Monster Curry in the MUIS directory. Its Singapore menu includes pork katsu and pork belly among the curry rice add-ons.",
+    "detail": "A broader search for “Monster” brings up Monster Chili Mala Hot Pot. That is a different business. Its listings give no assurance about a Japanese curry restaurant.",
+    "tip": "If you’re considering chicken katsu, ask separately about the curry base and the oil used to fry the cutlets.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Monster Curry · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Monster Curry · Singapore menu, page 15",
+        "url": "https://www.monstercurry.com.sg/wp-content/uploads/2025/03/MC-Future-New-Menu-2025-Website.pdf#page=15"
+      }
+    ],
+    "outlets": [],
+    "group": 2
+  },
+  {
+    "slug": "primadeli",
+    "name": "PrimaDéli",
+    "question": "Is PrimaDéli halal in Singapore?",
+    "answer": "MUIS lists PrimaDéli’s Northpoint City bakery at #B1-40 as halal-certified.",
+    "detail": "The bakery’s locator gives 930 Yishun Avenue 2. The mall directory puts this unit in the North Wing. Search for “PrimaDeli” without the accent to find the MUIS entry.",
+    "tip": "For a birthday cake, confirm which bakery makes it. The counter where you collect the box may be different.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search PrimaDeli",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "PrimaDéli · bakery addresses",
+        "url": "https://www.primadeli.sg/index.php/main/store"
+      },
+      {
+        "label": "Northpoint City · PrimaDéli",
+        "url": "https://www.northpointcity.com.sg/stores/primadeli"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Northpoint City, North Wing, 930 Yishun Avenue 2 #B1-40, Singapore 769098",
+        "ref": "EESB20250000739"
+      }
+    ],
+    "group": 1
+  },
+  {
+    "slug": "jollibee",
+    "name": "Jollibee",
+    "question": "Is Jollibee halal in Singapore?",
+    "answer": "MUIS lists the Jollibee restaurants at Bedok Mall, Century Square and NEX as halal-certified.",
+    "detail": "The Singapore locator also shows a Tampines SCK address on Tampines North Drive 4. The Century Square restaurant is on Tampines Central 5.",
+    "tip": "For collection, look for the mall name as well as “Tampines”. At Century Square, head to level one.",
+    "sources": [
+      {
+        "label": "Jollibee · Singapore locations",
+        "url": "https://jollibee.com.sg/locate"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Bedok Mall, 311 New Upper Changi Road #B2-06/33, Singapore 467360",
+        "ref": "EERN22020013470"
+      },
+      {
+        "unit": "Century Square, 2 Tampines Central 5 #01-09/10, Singapore 529509",
+        "ref": "EERT20220000066"
+      },
+      {
+        "unit": "NEX, 23 Serangoon Central #B1-28/29, Singapore 556083",
+        "ref": "EERN20110011923"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "delifrance",
+    "name": "Délifrance",
+    "question": "Is Délifrance halal in Singapore?",
+    "answer": "MUIS lists Délifrance at Northpoint City as halal-certified. The bakery and the mall both identify this branch in Yishun.",
+    "detail": "Northpoint City places the café in the South Wing at #01-168/169. Search for Delifrance without the accent in the MUIS directory and match the address at 1 Northpoint Drive.",
+    "tip": "For a party platter, ask which kitchen will prepare it. The café’s listing applies to the South Wing address. The mall gives 6250 6982 as the branch number.",
+    "sources": [
+      {
+        "label": "Délifrance Singapore · cafés and catering",
+        "url": "https://www.delifrance.com.sg/"
+      },
+      {
+        "label": "Northpoint City · South Wing café and contact",
+        "url": "https://www.northpointcity.com.sg/content/frasersexperience/npc/en/stores/delifrance.html"
+      },
+      {
+        "label": "MUIS halal establishments · search Delifrance",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Northpoint City South Wing, 1 Northpoint Drive #01-168/169, Singapore 768019",
+        "ref": "EERN21120013278"
+      }
+    ],
+    "group": 1
+  },
+  {
+    "slug": "fun-toast",
+    "name": "Fun Toast",
+    "question": "Is Fun Toast halal in Singapore?",
+    "answer": "We could not confirm a halal-certified outlet under either Fun Toast or Funtoast in the MUIS directory.",
+    "detail": "Fun Toast features both kaya butter toast and soya sauce chicken with chee cheong fun. The ingredients of a toast set alone cannot establish the certification of the kitchen.",
+    "tip": "If your group needs a certified breakfast spot, search the branch postcode and match the café name and unit. A nearby stall in the same building may have its own certificate.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Fun Toast",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Fun Toast · Singapore menu and outlets",
+        "url": "https://funtoast.com.sg/"
+      }
+    ],
+    "outlets": [],
+    "group": 3
+  },
+  {
+    "slug": "poulet",
+    "name": "Poulet",
+    "question": "Is Poulet halal in Singapore?",
+    "answer": "MUIS lists the Poulet restaurants at Westgate, Kallang Wave Mall and Raffles City Shopping Centre as halal-certified.",
+    "detail": "Minor Food’s outlet list and the MUIS entries agree on all three units. The Raffles City branch spans #B1-65/66. At Kallang Wave Mall, look for #01-17.",
+    "tip": "Search “Poulet” and check the full name. Poulet Bijou and Poulet + Brasserie have separate listings.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Poulet · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Minor Food Singapore · Poulet restaurants",
+        "url": "https://www.minorfoodsingapore.com/brands/poulet/"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Westgate, 3 Gateway Drive #B1-09, Singapore 608532",
+        "ref": "EERN21110013059"
+      },
+      {
+        "unit": "Kallang Wave Mall, 1 Stadium Place #01-17, Singapore 397628",
+        "ref": "EERN21110013060"
+      },
+      {
+        "unit": "Raffles City Shopping Centre, 252 North Bridge Road #B1-65/66, Singapore 179103",
+        "ref": "EERN21110013061"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "ikea",
+    "name": "IKEA",
+    "question": "Is the IKEA restaurant halal in Singapore?",
+    "answer": "MUIS lists Line 3 at the IKEA Tampines restaurant as halal-certified. IKEA Singapore says its halal restaurant menu is available only at Tampines.",
+    "detail": "The directory names the serving line specifically. IKEA’s store map separates the Swedish Restaurant from the Swedish Bistro and Food Market, so this record cannot answer a question about a bistro snack or a frozen product.",
+    "tip": "Look for the halal menu and confirm Line 3 with staff before joining the queue. For frozen meatballs, check the certification on the pack.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search IKEA",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "IKEA Singapore · Swedish Restaurant halal menu",
+        "url": "https://www.ikea.com/sg/en/stores/restaurant/"
+      },
+      {
+        "label": "IKEA Tampines · address and restaurant",
+        "url": "https://www.ikea.com/sg/en/stores/tampines/"
+      },
+      {
+        "label": "IKEA Tampines · store map",
+        "url": "https://www.ikea.com/sg/en/files/pdf/5a/32/5a32414a/tampines_directory_board_markethall.pdf"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "IKEA Restaurant (Line 3), 60 Tampines North Drive 2 #04, Singapore 528764",
+        "ref": "EEHX21020011649"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "jacks-place",
+    "name": "Jack’s Place",
+    "question": "Is Jack’s Place halal in Singapore?",
+    "answer": "We couldn’t verify a Jack’s Place restaurant in the MUIS directory. Searching the name brings up two Eatzi Gourmet records.",
+    "detail": "The words “Jack’s Place” appear in the building address at 123 Defu Lane 10. The records cover Eatzi’s bakery kitchen and catering operation. Jack’s Gourmet Store also names Eatzi as its supplier.",
+    "tip": "For a restaurant booking, ask for the certificate covering the dining address. For a catered order, check the kitchen named on the quotation.",
+    "sources": [
+      {
+        "label": "Jack’s Gourmet Store · Who prepares each order",
+        "url": "https://jacksplace.com.sg/gourmetstore/faq/"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "collins",
+    "name": "COLLIN’S",
+    "question": "Is COLLIN’S halal in Singapore?",
+    "answer": "We couldn’t verify MUIS certification for COLLIN’S at Westgate. Elfuego by COLLIN’S at Jewel Changi Airport has its own MUIS listing.",
+    "detail": "The Westgate restaurant is at 3 Gateway Drive #01-05. We found no matching entry for that unit. At Jewel, MUIS lists El Fuego at 78 Airport Boulevard #05-203 under reference EERT26070000058.",
+    "tip": "When booking at Jewel, search MUIS for ‘El Fuego’ with a space. The restaurant spells its name Elfuego on its website.",
+    "sources": [
+      {
+        "label": "COLLIN’S · Westgate address",
+        "url": "https://www.collins.sg/collins-restaurants"
+      },
+      {
+        "label": "Elfuego · Jewel Changi Airport unit",
+        "url": "https://www.elfuego.sg/"
+      },
+      {
+        "label": "MUIS halal establishments · search 608532 or 819666",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "subway",
+    "name": "Subway",
+    "question": "Is Subway halal in Singapore?",
+    "answer": "MUIS lists the Subway at Suntec City #B1-173 as a halal-certified restaurant. Suntec City’s merchant directory confirms the unit.",
+    "detail": "The same brand turns up under more than one category. The directory classifies the Suntec City branch as a restaurant and a Terminal 1 entry under Hawker.",
+    "tip": "Ordering a sandwich platter? Use the restaurant finder on Subway Singapore’s site to check the pickup branch. In the MUIS directory, search its postcode with the category filter blank.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Subway",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Suntec City · participating merchants",
+        "url": "https://sunteccity.com.sg/participating-merchant/"
+      },
+      {
+        "label": "Subway Singapore · restaurant finder",
+        "url": "https://subwayisfresh.com.sg/"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Suntec City, 3 Temasek Boulevard #B1-173, Singapore 038983",
+        "ref": "EERN21110013093"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "pastamania",
+    "name": "PastaMania",
+    "question": "Is PastaMania halal in Singapore?",
+    "answer": "We matched three halal-certified PastaMania restaurants in the MUIS directory at West Mall, Northpoint and City Square Mall.",
+    "detail": "The operator’s locator also lists delivery hubs in Bishan and Gambas Crescent. Those kitchens handle orders separately from the three dining rooms checked here.",
+    "tip": "For a large pasta order, ask for the dispatch address before confirming. Use that kitchen’s details for your check.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search PastaMania · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "PastaMania · restaurants and delivery hubs",
+        "url": "https://www.pastamania.com/locateus"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "West Mall, 1 Bukit Batok Central Link #01-40, Singapore 658713",
+        "ref": "EERN22010013365"
+      },
+      {
+        "unit": "Northpoint, 930 Yishun Avenue 2 #03-04, Singapore 769098",
+        "ref": "EERN22010013375"
+      },
+      {
+        "unit": "City Square Mall, 180 Kitchener Road #02-21/22, Singapore 208539",
+        "ref": "EERN22010013376"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "soup-spoon",
+    "name": "The Soup Spoon",
+    "question": "Is The Soup Spoon halal in Singapore?",
+    "answer": "We matched two halal-certified The Soup Spoon outlets in the MUIS directory, at Asia Square Tower 1 and Alexandra Retail Centre.",
+    "detail": "At Alexandra Retail Centre, the operator lists both The Soup Spoon and Antoheetos at #01-21. The MUIS record we checked names The Soup Spoon.",
+    "tip": "Planning a weekend lunch? The operator lists Asia Square as closed on weekends and public holidays, while the Alexandra branch trades daily.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Soup Spoon",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "The Soup Spoon · outlets and hours",
+        "url": "https://www.thesoupspoon.com/find-us/"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Asia Square Tower 1, 8 Marina View #02-13, Singapore 018960",
+        "ref": "EERN21080012747"
+      },
+      {
+        "unit": "Alexandra Retail Centre, 460 Alexandra Road #01-21, Singapore 119963",
+        "ref": "EERN21080012826"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "coffee-bean",
+    "name": "The Coffee Bean & Tea Leaf",
+    "question": "Is The Coffee Bean & Tea Leaf halal in Singapore?",
+    "answer": "MUIS lists The Coffee Bean & Tea Leaf at VivoCity and Suntec City as halal-certified. The Singapore FAQ also confirms certification for the food and drinks served.",
+    "detail": "Search “Coffee Bean” and check the unit number. At Suntec City, the café occupies two adjoining units on level one.",
+    "tip": "If you’re meeting at VivoCity, the café is on level two. Use the store locator to check opening hours before heading over.",
+    "sources": [
+      {
+        "label": "Coffee Bean · Halal FAQ",
+        "url": "https://faq.coffeebean.com.sg/hc/en-us/articles/14428701360143-Are-the-Food-and-the-Beverages-Served-at-The-Coffee-Bean-Tea-Leaf-Certified-Halal"
+      },
+      {
+        "label": "Coffee Bean · Singapore cafés",
+        "url": "https://www.coffeebean.com.sg/amlocator"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "VivoCity, 1 HarbourFront Walk #02-04, Singapore 098585",
+        "ref": "EERN21120013256"
+      },
+      {
+        "unit": "Suntec City, 3 Temasek Boulevard #01-341/342, Singapore 038983",
+        "ref": "EERT20230000127"
+      }
+    ],
+    "group": 0
+  },
+  {
+    "slug": "haidilao",
+    "name": "Haidilao",
+    "question": "Is Haidilao halal in Singapore?",
+    "answer": "We couldn’t verify a MUIS listing for Haidilao in Singapore. We checked both ‘Haidilao’ and ‘Hai Di Lao’, then looked up the Plaza Singapura branch by address.",
+    "detail": "Haidilao lists its Plaza Singapura restaurant at 68 Orchard Road #04-01. Other businesses appeared under postal code 238839, but we found no matching entry for that unit.",
+    "tip": "For a group booking, ask for the certificate covering the restaurant where you plan to eat. A label on a retail soup base only answers the question for that packet.",
+    "sources": [
+      {
+        "label": "Haidilao Singapore · pickup and delivery locations",
+        "url": "https://sg.haidilao.delivery/"
+      },
+      {
+        "label": "MUIS halal establishments · search 238839",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "neo-garden",
+    "name": "Neo Garden",
+    "question": "Is Neo Garden halal in Singapore?",
+    "answer": "MUIS lists Neo Garden Catering Pte. Ltd. at two third-floor units at 30B Quality Road. Confirm which kitchen will prepare your buffet before booking.",
+    "detail": "Neo Garden gives #02-00 at the same building as its self-collection point. The pickup address alone cannot identify the kitchen preparing your meal.",
+    "tip": "Ask the caterer to put the production unit and MUIS reference on your quotation. Check whether any live stations or separately supplied desserts are covered too.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Neo Garden",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Neo Garden · self-collection and catering FAQ",
+        "url": "https://neogarden.com.sg/help/faq/"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "twelve-cupcakes",
+    "name": "Twelve Cupcakes",
+    "question": "Is Twelve Cupcakes halal in Singapore?",
+    "answer": "Twelve Cupcakes closed its Singapore operations on 29 October 2025. We couldn’t verify a current outlet under “Twelve Cupcakes” or “12 Cupcakes” in the MUIS directory.",
+    "detail": "The Ministry of Manpower confirmed the closure and subsequent liquidation in April 2026. Older mall listings and cake reviews predate that change.",
+    "tip": "If you see a new offer under the old name, ask who is baking the cupcakes now and where. Check that operator before placing a deposit.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Twelve Cupcakes · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Ministry of Manpower · closure and liquidation",
+        "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0331-stern-warning-issued-to-twelve-cupcakes"
+      },
+      {
+        "label": "CNA · statement from the bakery",
+        "url": "https://cnalifestyle.channelnewsasia.com/dining/twelve-cupcakes-closure-provisional-liquidation-473226"
+      }
+    ],
+    "outlets": [],
+    "group": 1
+  },
+  {
+    "slug": "wok-hey",
+    "name": "WOK HEY",
+    "question": "Is WOK HEY halal in Singapore?",
+    "answer": "MUIS lists the WOK HEY kiosk at Bedok Mall, #B2-K9, as halal-certified.",
+    "detail": "CapitaLand confirms the same basement kiosk. Although WOK HEY sells full meals such as fried rice and udon, the MUIS entry sits under snack bars and bakeries.",
+    "tip": "Leave the restaurant filter off when searching. Match the K in #B2-K9 as well as the floor number.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search WOK HEY",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Bedok Mall · WOK HEY kiosk",
+        "url": "https://www.capitaland.com/sg/malls/bedokmall/en/stores/wok-hey.html"
+      },
+      {
+        "label": "WOK HEY · ordering by outlet",
+        "url": "https://order.wokhey.sg/"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Bedok Mall, 311 New Upper Changi Road #B2-K9, Singapore 467360",
+        "ref": "EEBN20090011412"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "old-chang-kee",
+    "name": "Old Chang Kee",
+    "question": "Is Old Chang Kee halal in Singapore?",
+    "answer": "MUIS lists the Old Chang Kee kiosks at Bedok Mall and Funan as halal-certified.",
+    "detail": "Both are on basement two. The brand’s locator uses a double asterisk to flag outlets where it still intends to submit a halal certification application.",
+    "tip": "If you see two asterisks beside a branch, search its exact address in MUIS before ordering.",
+    "sources": [
+      {
+        "label": "Old Chang Kee · Outlet list and certification key",
+        "url": "https://www.oldchangkee.com/outlets.htm"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Bedok Mall, 311 New Upper Changi Road #B2-K4, Singapore 467360",
+        "ref": "EEBN20090011408"
+      },
+      {
+        "unit": "Funan, 107 North Bridge Road #B2-K06, Singapore 179105",
+        "ref": "EEBN20090011459"
+      }
+    ],
+    "group": 1
+  },
+  {
+    "slug": "astons",
+    "name": "ASTONS",
+    "question": "Is ASTONS halal in Singapore?",
+    "answer": "We couldn’t verify a MUIS listing for ASTONS Specialities. The group identifies ANDES by ASTONS as a separate halal-certified restaurant brand.",
+    "detail": "MUIS lists ANDES at Eastpoint Mall, 3 Simei Street 6 #01-13, Singapore 528833, under reference EERN21060012480. The ANDES website confirms the same outlet.",
+    "tip": "If someone suggests ASTONS for dinner, check the name on the booking. For the Eastpoint branch, search for ANDES in the MUIS directory.",
+    "sources": [
+      {
+        "label": "ASTONS · restaurant brands and halal concepts",
+        "url": "https://www.astons.com.sg/our-brands/"
+      },
+      {
+        "label": "ANDES · Eastpoint Mall listing",
+        "url": "https://andes.sg/"
+      },
+      {
+        "label": "MUIS halal establishments · search ANDES",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "killiney-kopitiam",
+    "name": "Killiney Kopitiam",
+    "question": "Is Killiney Kopitiam halal in Singapore?",
+    "answer": "A search for Killiney in the MUIS directory returned addresses on Killiney Road. Neither result identified a Killiney Kopitiam outlet.",
+    "detail": "Killiney places its original coffeeshop at 67 Killiney Road. The directory results were for Domino’s at number 73 and a FairPrice kitchen at number 131.",
+    "tip": "For another branch, try its postcode and compare the unit and business name. For retail kaya or coffee, check the label on the jar or packet separately.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Killiney",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Killiney Kopitiam · original shop and products",
+        "url": "https://killiney-kopitiam.com/"
+      }
+    ],
+    "outlets": [],
+    "group": 3
+  },
+  {
+    "slug": "koi",
+    "name": "KOI Thé",
+    "question": "Is KOI Thé halal in Singapore?",
+    "answer": "We couldn’t verify a Singapore KOI Thé kiosk in the MUIS directory. We also checked the 18 Tai Seng outlet by postal code.",
+    "detail": "KOI’s Singapore store finder lists #01-18 at 18 Tai Seng. The MUIS results for 539775 included other businesses in the building, but we found no entry for that kiosk.",
+    "tip": "The store finder distinguishes KOI Thé from KOI Thé Express. Give the team the exact kiosk name and the toppings you want when asking about preparation.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search KOI or 539775 · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "KOI Thé · Singapore store finder",
+        "url": "https://www.koithe.com/en/store.php?c=51&s=69"
+      }
+    ],
+    "outlets": [],
+    "group": 0
+  },
+  {
+    "slug": "din-tai-fung",
+    "name": "Din Tai Fung",
+    "question": "Is Din Tai Fung halal in Singapore?",
+    "answer": "We could not verify a Din Tai Fung outlet in the MUIS directory. The Singapore menu lists pork dumplings alongside chicken options.",
+    "detail": "The menu numbers are worth reading closely. Item 4002 is chicken xiao long bao. Item 4003 combines crab meat with pork, and 4006 combines vegetables with pork.",
+    "tip": "If someone is ordering for the table, ask for the full dish names. A shorthand order for “vegetable dumplings” can miss the pork filling.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Din Tai Fung",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Din Tai Fung Singapore · steamed dumplings",
+        "url": "https://www.dintaifung.com.sg/menu/"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "fish-and-co",
+    "name": "Fish & Co.",
+    "question": "Is Fish & Co. halal in Singapore?",
+    "answer": "The Fish & Co. restaurants at Causeway Point and Jurong Point appear in the MUIS halal directory.",
+    "detail": "Search for “Fish & Co” to see the company name Fish & Co Restaurants Pte Ltd. The same search also brings up Coast & Roast at Paragon under its own name.",
+    "tip": "For a booking at Paragon, check the Coast & Roast record against your reservation. The two references below cover other addresses.",
+    "sources": [
+      {
+        "label": "Fish & Co. · Singapore restaurants and concepts",
+        "url": "https://www.fish-co.com/outlets"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Causeway Point, 1 Woodlands Square #02-34/K01, Singapore 738099",
+        "ref": "EERT20220000851"
+      },
+      {
+        "unit": "Jurong Point, 1 Jurong West Central 2 #02-20E, Singapore 648886",
+        "ref": "EERN22020013445"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "haagen-dazs",
+    "name": "Häagen-Dazs",
+    "question": "Is Häagen-Dazs halal in Singapore?",
+    "answer": "We couldn’t verify halal certification across the Häagen-Dazs range sold in Singapore. The local product page explicitly identifies rum in the Rum Raisin pint.",
+    "detail": "Häagen-Dazs says it soaks the raisins in rum for six weeks. That description applies to this flavour. Other pints need a separate check of the label and manufacturer.",
+    "tip": "If you’re buying an imported tub, match the certifier’s logo to the country of manufacture on the pack. For a scoop bought in store, ask about the outlet’s own certificate.",
+    "sources": [
+      {
+        "label": "Häagen-Dazs Singapore · Rum Raisin pint",
+        "url": "https://www.haagendazs.com.sg/products/rum-and-raisin-pint"
+      },
+      {
+        "label": "MUIS · recognised foreign certification bodies",
+        "url": "https://www.muis.gov.sg/halal/fhcb/"
+      }
+    ],
+    "outlets": [],
+    "group": 5
+  },
+  {
+    "slug": "a-w",
+    "name": "A&W",
+    "question": "Is A&W halal in Singapore?",
+    "answer": "MUIS lists A&W at Jewel Changi Airport as a halal-certified restaurant. Its entry matches the Singapore operator’s address at #B2-209.",
+    "detail": "The MUIS entry gives 78 Airport Boulevard without the building name. A&W’s locator confirms that this is the Jewel branch.",
+    "tip": "Search for 819666 if you have trouble finding A&W by name. Check that the unit is #B2-209 before using this reference.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search A&W",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "A&W Singapore · restaurant locations",
+        "url": "https://awrestaurants.com.sg/locations"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Jewel Changi Airport, 78 Airport Boulevard #B2-209, Singapore 819666",
+        "ref": "EERN21110013210"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "liho",
+    "name": "LiHO TEA",
+    "question": "Is LiHO TEA halal in Singapore?",
+    "answer": "We couldn’t verify a LiHO TEA kiosk in Singapore. Our check included the Bedok Mall counter.",
+    "detail": "We searched for “LiHO”, “Li Ho” and “Royal T”, the name of the group behind the brand. CapitaLand lists the kiosk at #B2-K16. We found no matching unit under the mall’s postal code, 467360.",
+    "tip": "For a group order, ask about the tea base and each topping separately. A supplier’s label on one ingredient only answers part of the question.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search LiHO or 467360 · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Royal T Group · LiHO TEA",
+        "url": "https://www.royaltgroup.com/our-brands/liho.html"
+      },
+      {
+        "label": "CapitaLand · LiHO locations",
+        "url": "https://www.capitaland.com/sg/en/shop/malls/stores/liho.html"
+      }
+    ],
+    "outlets": [],
+    "group": 0
+  },
+  {
+    "slug": "chagee",
+    "name": "CHAGEE",
+    "question": "Is CHAGEE halal in Singapore?",
+    "answer": "We couldn’t confirm MUIS halal certification for CHAGEE in Singapore. A search for “CHAGEE” in the MUIS directory returned no matches.",
+    "detail": "CHAGEE’s Malaysian website describes its certification in Malaysia. That page doesn’t establish the status of its Singapore tea shops.",
+    "tip": "Check the street address as well as the unit number. CHAGEE at Causeway Point (1 Woodlands Square) and BreadTalk IHQ (30 Tai Seng Street) both use #01-01.",
+    "sources": [
+      {
+        "label": "CHAGEE Singapore · Official site",
+        "url": "https://www.chagee.com.sg/sg/en"
+      },
+      {
+        "label": "CHAGEE Malaysia · Halal certification",
+        "url": "https://chagee.com.my/halal"
+      },
+      {
+        "label": "MUIS · Search certified establishments",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "MUIS · Checking the original certificate",
+        "url": "https://ask.gov.sg/muis/questions/clks0tqia00pnl90f1itpuddr?from=relatedquestions"
+      }
+    ],
+    "outlets": [],
+    "group": 0
+  },
+  {
+    "slug": "burger-king",
+    "name": "Burger King",
+    "question": "Is Burger King halal in Singapore?",
+    "answer": "MUIS lists Burger King at Jurong Point, #B1-54/55, as halal-certified.",
+    "detail": "Burger King’s locator gives 63 Jurong West Central 3 for this branch. Both the street address and the two adjoining unit numbers match the MUIS record.",
+    "tip": "For a group pickup, send the full unit and postal code 648331 along with the mall name. Use the same details to check the selected branch.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Burger King",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Burger King Singapore · Jurong Point",
+        "url": "https://www.burgerking.com.sg/Locator/Details/17"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Jurong Point, 63 Jurong West Central 3 #B1-54/55, Singapore 648331",
+        "ref": "EERN20030011333"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "toast-box",
+    "name": "Toast Box",
+    "question": "Is Toast Box halal in Singapore?",
+    "answer": "We couldn’t verify a MUIS listing under either “Toast Box” or “Toastbox”.",
+    "detail": "The brand’s Toast Box Coffee House menu describes its Old School Hainanese Pork Chop as breaded pork loin. That dish belongs to the Coffee House menu and doesn’t tell us what goes into an individual toast order.",
+    "tip": "For a breakfast order, ask the branch about the bread, spread and preparation equipment. If you need certification, check the certificate at that address.",
+    "sources": [
+      {
+        "label": "Toast Box · Coffee House menu",
+        "url": "https://toastbox.com.sg/toastbox-coffee-house/"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [],
+    "group": 3
+  },
+  {
+    "slug": "luckin-coffee",
+    "name": "Luckin Coffee",
+    "question": "Is Luckin Coffee halal in Singapore?",
+    "answer": "Luckin Coffee says in its Singapore FAQ that it is not a halal-certified eatery.",
+    "detail": "The answer appears under “Product and Ordering”. Our search for “Luckin” in the MUIS directory also returned no matches. The FAQ addresses certification of the business, without ruling on individual drinks.",
+    "tip": "Before paying in the app, check which pickup outlet is selected. If you need a certified café, look up that location in the MUIS directory first.",
+    "sources": [
+      {
+        "label": "Luckin Coffee · Product and Ordering FAQ",
+        "url": "https://www.luckincoffee.com/faq"
+      },
+      {
+        "label": "MUIS · Search certified establishments",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "MUIS · Checking the original certificate",
+        "url": "https://ask.gov.sg/muis/questions/clks0tqia00pnl90f1itpuddr?from=relatedquestions"
+      }
+    ],
+    "outlets": [],
+    "group": 0
+  },
+  {
+    "slug": "texas-chicken",
+    "name": "Texas Chicken",
+    "question": "Is Texas Chicken halal in Singapore?",
+    "answer": "MUIS lists the Texas Chicken restaurants at Causeway Point and Century Square as halal-certified. Both addresses match the Singapore store locator.",
+    "detail": "The Woodlands restaurant spans units #01-14/15 at Causeway Point. The Tampines branch is upstairs at #05-03 in Century Square.",
+    "tip": "For pickup in Tampines, check for 2 Tampines Central 5 and postal code 529509 on the order before heading to Level 5.",
+    "sources": [
+      {
+        "label": "Texas Chicken Singapore · restaurant locator",
+        "url": "https://sg.texaschicken.com/locations"
+      },
+      {
+        "label": "MUIS halal establishments · search Texas Chicken",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Causeway Point, 1 Woodlands Square #01-14/15, Singapore 738099",
+        "ref": "EERX21070012594"
+      },
+      {
+        "unit": "Century Square, 2 Tampines Central 5 #05-03, Singapore 529509",
+        "ref": "EERN21070012596"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "polar-puffs-cakes",
+    "name": "Polar Puffs & Cakes",
+    "question": "Is Polar Puffs & Cakes halal in Singapore?",
+    "answer": "The Polar Puffs & Cakes kiosk at Bedok Mall is listed by MUIS as a halal-certified bakery. Polar’s store directory confirms #B2-K5.",
+    "detail": "Searching for Polar also brings up Polar Cafe restaurants and a central kitchen. The Bedok Mall kiosk has a separate entry under Snack Bar / Bakery.",
+    "tip": "For a party order from this kiosk, match the collection address to 311 New Upper Changi Road. Polar lists the branch phone as 6844 9262.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Polar",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Polar Puffs & Cakes · store locations",
+        "url": "https://polarpuffs-cakes.com/location/"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Bedok Mall, 311 New Upper Changi Road #B2-K5, Singapore 467360",
+        "ref": "EEBN20030010677"
+      }
+    ],
+    "group": 1
+  },
+  {
+    "slug": "nandos",
+    "name": "Nando’s",
+    "question": "Is Nando’s halal in Singapore?",
+    "answer": "MUIS lists halal-certified Nando’s restaurants at The Star Vista, Plaza Singapura and Tampines Mall. We matched the exact units with the operator.",
+    "detail": "Enter “Nando” without an apostrophe. The Star Vista branch is downstairs at #B1-09, while the Tampines Mall restaurant is on the ground floor at #01-46.",
+    "tip": "Buying bottled PERi-PERi sauce for home? Check the certification on that bottle separately from the restaurant listing.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Nando · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Nando’s Singapore · restaurant directory",
+        "url": "https://www.nandos.com.sg/restaurants"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "The Star Vista, 1 Vista Exchange Green #B1-09, Singapore 138617",
+        "ref": "EERN21110013070"
+      },
+      {
+        "unit": "Plaza Singapura, 68 Orchard Road #04-10/11, Singapore 238839",
+        "ref": "EERN21110013069"
+      },
+      {
+        "unit": "Tampines Mall, 4 Tampines Central 5 #01-46, Singapore 529510",
+        "ref": "EERN21110013090"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "oriental-kopi",
+    "name": "Oriental Kopi",
+    "question": "Is Oriental Kopi halal in Singapore?",
+    "answer": "We couldn’t verify MUIS halal certification for Oriental Kopi in Singapore. The MUIS directory returned no matches for “Oriental Kopi”.",
+    "detail": "Oriental Kopi lists Bugis Junction, NEX and Westgate under Singapore in its outlet directory. Those listings give addresses and trading hours without confirming local certification.",
+    "tip": "Meeting at Bugis Junction? The restaurant is listed at 200 Victoria Street, #02-50. Check that the address and unit on any certificate match the restaurant before you order.",
+    "sources": [
+      {
+        "label": "Oriental Kopi · Singapore outlet directory",
+        "url": "https://www.orientalkopi.asia/outlets/"
+      },
+      {
+        "label": "MUIS · Search certified establishments",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "MUIS · Checking the original certificate",
+        "url": "https://ask.gov.sg/muis/questions/clks0tqia00pnl90f1itpuddr?from=relatedquestions"
+      }
+    ],
+    "outlets": [],
+    "group": 3
+  },
+  {
+    "slug": "andes-by-astons",
+    "name": "ANDES by ASTONS",
+    "question": "Is ANDES by ASTONS halal in Singapore?",
+    "answer": "MUIS lists ANDES at Eastpoint Mall, #01-13, as halal-certified. The operator confirms the same unit in Simei.",
+    "detail": "The signboard uses ANDES by ASTONS, while the directory shortens the name to ANDES. The operator describes a similar menu at ASTONS Specialities, a separate brand.",
+    "tip": "When arranging a steak dinner, send the ANDES listing to your group. Searching only for ASTONS may lead diners to a different restaurant.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search ANDES",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "ANDES by ASTONS · restaurant locations",
+        "url": "https://andes.sg/"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Eastpoint Mall, 3 Simei Street 6 #01-13, Singapore 528833",
+        "ref": "EERN21060012480"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "encik-tan",
+    "name": "Encik Tan",
+    "question": "Is Encik Tan halal in Singapore?",
+    "answer": "MUIS lists Encik Tan at Hougang 1, FairPrice Hub and Changi Airport Terminal 2 as halal-certified.",
+    "detail": "The Hougang and Joo Koon outlets appear as restaurants. The Terminal 2 kiosk appears under Snack Bar / Bakery.",
+    "tip": "At Changi, start with your terminal number. Encik Tan separately lists a Terminal 1 transit stall under SG Hawker.",
+    "sources": [
+      {
+        "label": "Encik Tan · Locations and airport terminals",
+        "url": "https://www.enciktan.com.sg/"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Hougang 1, 1 Hougang Street 91 #01-35, Singapore 538692",
+        "ref": "EERT26060000042"
+      },
+      {
+        "unit": "FairPrice Hub, 1 Joo Koon Circle #02-29/30/31, Singapore 629117",
+        "ref": "EERT20230001176"
+      },
+      {
+        "unit": "Changi Airport Terminal 2, 60 Airport Boulevard #02-K8, Singapore 819643",
+        "ref": "EESB20250000514"
+      }
+    ],
+    "group": 3
+  },
+  {
+    "slug": "mcdonalds",
+    "name": "McDonald’s",
+    "question": "Is McDonald’s halal in Singapore?",
+    "answer": "MUIS lists the McDonald’s restaurant at Bedok Mall as halal-certified. McDonald’s Singapore confirms its address at 311 New Upper Changi Road #01-10/11.",
+    "detail": "The directory includes both restaurants and food kiosks under the McDonald’s name. The Bedok Mall entry is a restaurant on Level 1.",
+    "tip": "For a group order, the Bedok Mall restaurant’s listed number is 6844 9818. Check the pickup address before sending someone to collect it.",
+    "sources": [
+      {
+        "label": "McDonald’s Singapore · store addresses and telephone numbers",
+        "url": "https://custcare.mcdonalds.com.sg/hc/en-us/articles/11875954072857-McDonald-s-Store-Addresses-and-Contact-Details"
+      },
+      {
+        "label": "MUIS halal establishments · search McDonald",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Bedok Mall, 311 New Upper Changi Road #01-10/11, Singapore 467360",
+        "ref": "EERN20020010975"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "popeyes",
+    "name": "Popeyes",
+    "question": "Is Popeyes halal in Singapore?",
+    "answer": "MUIS lists the Popeyes restaurant at AMK Hub as halal-certified. Both the restaurant locator and the directory give unit #B1-64.",
+    "detail": "The directory uses the longer name Popeyes Famous Louisiana Chicken. Entering just Popeyes brings up the branch among several Singapore results.",
+    "tip": "If ordering for a group in Ang Mo Kio, look for postcode 569933 in the delivery app. If a different branch is preparing the order, check that branch separately.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Popeyes",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Popeyes Singapore · restaurant locations",
+        "url": "https://www.popeyes.com.sg/locations"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "AMK Hub, 53 Ang Mo Kio Avenue 3 #B1-64, Singapore 569933",
+        "ref": "EERT20240000367"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "swensens",
+    "name": "Swensen’s",
+    "question": "Is Swensen’s halal in Singapore?",
+    "answer": "We matched halal-certified Swensen’s restaurants at Plaza Singapura, Bukit Panjang Plaza and SAFRA Toa Payoh in the MUIS directory.",
+    "detail": "Searching “Swensen” finds several spellings. The SAFRA Toa Payoh entry appears as SWENSENS, while Plaza Singapura appears as Swensen’s Restaurant. The unit and postal code settle which is which.",
+    "tip": "Ordering an ice cream cake for a party? Ask where the cake is made if the shop only handles collection.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Swensen · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Swensen’s · Singapore restaurant addresses",
+        "url": "https://swensens.com.sg/singapore/"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Plaza Singapura, 68 Orchard Road #03-23, Singapore 238839",
+        "ref": "EERN21050012405"
+      },
+      {
+        "unit": "Bukit Panjang Plaza, 1 Jelebu Road #03-04, Singapore 677743",
+        "ref": "EERN21050012406"
+      },
+      {
+        "unit": "SAFRA Toa Payoh, 293 Lorong 6 Toa Payoh #01-05, Singapore 319387",
+        "ref": "EERT20250000444"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "4fingers",
+    "name": "4FINGERS",
+    "question": "Is 4FINGERS halal in Singapore?",
+    "answer": "MUIS lists 4FINGERS Crispy Chicken at Orchard Gateway as halal-certified. The Singapore branch locator confirms units #01-04/05.",
+    "detail": "The MUIS entry uses the full name 4FINGERS CRISPY CHICKEN. The address is 277 Orchard Road, Singapore 238858.",
+    "tip": "The operator lists 6384 0471 for Orchard Gateway. If you’re collecting food along Orchard Road, confirm the mall name and Level 1 unit before pickup.",
+    "sources": [
+      {
+        "label": "4FINGERS Singapore · Orchard Gateway address and phone",
+        "url": "https://www.4fingers.com.sg/locate-us"
+      },
+      {
+        "label": "MUIS halal establishments · search 4Fingers",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Orchard Gateway, 277 Orchard Road #01-04/05, Singapore 238858",
+        "ref": "EERN21070012584"
+      }
+    ],
+    "group": 4
+  },
+  {
+    "slug": "beauty-in-the-pot",
+    "name": "Beauty in The Pot",
+    "question": "Is Beauty in The Pot halal in Singapore?",
+    "answer": "We couldn’t verify Beauty in The Pot in Singapore’s MUIS directory. Paradise Group’s buffet menu for The Star lists pork bone broth.",
+    "detail": "The menu also describes the spicy soup as using a pork bone base. Searching for the restaurant name and “Paradise Group” returned no matching establishment.",
+    "tip": "Read the description under each soup name before agreeing on a shared pot. “Spicy” tells you about the seasoning but leaves the stock unspecified.",
+    "sources": [
+      {
+        "label": "MUIS establishments · search Beauty in the Pot · 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Paradise Group · Beauty in The Pot",
+        "url": "https://www.paradisegp.com/beauty-in-the-pot/"
+      },
+      {
+        "label": "Paradise Group · The Star buffet soup bases",
+        "url": "https://www.paradisegp.com/wp-content/uploads/Beauty-in-The-Pot-Buffet-Menu-SG-The-Star.pdf#page=2"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "chir-chir",
+    "name": "Chir Chir",
+    "question": "Is Chir Chir halal in Singapore?",
+    "answer": "We could not verify a halal-certified Singapore restaurant under Chir Chir or the shorter name Chir in the MUIS directory.",
+    "detail": "The K Food order page groups Chir Chir Fusion Chicken Factory with other brands and includes an alcohol section. The shared menu alone cannot tell you what goes into a particular chicken dish.",
+    "tip": "Before reserving a table, ask for the restaurant’s current certificate and the unit it covers. A supplier’s certificate for raw chicken answers a different question.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Chir Chir",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "K Food · Chir Chir ordering and reservations",
+        "url": "https://kfood.oddle.me/en_SG"
+      }
+    ],
+    "outlets": [],
+    "group": 4
+  },
+  {
+    "slug": "paris-baguette",
+    "name": "Paris Baguette",
+    "question": "Is Paris Baguette halal in Singapore?",
+    "answer": "MUIS lists the Paris Baguette cafés at Bedok Mall, Jem and Northpoint City as halal-certified.",
+    "detail": "All three addresses match the Singapore store list. MUIS classifies these cafés as restaurants, so a bakery-only search can hide their entries.",
+    "tip": "At Northpoint City, head to the North Wing on level two. If you are buying a sealed gift box, check the product label separately.",
+    "sources": [
+      {
+        "label": "MUIS halal establishments directory · search Paris Baguette",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      },
+      {
+        "label": "Paris Baguette Singapore · store addresses",
+        "url": "https://pbrewards.parisbaguette.com.sg/stores"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Bedok Mall, 311 New Upper Changi Road #01-31, Singapore 467360",
+        "ref": "EERT26020000041"
+      },
+      {
+        "unit": "Jem, 50 Jurong Gateway Road #02-20/21, Singapore 608549",
+        "ref": "EERT26020000038"
+      },
+      {
+        "unit": "Northpoint City, North Wing, 930 Yishun Avenue 2 #02-16/17, Singapore 769098",
+        "ref": "EERT26020000032"
+      }
+    ],
+    "group": 1
+  },
+  {
+    "slug": "seoul-garden",
+    "name": "Seoul Garden",
+    "question": "Is Seoul Garden halal in Singapore?",
+    "answer": "MUIS lists Seoul Garden at Tampines Mall and Marina Square as halal-certified restaurants.",
+    "detail": "The directory also includes Seoul Garden Hot Pot. At Northpoint, the search shows two names at the same unit with separate references.",
+    "tip": "For a buffet booking, match the restaurant name on the confirmation as well as the unit. The two entries here are listed as Seoul Garden.",
+    "sources": [
+      {
+        "label": "Seoul Garden · Singapore outlets",
+        "url": "https://seoulgarden.com.sg/outlets"
+      },
+      {
+        "label": "MUIS · Establishment search, 16 December 2026",
+        "url": "https://halal.muis.gov.sg/halal/establishments"
+      }
+    ],
+    "outlets": [
+      {
+        "unit": "Tampines Mall, 4 Tampines Central 5 #04-01, Singapore 529510",
+        "ref": "EERN21120013320"
+      },
+      {
+        "unit": "Marina Square, 6 Raffles Boulevard #03-210, Singapore 039594",
+        "ref": "EERN21120013323"
+      }
+    ],
+    "group": 4
+  }
+]

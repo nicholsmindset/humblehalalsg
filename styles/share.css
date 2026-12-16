@@ -1,0 +1,67 @@
+.hh-app .meet-here {
+  margin: 0;
+  border-top: 1px dotted var(--rule);
+}
+.hh-app .meet-here summary {
+  display: list-item;
+  min-height: 44px;
+  padding: 11px 0;
+  cursor: pointer;
+  font-size: 0.96rem;
+  font-weight: 730;
+  color: var(--teal);
+}
+.hh-app .meet-here > div {
+  padding: 14px;
+  background: var(--tile);
+  border-radius: 10px;
+  font-size: 0.94rem;
+}
+.hh-app .meet-here label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.hh-app .meet-here :is(select, textarea) {
+  display: block;
+  margin-top: 5px;
+  font: inherit;
+  font-weight: 400;
+  padding: 9px;
+  width: 100%;
+  min-height: 44px;
+  background: #fff;
+  color: #123838;
+  border: 1px solid #668786;
+  border-radius: 6px;
+}
+.hh-app .meet-here textarea {
+  resize: vertical;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.hh-app .branch-warning:not([hidden]) {
+  display: block;
+  scroll-margin-top: 100px;
+  padding: 14px;
+  margin: 12px 0;
+  border-left: 4px solid #983f21;
+  background: #fff5df;
+  color: #572b1c;
+}
+.hh-app .branch-warning a {
+  color: inherit;
+  text-decoration: underline;
+}
+.hh-app .hh-panel .plan-row[id^="branch-"]:is(:target, :focus) {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+.hh-app .plan-row .branch-back {
+  display: none;
+}
+.hh-app .plan-row:is(:target, [data-meeting]) .branch-back {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}

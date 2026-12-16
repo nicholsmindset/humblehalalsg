@@ -3,13 +3,18 @@
 import { existsSync, readdirSync, renameSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { createRequire } from "node:module";
+import { buildGuideImages } from "./guide-images.mjs";
 
 const publication = {
   app: [
-    "404", "about", "accessibility", "admin", "api", "blog", "contact",
-    "cookies", "disclaimer", "faq", "indexnow-key.txt", "keystatic", "llms.txt",
+    "404", "plan", "about", "accessibility", "admin", "api", "blog", "contact",
+    "cookies", "disclaimer", "faq", "indexnow-key.txt", "is-halal", "keystatic", "llms.txt",
     "login", "pdpa", "privacy", "sign-in", "sitemap", "sitemap.xml", "terms",
   ],
+  "app/is-halal": ["[brand]", "compare"],
+  "app/is-halal/compare": ["[pair]"],
+  "app/is-halal/compare/[pair]": [],
+  "app/is-halal/[brand]": [],
   "app/admin": ["content"],
   "app/api": [
     "admin", "analytics-event", "contact", "cron", "csp-report", "keystatic",
@@ -23,6 +28,7 @@ const publication = {
   ],
 };
 
+process.env.HH_GUIDE_MEDIA = JSON.stringify(await buildGuideImages());
 const moved = [];
 try {
   for (const [parent, keep] of Object.entries(publication)) {
