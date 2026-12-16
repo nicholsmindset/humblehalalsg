@@ -81,9 +81,9 @@ const breakfastPhotos: Record<string, { image: string; imageAlt: string; caption
 export function refresh(p: BlogPost): BlogPost {
   if (["halal-food-orchard-road","halal-food-suntec-marina-square"].includes(p.slug) && p.dateModified===checked) return p;
   const airport = p.slug === "prayer-rooms-changi-airport";
-  if (airport || p.slug === breakfast) {
+  if (airport) {
     const photo = p.sections.find((s) =>
-      s.image?.endsWith(airport ? "/changi-terminal-two.webp" : "/arabstreet.webp"),
+      s.image?.endsWith("/changi-terminal-two.webp"),
     );
     if (photo?.image && photo.caption)
       p = {

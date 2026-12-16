@@ -38,8 +38,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Halal Basics: Guides to Halal & MUIS in Singapore",
     description:
       "Start here. Plain-English guides to what halal means, how MUIS certification works, and how to tell if a place in Singapore is really halal.",
-    heroImage: "/blog/cat-halal-basics.webp",
-    heroAlt: "Halal Basics — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/halal-basics.webp",
+    heroAlt: "Lemongrass, ginger, shallots and lime on a chopping board",
     blurb: "What halal means, MUIS certification & how to check.",
   },
   {
@@ -48,8 +48,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Best Halal Restaurants & Cafés in Singapore — Guides",
     description:
       "Where to eat: our roundups of the best halal restaurants, cafés, buffets, high tea and breakfast spots across Singapore.",
-    heroImage: "/blog/cat-restaurants-cafes.webp",
-    heroAlt: "Halal Restaurants & Cafés — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/restaurants-cafes.webp",
+    heroAlt: "Kopi and toast at a café table by the window",
     blurb: "Best halal restaurants, cafés, buffets & brunch.",
   },
   {
@@ -58,8 +58,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Halal Cuisines in Singapore — Japanese, Korean & More",
     description:
       "Craving something specific? Halal guides by cuisine — Japanese and sushi, Korean BBQ, dim sum, steamboat, steak, fine dining and bakes.",
-    heroImage: "/blog/cat-cuisines.webp",
-    heroAlt: "Halal Cuisines — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/cuisines.webp",
+    heroAlt: "Prawn laksa with tofu puffs and shredded laksa leaves",
     blurb: "Japanese, Korean, dim sum, steamboat, steak & more.",
   },
   {
@@ -68,8 +68,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Halal Food by Area & Mall in Singapore",
     description:
       "Find halal food where you are — neighbourhood and mall guides for Kampong Glam, Bugis, Jewel Changi Airport and beyond.",
-    heroImage: "/blog/cat-areas-malls.webp",
-    heroAlt: "Halal Food by Area & Mall — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/areas-malls.webp",
+    heroAlt: "A covered walkway linking neighbourhood shops and housing blocks",
     blurb: "Halal eats by neighbourhood and mall.",
   },
   {
@@ -78,8 +78,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Halal Seasonal Guides & Events in Singapore",
     description:
       "Ramadan bazaars, festive feasts and event catering — seasonal halal guides to help you plan ahead in Singapore.",
-    heroImage: "/blog/cat-seasonal-events.webp",
-    heroAlt: "Seasonal & Events — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/seasonal-events.webp",
+    heroAlt: "Chicken satay cooking over charcoal at an evening market",
     blurb: "Ramadan, festive feasts & event catering.",
   },
   {
@@ -88,8 +88,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Muslim-Owned Businesses & Community in Singapore",
     description:
       "Supporting the community — guides to Muslim-owned businesses and the people behind Singapore's halal scene.",
-    heroImage: "/blog/cat-community-business.webp",
-    heroAlt: "Community & Business — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/community-business.webp",
+    heroAlt: "A baker arranging freshly baked rolls on a tray",
     blurb: "Muslim-owned businesses & community stories.",
   },
   {
@@ -98,8 +98,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Muslim & Halal Travel Guides from Singapore",
     description:
       "Where to go and how to plan it — halal food, prayer spaces and Muslim-friendly itineraries for JB, the region and beyond, plus umrah from Singapore.",
-    heroImage: "/blog/cat-muslim-travel.webp",
-    heroAlt: "Muslim Travel — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/muslim-travel.webp",
+    heroAlt: "A folded prayer mat on a carry-on suitcase beside airport seats",
     blurb: "Halal food, prayer & itineraries — JB, the region & umrah.",
   },
   {
@@ -108,8 +108,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Is It Halal? Quick Answers for Singapore",
     description:
       "Straight answers to the halal questions Singaporeans actually search — from popular chains and bakeries to ingredients — with how we checked each one.",
-    heroImage: "/blog/cat-halal-questions.webp",
-    heroAlt: "Is It Halal? Quick Answers — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/halal-questions.webp",
+    heroAlt: "Colourful gummy sweets on a saucer beside an open packet",
     blurb: "Is X halal? Quick, checked answers for popular brands.",
   },
   {
@@ -118,8 +118,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Muslim-Owned Services & Guides in Singapore",
     description:
       "Practical guides to Muslim-owned and Muslim-friendly services in Singapore — halal catering, aqiqah and qurban, Malay wedding vendors and more.",
-    heroImage: "/blog/cat-muslim-services.webp",
-    heroAlt: "Muslim Services — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/muslim-services.webp",
+    heroAlt: "Rice, chicken and vegetables on a wedding buffet line",
     blurb: "Catering, aqiqah, qurban & Malay wedding vendors.",
   },
   {
@@ -128,8 +128,8 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     title: "Prayers, Duas & Deen Guides for Singapore",
     description:
       "Everyday worship, made simple — prayer times, duas (rumi, Arabic & meaning), zakat, qibla and the Deen tools Singaporean Muslims search for.",
-    heroImage: "/blog/cat-prayers-deen.webp",
-    heroAlt: "Prayers & Deen — guides from Humble Halal Singapore",
+    heroImage: "/blog/editorial/covers/prayers-deen.webp",
+    heroAlt: "Wooden prayer beads on a teal prayer mat in morning sunlight",
     blurb: "Prayer times, duas, zakat, qibla & Deen tools.",
   },
 ];

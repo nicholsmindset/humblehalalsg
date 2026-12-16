@@ -5,11 +5,9 @@ tags:
 - MUIS
 - How-to
 - Guides
-image: /blog/editorial/legacy/diagram-record-example.webp
-imageAlt: Annotated MUIS entry for CRAVE at Jurong Point identifying its trading name, premises and certificate
-  reference
-imageCredit: 'The CRAVE entry at #B1-03, Jurong Point, illustrates how to identify the precise outlet. The record
-  was checked on 6 December 2026. Original editorial diagram by Humble Halal. https://halal.muis.gov.sg/halal/establishments'
+image: /blog/editorial/covers/muis-check.webp
+imageAlt: A woman checking her phone outside a restaurant
+imageCredit: Humble Halal editorial illustration created with ChatGPT Images.
 title: How to check a Singapore halal certificate with MUIS
 status: published
 dateModified: '2026-12-16'
@@ -21,6 +19,9 @@ answer: Start with the full address, including the unit or stall number. Search 
 readMins: 2
 sections:
 - h2: When two counters share a sign
+  image: "/blog/editorial/legacy/diagram-record-example.webp"
+  imageAlt: "Annotated MUIS entry for CRAVE at Jurong Point identifying its trading name, premises and certificate reference"
+  caption: "The CRAVE entry at #B1-03, Jurong Point, illustrates how to identify the precise outlet. The record was checked on 6 December 2026. Original editorial diagram by Humble Halal. https://halal.muis.gov.sg/halal/establishments"
   body:
   - A food kiosk can display two brands across one fascia. Write down the name above the till where you will
     pay. Include the building, street number and full unit, including any K before the number. A record for

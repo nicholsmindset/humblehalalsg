@@ -130,5 +130,6 @@
 
 /* Preserve chart annotations, including on narrow list cards. */
 .hh-app img:is([src*="/sunday-orders/"],[src*="/legacy/diagram-"]) { object-fit:contain; }
-.hh-app .blog-cat-hero-media { aspect-ratio:1200/630; }
-.hh-app .blog-cat-hero-media img { object-fit:contain; }
+.hh-app .blog-cat-hero-media { aspect-ratio:16/9; }
+.hh-app .blog-cat-hero-media img { object-fit:cover; }
+.category-credit { position:absolute; right:8px; bottom:8px; z-index:1; padding:2px 6px; border-radius:3px; background:rgb(0 0 0 / 70%); color:white; font-size:11px; line-height:1.4; }

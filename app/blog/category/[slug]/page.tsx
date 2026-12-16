@@ -69,6 +69,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 <p className="muted" style={{ maxWidth: 600, marginTop: 10, fontSize: "1.05rem" }}>{cat.description}</p>
               </div>
               <div className="blog-cat-hero-media">
+                <span className="category-credit">AI illustration</span>
                 <CoverImage src={cat.heroImage} alt={cat.heroAlt} sizes="(max-width:760px) 100vw, 420px" lead />
               </div>
             </div>

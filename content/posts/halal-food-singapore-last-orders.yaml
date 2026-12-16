@@ -11,11 +11,14 @@ tags:
 - Last orders
 - Dinner
 - Singapore
-image: /blog/editorial/sunday-orders/closing-time.webp
-imageAlt: At 9.10pm on Sunday, nine of ten branches are before closing time and five are before last order.
-imageCredit: Humble Halal graphic based on ten published branch schedules, 16 December 2026.
+image: /blog/editorial/covers/last-orders.webp
+imageAlt: A steaming bowl of pho with chairs stacked in the background
+imageCredit: Humble Halal editorial illustration created with ChatGPT Images.
 sections:
 - h2: When the bag is still an option
+  image: "/blog/editorial/sunday-orders/closing-time.webp"
+  imageAlt: "At 9.10pm on Sunday, nine of ten branches are before closing time and five are before last order."
+  caption: "Humble Halal graphic based on ten published branch schedules, 16 December 2026."
   body:
   - 'At Westgate, the answer depends on whether you want a seat. JINJJA Chicken at #02-05 lists 9pm for its last dine-in order and 9.30pm for takeaway. At 9.10pm you could still order chicken to go. If you’re meeting someone for a sit-down dinner, So Pho across at Jem takes orders until 9.30pm. Send your friend the new unit, #03-22, before you cross over.'
   - 'That takeaway window shrinks at the Bugis+ branch. On Sundays its last dine-in order is at 8.30pm and takeaway ends at 8.45pm. The 9pm closing time gives you fifteen minutes in which even a takeaway order would be too late.'
