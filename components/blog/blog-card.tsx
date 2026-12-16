@@ -30,7 +30,7 @@ export function BlogCard({
   const Heading = headingLevel;
   const cat = getCategory(post.category);
   return (
-    <Link href={`/blog/${post.slug}`} className="blog-card">
+    <Link prefetch={false} href={`/blog/${post.slug}`} className="blog-card">
       <div className="blog-card-media">
         {post.image ? (
           <Image

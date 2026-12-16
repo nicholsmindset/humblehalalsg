@@ -1,17 +1,14 @@
 "use client";
 
-import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { pathToScreen, CHROMELESS_SCREENS } from "@/lib/routes";
 import { useApp } from "./app-context";
-import { BottomNav, Footer, MobileBar, PrayerStrip, TopNav } from "./chrome";
-import { HHTweaks } from "./tweaks-panel";
+import { BottomNav, Footer, MobileBar, TopNav } from "./chrome";
 import { Toast } from "./ui";
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const { toastMsg } = useApp();
-  const [prayerOpen, setPrayerOpen] = useState(false);
 
   // Keystatic supplies its own full-screen application shell. Rendering the
   // consumer header/footer around it squeezes the editor and exposes unrelated
@@ -20,8 +17,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   const screen = pathToScreen(pathname);
   const isChromeless = CHROMELESS_SCREENS.includes(screen);
-  const isMapFull = screen === "map";
-  const showPrayerStrip = !isChromeless;
 
   return (
     <div className="hh-app">
@@ -30,18 +25,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </a>
       {!isChromeless && <TopNav />}
       {!isChromeless && <MobileBar />}
-      {showPrayerStrip && <PrayerStrip open={prayerOpen} setOpen={setPrayerOpen} />}
       <main
         id="main-content"
         className="hh-main"
-        style={isMapFull ? { overflow: "hidden" } : undefined}
       >
         {children}
       </main>
       {!isChromeless && <BottomNav />}
-      {!isChromeless && !isMapFull && <Footer />}
+      {!isChromeless && <Footer />}
       <Toast msg={toastMsg} />
-      <HHTweaks />
     </div>
   );
 }

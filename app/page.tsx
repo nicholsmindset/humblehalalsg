@@ -64,7 +64,7 @@ export default async function Page() {
         </div>
         <div className="editorial-topics">
           {topics.map((topic) => (
-            <Link key={topic.href} className="editorial-topic" href={topic.href}>
+            <Link prefetch={false} key={topic.href} className="editorial-topic" href={topic.href}>
               <span className="editorial-topic-icon" aria-hidden="true">{topic.icon}</span>
               <h3>{topic.title}</h3>
               <p>{topic.description}</p>
@@ -85,23 +85,6 @@ export default async function Page() {
       )}
 
       <div className="hh-wrap"><EditorialAd placement="home-after-guides" /></div>
-
-      <section className="editorial-tools editorial-section" aria-labelledby="tools-heading">
-        <div className="hh-wrap editorial-tools-inner">
-          <div>
-            <span className="eyebrow">Useful every day</span>
-            <h2 id="tools-heading">Practical tools, ready when you need them.</h2>
-            <p>Check prayer times, read Quran, explore duas and use more free tools built for everyday Muslim life.</p>
-            <Link className="btn btn-primary" href="/tools">See all tools →</Link>
-          </div>
-          <div className="editorial-tool-links">
-            <Link href="/tools/prayer-times">Prayer times <span>→</span></Link>
-            <Link href="/tools/quran">Quran reader <span>→</span></Link>
-            <Link href="/tools/duas">Dua library <span>→</span></Link>
-            <Link href="/tools/ingredient-checker">Ingredient checker <span>→</span></Link>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

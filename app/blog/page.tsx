@@ -115,8 +115,6 @@ export default async function Page() {
           <div className="blog-section blog-foot-copy">
             <p>
               Use these guides to plan and explore, and check time-sensitive details directly before you visit.
-              For practical help with prayer, Quran and everyday questions, explore our{" "}
-              <Link className="link-inline" href="/tools">free tools</Link>.
             </p>
           </div>
         </div>

@@ -19,9 +19,6 @@ import { SectionDivider } from "@/components/blog/section-divider";
 import { ShareRow } from "@/components/blog/share-row";
 import { BlogReadTracker } from "@/components/blog/blog-read-tracker";
 import { isUnoptimizedImageSrc } from "@/lib/img";
-import { LeadInline } from "@/components/lead-capture/lead-inline";
-import { LeadCapturePopup } from "@/components/lead-capture/lead-capture-popup";
-import { leadInlineIndex } from "@/lib/lead-placement";
 import { BlogSocialEmbed } from "@/components/blog/social-embed";
 
 export async function generateStaticParams() {
@@ -74,9 +71,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const author = await resolveBlogAuthor(p);
   const n = p.sections.length;
   const pqIndex = p.pullQuote ? Math.min(1, n - 1) : -1; // pull-quote after this section
-  const leadIndex = p.leadVertical ? leadInlineIndex(n, -1, -1) : -1;
 
-  const ads = articleAdPlan(p.sections, [leadIndex, pqIndex], !!p.noindex);
+  const ads = articleAdPlan(p.sections, [pqIndex], !!p.noindex);
 
   return (
     <>
@@ -180,10 +176,6 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
                 {i === pqIndex && p.pullQuote && <PullQuote text={p.pullQuote} by={p.pullQuoteBy} />}
 
-                {i === leadIndex && p.leadVertical && (
-                  <LeadInline vertical={p.leadVertical} surface="blog" />
-                )}
-                {i === 0 && p.leadVertical && <LeadCapturePopup vertical={p.leadVertical} />}
 
               </Fragment>
             ))}
@@ -207,10 +199,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
           <div className="article-cta">
             <strong>Keep exploring</strong>
-            <p>Find more practical guides and free tools for Muslim life in Singapore.</p>
+            <p>Read more guides to halal food and Muslim life in Singapore.</p>
             <div className="flex g10 wrap">
-              <Link className="btn btn-primary btn-sm" href="/blog">Browse all guides</Link>
-              <Link className="btn btn-outline btn-sm" href="/tools">Explore free tools</Link>
+              <Link prefetch={false} className="btn btn-primary btn-sm" href="/blog">Browse all guides</Link>
             </div>
           </div>
 

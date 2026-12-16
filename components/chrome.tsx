@@ -1,11 +1,9 @@
 "use client";
 
 /* Humble Halal — app chrome (ported from app.jsx): TopNav, BottomNav, Footer,
-   PrayerStrip, Onboarding, CertifiedToggle. */
+   Onboarding, CertifiedToggle. */
 import { useCallback, useEffect, useRef, useState } from "react";
-import { HHData } from "@/lib/data";
 import { REGIONS, townsInRegion } from "@/lib/sg-locations";
-import { haversineKm } from "@/lib/geo";
 import { SITE } from "@/lib/seo";
 import { allCategories } from "@/lib/blog-categories";
 import { track } from "@/lib/analytics";
@@ -31,204 +29,6 @@ export function CertifiedToggle({ compact }: { compact?: boolean }) {
         <span className="cert-knob" />
       </span>
     </button>
-  );
-}
-
-/* ---------------- PRAYER TIMES + NEAREST MOSQUE STRIP ---------------- */
-type PrayerRow = { name: string; time: string; mins?: number };
-
-// Minutes-since-midnight for a row (uses the API's `mins`, else derives from the
-// SG ordering: Subuh/Syuruk are AM, the rest PM).
-function rowMins(t: PrayerRow, i: number): number {
-  if (typeof t.mins === "number") return t.mins;
-  const [hS, mS] = t.time.split(":");
-  const h = parseInt(hS, 10) || 0;       // parseInt tolerates a trailing " am"/" pm"
-  const m = parseInt(mS, 10) || 0;
-  return ((h % 12) + (i >= 2 ? 12 : 0)) * 60 + m;
-}
-function sgNowMins(): number {
-  try {
-    const s = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Singapore", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date());
-    const [h, m] = s.split(":").map(Number);
-    return h * 60 + m;
-  } catch {
-    const d = new Date();
-    return d.getHours() * 60 + d.getMinutes();
-  }
-}
-// Next PRAYER for "now" (skip Syuruk/sunrise at index 1; wrap to Subuh after Isyak).
-function computeNextIndex(times: PrayerRow[]): number {
-  const now = sgNowMins();
-  const candidates = times.map((_, i) => i).filter((i) => i !== 1);
-  for (const i of candidates) if (rowMins(times[i], i) > now) return i;
-  return candidates[0] ?? 0;
-}
-
-export function PrayerStrip({
-  open,
-  setOpen,
-}: {
-  open: boolean;
-  setOpen: (v: boolean) => void;
-}) {
-  const { state, navigate, ramadan, toggleRamadan, ramadanModeEnabled } = useApp();
-  const fallback = HHData.prayerTimes;
-  const [pt, setPt] = useState<{ date: string; hijri: string; times: PrayerRow[] }>(fallback);
-  const [nextIndex, setNextIndex] = useState(fallback.nextIndex);
-
-  // Fetch today's real Singapore times (MUIS method) once on mount.
-  useEffect(() => {
-    let alive = true;
-    fetch("/api/prayer-times")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => { if (alive && d?.ok && Array.isArray(d.times) && d.times.length) setPt({ date: d.date, hijri: d.hijri, times: d.times }); })
-      .catch(() => {});
-    return () => { alive = false; };
-  }, []);
-
-  // Recompute the next prayer from the current time (and refresh each minute).
-  useEffect(() => {
-    const update = () => setNextIndex(computeNextIndex(pt.times));
-    update();
-    const id = setInterval(update, 60_000);
-    return () => clearInterval(id);
-  }, [pt]);
-
-  // Nearest mosque via geolocation (was hardcoded to mosques[0], so it always
-  // showed Masjid Sultan). Silent when location is already permitted; otherwise
-  // the button asks for it on click.
-  const [nearest, setNearest] = useState<{ name: string; area: string; km: number } | null>(null);
-  const [locating, setLocating] = useState(false);
-  const findNearest = useCallback(() => {
-    if (typeof navigator === "undefined" || !("geolocation" in navigator)) { navigate("map", { show: "mosques" }); return; }
-    setLocating(true);
-    navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        const me = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-        // Stabilise: if we computed a nearest recently and the user hasn't moved
-        // far, keep it — so GPS jitter can't flip between two similarly-close
-        // mosques on every reload (the "sometimes changes" issue).
-        try {
-          const c = JSON.parse(localStorage.getItem("hh_nearest_mosque") || "null");
-          if (c && Date.now() - c.at < 6 * 3600e3 && haversineKm(me, { lat: c.lat, lng: c.lng }) < 0.15) {
-            setNearest({ name: c.name, area: c.area, km: c.km }); setLocating(false); return;
-          }
-        } catch { /* ignore cache */ }
-        let best: { name: string; area: string; km: number } | null = null;
-        for (const m of HHData.mosques) {
-          if (!m.coords) continue;
-          const km = haversineKm(me, m.coords);
-          if (!best || km < best.km) best = { name: m.name, area: m.area, km };
-        }
-        setNearest(best);
-        try { if (best) localStorage.setItem("hh_nearest_mosque", JSON.stringify({ ...best, lat: me.lat, lng: me.lng, at: Date.now() })); } catch { /* ignore */ }
-        setLocating(false);
-      },
-      () => { setLocating(false); navigate("map", { show: "mosques" }); },
-      { enableHighAccuracy: true, timeout: 8000 },
-    );
-  }, [navigate]);
-  // Show the last-known nearest mosque instantly on load (stable across reloads).
-  useEffect(() => {
-    try { const c = JSON.parse(localStorage.getItem("hh_nearest_mosque") || "null"); if (c?.name) setNearest({ name: c.name, area: c.area, km: c.km }); } catch { /* ignore */ }
-  }, []);
-  useEffect(() => {
-    const nav = typeof navigator !== "undefined" ? navigator : undefined;
-    if (!nav?.permissions?.query) return;
-    nav.permissions.query({ name: "geolocation" as PermissionName }).then((p) => { if (p.state === "granted") findNearest(); }).catch(() => {});
-  }, [findNearest]);
-
-  const next = pt.times[nextIndex] ?? pt.times[0];
-  if (state.prefs && state.prefs.prayerHidden) return null;
-  return (
-    <>
-    <div className={`prayer-strip ${open ? "open" : ""}`}>
-      <div className="hh-wrap prayer-strip-bar">
-        <button
-          className="prayer-lead"
-          onClick={() => setOpen(!open)}
-          aria-expanded={open}
-          aria-label={`${next.name} ${next.time}, next prayer — open prayer times`}
-        >
-          <span className="prayer-ico">
-            <Icon name="mosque" size={17} />
-          </span>
-          <span className="prayer-next">
-            <strong>
-              {next.name} {next.time}
-            </strong>
-            <span className="prayer-sub">next prayer</span>
-          </span>
-          <Icon name="chevdown" size={16} className={`prayer-caret ${open ? "up" : ""}`} />
-        </button>
-        <button
-          className="prayer-mosque"
-          onClick={() => (nearest ? navigate("map", { show: "mosques" }) : findNearest())}
-          aria-label={nearest ? `${nearest.name}, ${nearest.km.toFixed(1)} km — nearest mosque, open map` : "Find masjid near you — nearest mosque"}
-        >
-          <Icon name="pin" size={15} />{" "}
-          <span>
-            {locating ? (
-              <strong>Locating…</strong>
-            ) : nearest ? (
-              <><strong>{nearest.name}</strong> · {nearest.km.toFixed(1)} km</>
-            ) : (
-              <strong>Find masjid near you</strong>
-            )}
-          </span>
-        </button>
-      </div>
-      {open && (
-        <div className="hh-wrap prayer-expand">
-          <div className="prayer-times">
-            {pt.times.map((t, i) => (
-              <div key={t.name} className={`prayer-cell ${i === nextIndex ? "now" : ""}`}>
-                <span className="pc-name">{t.name}</span>
-                <span className="pc-time">{t.time}</span>
-              </div>
-            ))}
-          </div>
-          <div className="prayer-foot">
-            <span className="faint">{pt.hijri} · times for Singapore</span>
-            <div className="flex g8 center">
-              <button className="btn btn-soft btn-sm" onClick={() => navigate("map", { show: "mosques" })}>
-                <Icon name="mosque" size={15} /> Mosques near me
-              </button>
-              <button className="btn btn-ghost btn-sm" onClick={() => setOpen(false)}>
-                Hide
-              </button>
-            </div>
-          </div>
-          {ramadanModeEnabled && (
-            <button
-              className={`ramadan-toggle ${ramadan ? "on" : ""}`}
-              onClick={toggleRamadan}
-              aria-pressed={ramadan}
-            >
-              <span className="flex g8 center">
-                <Icon name="crescent" size={16} /> Ramadan mode — iftar &amp; open-late spots
-              </span>
-              <span className="cert-switch">
-                <span className="cert-knob" />
-              </span>
-            </button>
-          )}
-        </div>
-      )}
-    </div>
-    {ramadanModeEnabled && ramadan && (
-      <div className="ramadan-bar">
-        <div className="hh-wrap">
-          <span className="flex g8 center">
-            <Icon name="crescent" size={16} /> <strong>Ramadan mode</strong> · iftar deals, bazaars &amp; open-late spots
-          </span>
-          <button className="btn btn-sm" onClick={() => navigate("blog")}>
-            Read Ramadan guides <Icon name="arrow" size={15} />
-          </button>
-        </div>
-      </div>
-    )}
-    </>
   );
 }
 
@@ -404,8 +204,7 @@ export function TopNav() {
   const { navigate } = useApp();
   const links = [
     { id: "blog", label: "Guides" },
-    { id: "tools", label: "Tools" },
-    { id: "mosques", label: "Mosques" },
+    { id: "contact", label: "Contact" },
     { id: "about", label: "About" },
   ];
   return (
@@ -440,7 +239,7 @@ export function MobileBar() {
   useEffect(() => {
     document.documentElement.toggleAttribute("data-blocking-overlay", open);
     const background = Array.from(document.querySelectorAll<HTMLElement>(
-      "#main-content, .prayer-strip, .hh-tabbar, .hh-footer, .hh-topnav",
+      "#main-content, .hh-tabbar, .hh-footer, .hh-topnav",
     ));
     background.forEach((node) => { node.inert = open; });
     return () => {
@@ -456,13 +255,11 @@ export function MobileBar() {
   // Mobile primary nav — keep parity with desktop TopNav.
   const links: [string, string, string][] = [
     ["blog", "Guides", "doc"],
-    ["tools", "Tools", "grid"],
-    ["mosques", "Mosques", "mosque"],
+    ["home", "Home", "home"],
     ["about", "About", "heart"],
   ];
   const more: [string, string, string][] = [
-    ["prayer-rooms", "Prayer rooms & musollahs", "mosque"],
-    ["is-halal", "Is it halal?", "search"],
+    ["faq", "FAQ", "doc"],
     ["contact", "Contact us", "mail"],
   ];
 
@@ -548,8 +345,8 @@ export function BottomNav() {
   const tabs = [
     { id: "home", icon: "home", label: "Home" },
     { id: "blog", icon: "doc", label: "Guides" },
-    { id: "tools", icon: "grid", label: "Tools" },
-    { id: "mosques", icon: "mosque", label: "Mosques" },
+    { id: "about", icon: "heart", label: "About" },
+    { id: "contact", icon: "mail", label: "Contact" },
   ];
   return (
     <nav className="hh-tabbar" aria-label="Primary mobile">
@@ -599,7 +396,6 @@ function FooterSection({ title, cloud, children }: { title: string; cloud?: bool
 
 export function Footer() {
   const { navigate, t } = useApp();
-  // Five balanced columns (≤6 links each) so the footer reads short + organised.
   // "Halal disclaimer" lives in the legal row only (it was duplicated here).
   // Labels are i18n keys resolved via t() so the footer follows the EN/BM toggle
   // like the header nav (previously the whole footer was hardcoded English).
@@ -608,16 +404,7 @@ export function Footer() {
       "Explore",
       [
         ["All guides", "blog"],
-        ["Halal questions", "is-halal"],
-        ["Islamic tools", "tools"],
-      ],
-    ],
-    [
-      "Useful links",
-      [
-        ["Prayer times", "tools"],
-        ["Mosques", "mosques"],
-        ["Prayer rooms", "prayer-rooms"],
+        ["Home", "home"],
       ],
     ],
     [
@@ -636,7 +423,7 @@ export function Footer() {
           <div className="hh-footer-brand">
             <div>
               <Logo light onClick={() => navigate("home")} />
-              <p className="hh-footer-intro">Halal guides, Muslim life stories and practical tools for Singapore.</p>
+              <p className="hh-footer-intro">Independent guides to halal food and Muslim life in Singapore.</p>
             </div>
             <address className="hh-footer-addr">
               <span>{t("footer.operatedBy")} <strong>{SITE.org.legalName}</strong></span>
@@ -665,7 +452,7 @@ export function Footer() {
           <FooterSection title="Browse guides" cloud>
             {allCategories().slice(0, 6).map((c) => (
               <li key={c.slug}>
-                <Link href={`/blog/category/${c.slug}`}>{c.name}</Link>
+                <Link prefetch={false} href={`/blog/category/${c.slug}`}>{c.name}</Link>
               </li>
             ))}
             <li><Link href="/blog">All guides</Link></li>

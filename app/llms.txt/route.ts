@@ -14,10 +14,6 @@ Humble Halal is an informational publication for readers in Singapore. It does n
 ## Key pages
 - [Home](${SITE.url}/)
 - [Guides and stories](${SITE.url}/blog)
-- [Free Islamic tools](${SITE.url}/tools)
-- [Prayer times](${SITE.url}/tools/prayer-times)
-- [Quran reader](${SITE.url}/tools/quran)
-- [Mosques in Singapore](${SITE.url}/mosques)
 - [About](${SITE.url}/about)
 
 ## Recent guides

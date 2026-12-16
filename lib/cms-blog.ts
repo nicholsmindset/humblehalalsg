@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 
 import { createReader } from "@keystatic/core/reader";
 import keystaticConfig from "../keystatic.config";
@@ -76,14 +77,15 @@ export async function cmsPosts(): Promise<BlogPost[]> {
 }
 
 /** CMS posts override a legacy post with the same slug, enabling gradual migration. */
-export async function allBlogPosts(): Promise<BlogPost[]> {
+// Deduplicate CMS reads within one render without caching across publication dates.
+export const allBlogPosts = cache(async function allBlogPosts(): Promise<BlogPost[]> {
   const merged = new Map(allLegacyPosts().map((post) => [post.slug, post]));
   for (const post of await cmsPosts()) merged.set(post.slug, post);
   return [...merged.values()]
     .filter((post) => post.category !== "muslim-travel")
     .map(currentEditorialPost)
     .sort((a, b) => b.datePublished.localeCompare(a.datePublished));
-}
+});
 
 export async function getBlogPost(slug: string): Promise<BlogPost | undefined> {
   return (await allBlogPosts()).find((post) => post.slug === slug);

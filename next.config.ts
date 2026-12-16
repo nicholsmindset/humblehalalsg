@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 import { withSentryConfig } from "@sentry/nextjs";
 import { withWorkflow } from "workflow/next";
-import { seoRedirects, seoRewrites } from "./lib/redirects";
+import { seoRedirects } from "./lib/redirects";
 
 // Security headers applied to every route (security audit H5). The CSP is kept
 // deliberately conservative — it sets ONLY the directives that have no fallback
@@ -75,12 +75,12 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
-  // Flat-URL migration (301s) + the cuisine/category rewrite — see lib/redirects.ts.
+  // Retain editorial aliases. Old calculator and directory URLs have no equivalent.
   async redirects() {
-    return seoRedirects();
-  },
-  async rewrites() {
-    return seoRewrites();
+    return [
+      { source: "/subscribe", destination: "/blog", permanent: true },
+      ...seoRedirects().filter(({ destination }) => destination.startsWith("/blog/") || destination.endsWith(".pdf")),
+    ];
   },
   images: {
     remotePatterns: [

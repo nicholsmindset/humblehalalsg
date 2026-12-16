@@ -16,7 +16,7 @@ export function CategoryChips({ posts, activeSlug }: { posts: BlogPost[]; active
         if (count === 0) return null;
         const active = c.slug === activeSlug;
         return (
-          <Link
+          <Link prefetch={false}
             key={c.slug}
             href={`/blog/category/${c.slug}`}
             className={`blog-cat-chip${active ? " is-active" : ""}`}

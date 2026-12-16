@@ -5,9 +5,9 @@ export const SITE = {
   name: "Humble Halal",
   shortName: "Humble Halal",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.humblehalal.com",
-  tagline: "Halal guides and tools for Singapore",
+  tagline: "Halal food and Muslim life in Singapore",
   description:
-    "Practical halal food guides, Muslim life stories and free Islamic tools for Singapore.",
+    "Independent guides to halal food, neighbourhoods and Muslim life in Singapore.",
   locale: "en_SG",
   twitter: "@humblehalalsg",
   // Brand palette — single source of truth so the manifest, viewport theme-color

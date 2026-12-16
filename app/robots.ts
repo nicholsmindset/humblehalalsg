@@ -26,7 +26,6 @@ const DISALLOW = [
   "/e/",                            // short-link redirect
   "/i/",                            // invite/short-link redirect
   "/r/",                            // short-link redirect
-  "/tools/quran/search",            // search endpoint
   "/*?",                            // faceted / tracking query strings
 ];
 

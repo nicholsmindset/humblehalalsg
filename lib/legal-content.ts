@@ -39,14 +39,14 @@ export const legalDocs: Record<string, LegalDoc> = {
         bullets: [
           "Email address and signup source — if you previously used a guide signup form.",
           "Name and email — when you contact us or previously used a retired business feature.",
-          "Approximate location — only when you use a location-based tool and grant permission.",
+          "Approximate location — only where you previously granted permission for a location-based tool.",
           "Usage preferences and consent choices — stored locally in your browser.",
         ],
       },
       {
         h2: "How we use it",
         bullets: [
-          "To publish guides and operate free tools.",
+          "To publish and maintain editorial guides.",
           "To respond to contact messages and correction requests.",
           "To retain and resolve records from retired business and transaction features where necessary.",
           "We do not sell your personal data.",
@@ -63,7 +63,7 @@ export const legalDocs: Record<string, LegalDoc> = {
           "Stripe — records and administration for transactions made before paid features were retired.",
           "Supabase — database and storage for remaining or historical account data.",
           "Vercel — website hosting.",
-          "OneMap (Singapore Land Authority) and OpenStreetMap — location tools where used.",
+          "OneMap (Singapore Land Authority) and OpenStreetMap — previous location tools.",
         ],
       },
       {
@@ -127,7 +127,7 @@ export const legalDocs: Record<string, LegalDoc> = {
           "We collect, use and disclose personal data only for the limited purposes you would reasonably expect, and we seek your consent where required. Those purposes are:",
         ],
         bullets: [
-          "Publishing guides and operating free tools.",
+          "Publishing and maintaining editorial guides.",
           "Sending account and contact emails you asked for.",
           "Responding to contact messages and correction requests.",
           "Resolving records and obligations from retired features.",
@@ -195,13 +195,13 @@ export const legalDocs: Record<string, LegalDoc> = {
       {
         h2: "What Humble Halal is",
         body: [
-          "Humble Halal publishes guides and offers free tools for Muslim life in Singapore. We are not a halal certifier. For certification, check the official MUIS HalalSG register and verify current details before relying on an article — see our Halal Disclaimer.",
+          "Humble Halal publishes guides for Muslim life in Singapore. We are not a halal certifier. For certification, check the official MUIS HalalSG register and verify current details before relying on an article — see our Halal Disclaimer.",
         ],
       },
       {
         h2: "Information & accuracy",
         body: [
-          "Articles and tool information can become outdated or contain errors. We make reasonable efforts to keep it accurate but do not guarantee it. Contact us if you spot a correction. Verify restaurant details and halal certification with the business and MUIS before visiting.",
+          "Articles can become outdated or contain errors. We make reasonable efforts to keep it accurate but do not guarantee it. Contact us if you spot a correction. Verify restaurant details and halal certification with the business and MUIS before visiting.",
         ],
       },
       {
@@ -227,7 +227,7 @@ export const legalDocs: Record<string, LegalDoc> = {
       {
         h2: "Service providers",
         body: [
-          "We rely on third-party providers to operate the site, including Beehiiv and Resend (email), Supabase (data), Vercel (hosting) and OneMap/OpenStreetMap (location tools). Stripe may process historical transaction records. Your use of features that involve these providers may also be subject to their terms.",
+          "We rely on third-party providers to operate the site, including Beehiiv and Resend (email), Supabase (data), Vercel (hosting). OneMap/OpenStreetMap supported the former location tools. Stripe may process historical transaction records. Your use of features that involve these providers may also be subject to their terms.",
         ],
       },
       {

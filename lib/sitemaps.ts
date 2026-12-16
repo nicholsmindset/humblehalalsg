@@ -3,36 +3,11 @@
    type and no single file approaches Google's 50k-URL limit. Served by explicit
    route handlers (app/sitemap.xml + app/sitemap/[seg]) rather than the metadata
    convention, which does not emit an index alongside generateSitemaps. */
-import { getDirectory } from "@/lib/directory";
-import { getEvents } from "@/lib/events-source";
-import { allSeoPages, seoPageIndexable, seoPagePath } from "@/lib/seo-pages";
-import { allEventSeoPages, eventSeoPath } from "@/lib/event-seo-pages";
-import { allBrandsMerged } from "@/lib/cms-brands";
-import { approvedVerdictSummaries } from "@/lib/verdicts-data";
-import { allComparePairs } from "@/lib/brand-compare";
-import { waktuSolatSitemapPaths } from "@/lib/waktu-solat";
-import { MS_PAGES } from "@/lib/ms-pages";
-import { profiledHawkerIds } from "@/lib/hawker-content";
 import { allBlogPosts } from "@/lib/cms-blog";
 import { allCategories } from "@/lib/blog-categories";
-import { TOOLS } from "@/lib/tools";
-import { SURAHS } from "@/lib/tools/surahs";
-import { indexableIngredients, ingredientSlug } from "@/lib/tools/ingredients";
-import { indexableHubs } from "@/lib/tools/ingredient-hubs";
-import { profiledMosqueSlugs, mosqueProfile } from "@/lib/mosque-content";
-import { getMosqueOverlays } from "@/lib/cms-mosques";
-import { getHawkerCentres } from "@/lib/hawker";
-import { getServerFlags } from "@/lib/feature-flags";
 import { SITE } from "@/lib/seo";
 
-export const SITEMAP_SEGMENTS = [
-  "core",
-  "brands",
-  "blog",
-  "tools",
-  "weddings",
-  "mosques",
-] as const;
+export const SITEMAP_SEGMENTS = ["core", "blog"] as const;
 
 export type SitemapSegment = (typeof SITEMAP_SEGMENTS)[number];
 
@@ -58,23 +33,8 @@ export function sitemapDate(value?: string | null): string | undefined {
 }
 
 const PUBLIC_STATIC = [
-  "/",
-  "/mosques",
-  "/prayer-rooms",
-  "/tools",
-  "/is-halal",
-  "/blog",
-  "/ramadan",
-  "/about",
-  "/contact",
-  "/faq",
-  "/guides",
-  "/disclaimer",
-  "/terms",
-  "/privacy",
-  "/pdpa",
-  "/cookies",
-  "/accessibility",
+  "/", "/blog", "/about", "/contact", "/faq", "/disclaimer",
+  "/terms", "/privacy", "/pdpa", "/cookies", "/accessibility",
 ];
 
 /** URLs for one sitemap segment. Unknown segments return []. */
@@ -88,99 +48,11 @@ export async function segmentUrls(seg: string): Promise<SitemapUrl[]> {
         changefreq: path === "/" ? "daily" : "weekly",
         priority: path === "/" ? 1 : 0.7,
       }));
-      // Waktu Solat hub + 12 monthly pages: daily-changing content, the site's
-      // highest-volume untapped keyword — hub gets top-tier priority.
-      const waktuEntries: SitemapUrl[] = waktuSolatSitemapPaths().map((path, i) => ({
-        loc: `${base}${path}`,
-        changefreq: i === 0 ? "daily" : "weekly",
-        priority: i === 0 ? 0.9 : 0.6,
-      }));
-      // Malay translation pairs (/ms/*) — the EN counterparts are already in
-      // PUBLIC_STATIC; hreflang on both sides links the pair.
-      const msEntries: SitemapUrl[] = MS_PAGES.filter((p) => p.path === "/ms/ramadan").map((p) => ({
-        loc: `${base}${p.path}`,
-        changefreq: "weekly",
-        priority: 0.6,
-      }));
-      // Cert-changes changelog is noindex until ≥10 logged events — keep it out
-      // of the sitemap until then (same mixed-signal rule as thin SEO pages).
-      return [...staticEntries, ...waktuEntries, ...msEntries];
+      return staticEntries;
     }
-
-    case "businesses": {
-      const listings = await getDirectory();
-      return listings.map((l) => ({
-        loc: `${base}/business/${l.slug}`,
-        lastmod: sitemapDate(l.updatedAt),
-        changefreq: "weekly",
-        priority: 0.8,
-        image: l.image || undefined,
-      }));
-    }
-
-    case "areas": {
-      // Only indexable SEO place-pages — thin ones below the real-listing
-      // threshold carry robots:noindex, so listing them would be a mixed signal.
-      const listings = await getDirectory();
-      return allSeoPages()
-        .filter((p) => seoPageIndexable(p, listings))
-        .map((p) => ({
-          // Canonical public path (flat-URL migration): /halal-food/[location]
-          // for places, top-level for cuisine/cat, /halal/[slug] for the rest.
-          loc: `${base}${seoPagePath(p)}`,
-          changefreq: "weekly",
-          priority: 0.7,
-        }));
-    }
-
-    case "brands": {
-      const fileBrands = await allBrandsMerged();
-      const brandEntries: SitemapUrl[] = fileBrands.map((b) => ({
-        loc: `${base}/is-halal/${b.slug}`,
-        changefreq: "monthly",
-        priority: 0.6,
-        image: b.logo || undefined,
-      }));
-      // Approved AI-drafted verdicts render at the same /is-halal/[slug] route
-      // (generateStaticParams already merges them) but were missing here, so
-      // newly-approved pages never reached crawlers. Off-flag / no-DB → [].
-      const fileSlugSet = new Set(fileBrands.map((b) => b.slug));
-      const verdictEntries: SitemapUrl[] = (await approvedVerdictSummaries())
-        .filter((v) => !fileSlugSet.has(v.slug))
-        .map((v) => ({
-          loc: `${base}/is-halal/${v.slug}`,
-          lastmod: sitemapDate(v.date_reviewed),
-          changefreq: "monthly",
-          priority: 0.6,
-        }));
-      // Curated head-to-head comparison pages (static pairs; both sides exist).
-      const compareEntries: SitemapUrl[] = (await allComparePairs()).map((p) => ({
-        loc: `${base}/is-halal/compare/${p.pairSlug}`,
-        changefreq: "monthly",
-        priority: 0.6,
-      }));
-      return [...brandEntries, ...verdictEntries, ...compareEntries];
-    }
-
-    case "events": {
-      const eventsList = await getEvents();
-      const eventEntries: SitemapUrl[] = eventsList.map((e) => ({
-        loc: `${base}/events/${e.slug}`,
-        lastmod: sitemapDate(e.updatedAt),
-        changefreq: "weekly",
-        priority: 0.6,
-        image: e.img || undefined,
-      }));
-      const eventSeoEntries: SitemapUrl[] = allEventSeoPages().map((p) => ({
-        loc: `${base}${eventSeoPath(p)}`,
-        changefreq: "weekly",
-        priority: 0.7,
-      }));
-      return [...eventEntries, ...eventSeoEntries];
-    }
-
     case "blog": {
-      const blogEntries: SitemapUrl[] = (await allBlogPosts())
+      const posts = await allBlogPosts();
+      const blogEntries: SitemapUrl[] = posts
         .filter((p) => !p.noindex) // per-post noindex override drops it from the sitemap too
         .map((p) => ({
           loc: `${base}/blog/${p.slug}`,
@@ -189,103 +61,13 @@ export async function segmentUrls(seg: string): Promise<SitemapUrl[]> {
           priority: 0.7,
           image: p.image || undefined,
         }));
-      const blogCatEntries: SitemapUrl[] = allCategories().map((c) => ({
+      const blogCatEntries: SitemapUrl[] = allCategories().filter((c) => posts.some((p) => !p.noindex && p.category === c.slug)).map((c) => ({
         loc: `${base}/blog/category/${c.slug}`,
         changefreq: "weekly",
         priority: 0.6,
         image: c.heroImage || undefined,
       }));
       return [...blogEntries, ...blogCatEntries];
-    }
-
-    case "tools": {
-      const toolEntries: SitemapUrl[] = TOOLS.filter((t) => t.live && !t.href).map((t) => ({
-        loc: `${base}/tools/${t.slug}`,
-        changefreq: "monthly",
-        priority: 0.7,
-      }));
-      const quranEntries: SitemapUrl[] = SURAHS.map((s) => ({
-        loc: `${base}/tools/quran/${s.n}`,
-        changefreq: "yearly",
-        priority: 0.6,
-      }));
-      // Indexable ingredient detail pages (only quality-gated ones; alt slugs 301).
-      const ingredientEntries: SitemapUrl[] = indexableIngredients().map((a) => ({
-        loc: `${base}/tools/ingredient-checker/${ingredientSlug(a)}`,
-        lastmod: sitemapDate(a.lastReviewed),
-        changefreq: "monthly",
-        priority: 0.6,
-      }));
-      // Qualifying ingredient category hubs (thin hubs are noindex + excluded).
-      const hubEntries: SitemapUrl[] = [
-        { loc: `${base}/tools/ingredient-checker/categories`, changefreq: "monthly", priority: 0.5 },
-        ...indexableHubs().map((h) => ({
-          loc: `${base}/tools/ingredient-checker/categories/${h.slug}`,
-          changefreq: "monthly" as const,
-          priority: 0.5,
-        })),
-      ];
-      return [...toolEntries, ...quranEntries, ...ingredientEntries, ...hubEntries];
-    }
-
-    case "weddings":
-      // Hub 2 — wedding/catering vertical (static editorial + directory pages).
-      return [
-        "/malay-wedding-singapore",
-        "/malay-wedding-packages-singapore",
-        "/malay-wedding-venues-singapore",
-        "/halal-catering-singapore",
-        "/halal-wedding-catering-singapore",
-        "/malay-catering-singapore",
-        "/halal-buffet-catering-singapore",
-        "/wedding-buffet-catering-singapore",
-        "/event-spaces-singapore",
-        "/wedding-venues-singapore",
-        "/pelamin-wedding-dais-singapore",
-        "/malay-bridal-makeup-artists-singapore",
-        "/wedding-bridal-car-rental-singapore",
-        "/malay-wedding-photography-singapore",
-        "/mas-kahwin-guide-singapore",
-        "/hantaran-dulang-guide-singapore",
-        "/baju-nikah-attire-singapore",
-        "/malay-wedding-attire-baju-guide",
-        "/aqiqah-kenduri-catering-singapore",
-      ].map((path) => ({ loc: `${base}${path}`, changefreq: "weekly", priority: 0.7 }));
-
-    case "mosques": {
-      // Only PROFILED mosques get an indexable detail page (thin-content gate).
-      // image = a CMS/real photo when provided (overlay or profile), else the
-      // branded per-mosque OG card route (itself a 1200×630 PNG) so every mosque
-      // URL carries an image.
-      const overlays = await getMosqueOverlays();
-      return profiledMosqueSlugs().map((slug) => ({
-        loc: `${base}/mosques/${slug}`,
-        changefreq: "weekly",
-        priority: 0.6,
-        image: overlays.get(slug)?.image || mosqueProfile(slug)?.image || `/mosques/${slug}/opengraph-image`,
-      }));
-    }
-
-    case "hawker": {
-      // The /hawker hub + /hawker/[centre] pages are live & indexable but were
-      // absent from the sitemap (audit hawker-01). Flag-gated like the pages
-      // themselves (notFound when hawkerFinder is off), so emit nothing when off.
-      if (!(await getServerFlags()).hawkerFinder) return [];
-      const centres = await getHawkerCentres();
-      // Only PROFILED centres get an indexable page (hand-written content gate,
-      // mirroring mosques) — the thin rest carry noindex, so listing them here
-      // would be a mixed signal.
-      const profiled = new Set(profiledHawkerIds());
-      return [
-        { loc: `${base}/hawker`, changefreq: "weekly", priority: 0.6 },
-        ...centres
-          .filter((c) => profiled.has(c.id))
-          .map((c) => ({
-            loc: `${base}/hawker/${c.id}`,
-            changefreq: "weekly" as ChangeFreq,
-            priority: 0.6,
-          })),
-      ];
     }
 
     default:
