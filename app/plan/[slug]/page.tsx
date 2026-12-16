@@ -40,10 +40,7 @@ export async function generateMetadata({ params }: Props) {
         ? (await allBlogPosts()).find(
             (p) => p.slug === "ramadan-singapore-2026-guide" && !p.noindex,
           )?.image
-        : slug === "breakfast"
-          ? post?.sections.find((s) => s.image?.endsWith("arabstreet.webp"))
-              ?.image || post?.image
-          : post?.image,
+        : post?.image,
     path: href(slug),
     index: slug !== "my-list",
   });
@@ -271,16 +268,12 @@ export default async function Page({ params }: Props) {
   const [title, , source] = pages[slug],
     posts = (await allBlogPosts()).filter((p) => !p.noindex),
     post = posts.find((p) => p.slug === source);
-  const secondary =
-    slug === "breakfast"
-      ? post?.sections.find((s) => s.image?.endsWith("arabstreet.webp"))
-      : undefined;
   const photo =
     slug === "ramadan-2027"
       ? posts.find((p) => p.slug === "ramadan-singapore-2026-guide")
       : post;
-  const image = secondary?.image || photo?.image,
-    credit = secondary?.caption || photo?.imageCredit;
+  const image = photo?.image,
+    credit = photo?.imageCredit;
   const showPhoto =
     !!image &&
     !["my-list", "outlet-checks", "buffets", "catering"].includes(slug);
@@ -321,7 +314,7 @@ export default async function Page({ params }: Props) {
               <CoverImage
                 lead
                 src={image}
-                alt={secondary?.imageAlt || photo?.imageAlt || title}
+                alt={photo?.imageAlt || title}
                 sizes="(max-width:720px) 100vw,540px"
               />
             </div>

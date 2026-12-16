@@ -4,12 +4,9 @@ category: cuisines
 tags:
 - Fine dining
 - Food guides
-image: /blog/editorial/legacy/diagram-plating.webp
-imageAlt: Annotated tasting plate with crayfish, green asparagus spears and a base of gazpacho
-imageCredit: Crayfish, asparagus and gazpacho on a plate by Jacques Lameloise illustrate the composition of
-  a tasting course. Photograph by Jacques Lameloise, edited by Arnaud 25 · CC BY-SA 3.0. Layout and annotations
-  by Humble Halal. Adaptation licensed under CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jacques_Lameloise,_escab%C3%A8che_d%27%C3%A9crevisses_sur_gaspacho_d%27asperge_et_cresson.jpg
-  https://creativecommons.org/licenses/by-sa/3.0/
+image: /blog/editorial/covers/fine-dining.webp
+imageAlt: Seared fish on asparagus with herb oil
+imageCredit: Humble Halal editorial illustration created with ChatGPT Images.
 title: A halal fine dining budget for two in Singapore
 status: published
 dateModified: '2026-12-16'
@@ -19,6 +16,9 @@ answer: For an anniversary dinner, ask for a quote for two people, including any
 readMins: 2
 sections:
 - h2: Build the anniversary bill
+  image: "/blog/editorial/legacy/diagram-plating.webp"
+  imageAlt: "Annotated tasting plate with crayfish, green asparagus spears and a base of gazpacho"
+  caption: "Crayfish, asparagus and gazpacho on a plate by Jacques Lameloise illustrate the composition of a tasting course. Photograph by Jacques Lameloise, edited by Arnaud 25 · CC BY-SA 3.0. Layout and annotations by Humble Halal. Adaptation licensed under CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jacques_Lameloise,_escab%C3%A8che_d%27%C3%A9crevisses_sur_gaspacho_d%27asperge_et_cresson.jpg https://creativecommons.org/licenses/by-sa/3.0/"
   body:
   - For an example S$95 menu, two guests start at S$190. Two S$18 drink pairings and one S$12 anniversary plate
     bring the subtotal to S$238. If a S$50 deposit is credited, S$188 remains before any further charges. The

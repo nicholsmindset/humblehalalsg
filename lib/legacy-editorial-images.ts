@@ -68,11 +68,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "halal-korean-bbq-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/grill.webp",
-      "imageAlt": "Glowing charcoal set into a Korean barbecue table before the grate is placed",
-      "imageCredit": "A Korean barbecue table in Seoul shows how the heat source sits inside the table. Photograph by lazy fri13th · CC BY 2.0. Resized and converted to WebP.",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_barbecue_table_with_charcoal_stove.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "image": "/blog/editorial/covers/korean-bbq.webp",
+      "imageAlt": "Slices of beef sizzling over charcoal on a tabletop grill",
+      "imageCredit": "Humble Halal editorial illustration created with ChatGPT Images."
     },
     "sections": {
       "2": {
@@ -141,9 +139,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "halal-mookata-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/mookata-pan-illustration.webp",
-      "imageAlt": "Painted mookata pan with sliced meat on its ridged dome and cabbage and mushroom in the surrounding broth",
-      "imageCredit": "Original editorial illustration by Humble Halal, created with ChatGPT Images."
+      "image": "/blog/editorial/covers/mookata.webp",
+      "imageAlt": "Chicken on a domed mookata grill surrounded by broth, cabbage and prawns",
+      "imageCredit": "Humble Halal editorial illustration created with ChatGPT Images."
     },
     "sections": {
       "2": {
@@ -225,12 +223,17 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "how-to-check-muis-halal-certification": {
     "hero": {
-      "image": "/blog/editorial/legacy/diagram-record-example.webp",
-      "imageAlt": "Annotated MUIS entry for CRAVE at Jurong Point identifying its trading name, premises and certificate reference",
-      "imageCredit": "The CRAVE entry at #B1-03, Jurong Point, illustrates how to identify the precise outlet. The record was checked on 6 December 2026. Original editorial diagram by Humble Halal.",
-      "sourceUrl": "https://halal.muis.gov.sg/halal/establishments"
+      "image": "/blog/editorial/covers/muis-check.webp",
+      "imageAlt": "A woman checking her phone outside a restaurant",
+      "imageCredit": "Humble Halal editorial illustration created with ChatGPT Images."
     },
     "sections": {
+      "1": {
+        "image": "/blog/editorial/legacy/diagram-record-example.webp",
+        "imageAlt": "Annotated MUIS entry for CRAVE at Jurong Point identifying its trading name, premises and certificate reference",
+        "sourceUrl": "https://halal.muis.gov.sg/halal/establishments",
+        "caption": "The CRAVE entry at #B1-03, Jurong Point, illustrates how to identify the precise outlet. The record was checked on 6 December 2026. Original editorial diagram by Humble Halal."
+      },
       "2": {
         "image": "/blog/editorial/legacy/diagram-lookup.webp",
         "imageAlt": "One postal code can return several outlets. Search the address, Open the result and Check the scope.",
@@ -420,13 +423,18 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "halal-fine-dining-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/diagram-plating.webp",
-      "imageAlt": "Annotated tasting plate with crayfish, green asparagus spears and a base of gazpacho",
-      "imageCredit": "Crayfish, asparagus and gazpacho on a plate by Jacques Lameloise illustrate the composition of a tasting course. Photograph by Jacques Lameloise, edited by Arnaud 25 · CC BY-SA 3.0. Layout and annotations by Humble Halal. Adaptation licensed under CC BY-SA 3.0.",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacques_Lameloise,_escab%C3%A8che_d%27%C3%A9crevisses_sur_gaspacho_d%27asperge_et_cresson.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "image": "/blog/editorial/covers/fine-dining.webp",
+      "imageAlt": "Seared fish on asparagus with herb oil",
+      "imageCredit": "Humble Halal editorial illustration created with ChatGPT Images."
     },
     "sections": {
+      "1": {
+        "image": "/blog/editorial/legacy/diagram-plating.webp",
+        "imageAlt": "Annotated tasting plate with crayfish, green asparagus spears and a base of gazpacho",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacques_Lameloise,_escab%C3%A8che_d%27%C3%A9crevisses_sur_gaspacho_d%27asperge_et_cresson.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "caption": "Crayfish, asparagus and gazpacho on a plate by Jacques Lameloise illustrate the composition of a tasting course. Photograph by Jacques Lameloise, edited by Arnaud 25 · CC BY-SA 3.0. Layout and annotations by Humble Halal. Adaptation licensed under CC BY-SA 3.0."
+      },
       "2": {
         "image": "/blog/editorial/legacy/diagram-fine-ingredients.webp",
         "imageAlt": "Questions for a tasting menu. Savoury reduction, Set dessert and Cheese course.",
@@ -506,11 +514,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "best-halal-breakfast-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/kaya.webp",
-      "imageAlt": "A stack of golden kaya toast on a white plate",
-      "imageCredit": "Kaya toast at Killiney Kopitiam in Sydney illustrates the breakfast dish. The Singapore stops in this guide are listed by their own addresses. Photograph by Pinklily08 · CC BY-SA 4.0. Resized and converted to WebP.",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaya_toast_on_a_plate.jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "image": "/blog/editorial/covers/breakfast.webp",
+      "imageAlt": "Kaya toast, soft-boiled eggs and kopi on a marble table",
+      "imageCredit": "Humble Halal editorial illustration created with ChatGPT Images."
     },
     "sections": {
       "2": {
@@ -552,11 +558,16 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "is-it-halal-how-to-tell-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/diagram-foodlabel.webp",
-      "imageAlt": "Illustrated food packet with callouts for the product, ingredients and manufacturer",
-      "imageCredit": "Use the exact variety, ingredient list and manufacturer when checking a packaged product. Original editorial diagram by Humble Halal."
+      "image": "/blog/editorial/covers/food-label.webp",
+      "imageAlt": "A shopper examining the back of a biscuit packet",
+      "imageCredit": "Humble Halal editorial illustration created with ChatGPT Images."
     },
     "sections": {
+      "1": {
+        "image": "/blog/editorial/legacy/diagram-foodlabel.webp",
+        "imageAlt": "Illustrated food packet with callouts for the product, ingredients and manufacturer",
+        "caption": "Use the exact variety, ingredient list and manufacturer when checking a packaged product. Original editorial diagram by Humble Halal."
+      },
       "2": {
         "image": "/blog/editorial/legacy/diagram-label-e.webp",
         "imageAlt": "When an ingredient number is not enough. E471, E920 and Gelatine.",
@@ -690,11 +701,9 @@ export const legacyEditorialImages: Record<string, ArticleImages> = {
   },
   "muslim-owned-businesses-singapore": {
     "hero": {
-      "image": "/blog/editorial/legacy/trusmi-batik.webp",
-      "imageAlt": "Folded batik fabrics in many colours and repeat patterns displayed in a textile shop",
-      "imageCredit": "Batik at Trusmi in Cirebon, Indonesia, illustrates one textile tradition. Singapore businesses should be identified from their own public information. Photograph by Fpangestuphotographer · CC BY-SA 4.0. Resized and converted to WebP.",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batik_Trusmi_Cirebon_(23).jpg",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "image": "/blog/editorial/covers/business.webp",
+      "imageAlt": "A tailor sewing blue batik fabric",
+      "imageCredit": "Humble Halal editorial illustration created with ChatGPT Images."
     },
     "sections": {
       "2": {

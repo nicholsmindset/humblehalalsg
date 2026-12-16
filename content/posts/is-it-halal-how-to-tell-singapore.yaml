@@ -5,10 +5,9 @@ tags:
 - Halal basics
 - How-to
 - Guides
-image: /blog/editorial/legacy/diagram-foodlabel.webp
-imageAlt: Illustrated food packet with callouts for the product, ingredients and manufacturer
-imageCredit: Use the exact variety, ingredient list and manufacturer when checking a packaged product. Original
-  editorial diagram by Humble Halal.
+image: /blog/editorial/covers/food-label.webp
+imageAlt: A shopper examining the back of a biscuit packet
+imageCredit: Humble Halal editorial illustration created with ChatGPT Images.
 title: Is it halal? How to check a pack, a plate or a delivery
 status: published
 dateModified: '2026-12-16'
@@ -20,6 +19,9 @@ answer: For sealed food, start with the exact product and maker. For a prepared 
 readMins: 2
 sections:
 - h2: At the supermarket
+  image: "/blog/editorial/legacy/diagram-foodlabel.webp"
+  imageAlt: "Illustrated food packet with callouts for the product, ingredients and manufacturer"
+  caption: "Use the exact variety, ingredient list and manufacturer when checking a packaged product. Original editorial diagram by Humble Halal."
   body:
   - Turn the packet over. Save the front, flavour, weight, country of manufacture, producer and mark together.
     Another size under the same brand can come from another factory. An online photograph may describe a previous
