@@ -1,11 +1,10 @@
 import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta({ title: "Frequently asked questions", description: "How to use Humble Halal's guides and free tools.", path: "/faq" });
+export const metadata = pageMeta({ title: "Frequently asked questions", description: "How to use Humble Halal's guides.", path: "/faq" });
 
 const questions = [
   { q: "Does Humble Halal certify restaurants?", a: "No. Humble Halal is an independent informational publication, not a halal certifier. Check the latest status with the business and the official certification source." },
-  { q: "Are the tools free?", a: "Yes. The tools on this site are free to use." },
   { q: "How often are guides updated?", a: "We review guides as information changes. Each article shows its publication or update date. Check time-sensitive details before you visit or buy." },
   { q: "How do I contact the team?", a: "Use our contact page to send a correction or question." },
 ];

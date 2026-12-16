@@ -12,12 +12,6 @@ import "../styles/ota.css";
 import "../styles/screens.css";
 import "../styles/screens2.css";
 import "../styles/moat.css";
-import "../styles/events.css";
-import "../styles/travel.css";
-// tools.css, hawker.css and blog.css are route-scoped in their own layouts
-// (app/tools, app/hawker, app/blog) — kept off the global critical path. The
-// handful of classes tools.css shared with the global chrome / travel vertical
-// resolve from their intended global sheets (moat.css / travel.css / hawker.css).
 import "../styles/mobile.css";
 import "../styles/mobile-a11y.css";
 import "../styles/ads.css";
@@ -27,14 +21,6 @@ import { AppShell } from "@/components/app-shell";
 import { CookieConsent } from "@/components/cookie-consent";
 import { AnalyticsPageView } from "@/components/analytics/page-view";
 import { GoogleTagManager } from "@/components/analytics/gtm";
-import { DirectoryProvider } from "@/components/directory-context";
-import { getDirectory } from "@/lib/directory";
-import type { Listing } from "@/lib/types";
-import { getCategories, getAreas } from "@/lib/catalog";
-import { EventsProvider } from "@/components/events-context";
-import { getEvents } from "@/lib/events-source";
-import { getRamadanMode } from "@/lib/platform";
-import { getServerFlags } from "@/lib/feature-flags";
 import { SITE } from "@/lib/seo";
 import {
   JsonLd,
@@ -56,7 +42,6 @@ export const metadata: Metadata = {
     "MUIS certified",
     "halal restaurants",
     "Muslim life Singapore",
-    "prayer times Singapore",
   ],
   alternates: {
     canonical: "/",
@@ -130,61 +115,17 @@ const fontVars = [spectral, hanken, newsreader, amiri]
   .map((f) => f.variable)
   .join(" ");
 
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
-  // Directory snapshot — Supabase when configured, else the mock seed (keeps
-  // static rendering when there are no keys, so no regression).
-  // Independent reads — run in parallel to cut server-render TTFB.
-  const [directory, events, ramadanMode, categories, areas, serverFlags] = await Promise.all([
-    getDirectory(),
-    getEvents(),
-    getRamadanMode(),
-    getCategories(),
-    getAreas(),
-    getServerFlags(),
-  ]);
-  // Client-payload trim: the directory array is serialized into every route's
-  // HTML through DirectoryProvider (a client component). Strip the fields no
-  // client consumer reads off the context. getDirectory() itself stays FULL, so
-  // server SEO/sitemap/generateMetadata and the business detail page (which
-  // renders from its own server-resolved `initial`, not the context) are
-  // unaffected. Two groups, both audited to have zero directory-context readers
-  // outside the detail page:
-  //  • server-only meta: seoTitle, seoDescription, createdAt
-  //  • detail-only contact/profile fields: the detail screen now prefers its
-  //    full `initial` prop (DetailScreen in consumer.tsx), so these can leave
-  //    the card/map/search context payload entirely.
-  const directoryClient = directory.map((l): Listing => {
-    const c: Partial<Listing> = { ...l };
-    delete c.seoTitle;
-    delete c.seoDescription;
-    delete c.createdAt;
-    delete c.photos;
-    delete c.outlets;
-    delete c.phone;
-    delete c.wa;
-    delete c.ig;
-    delete c.web;
-    delete c.address;
-    delete c.postal;
-    delete c.stallNo;
-    delete c.hawkerCentreId;
-    delete c.plan;
-    return c as Listing;
-  });
   return (
     <html lang="en" className={fontVars}>
       <body>
         <GoogleTagManager />
         <AdminClerkBoundary>
           <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
-          <AppProviders ramadanModeEnabled={ramadanMode} serverFlags={serverFlags}>
-            <DirectoryProvider listings={directoryClient} categories={categories} areas={areas}>
-              <EventsProvider events={events}>
-                <AppShell>{children}</AppShell>
-              </EventsProvider>
-            </DirectoryProvider>
+          <AppProviders ramadanModeEnabled={false}>
+            <AppShell>{children}</AppShell>
           </AppProviders>
           <CookieConsent />
           <AnalyticsPageView />

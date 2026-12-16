@@ -18,6 +18,7 @@ function currentLinks(links: NonNullable<BlogPost["sections"][number]["links"]>)
     try {
       const url = new URL(link.href, "https://www.humblehalal.com");
       if (["www.humblehalal.com", "humblehalal.com"].includes(url.hostname)) {
+        if (/^\/(?:tools|is-halal|mosques|prayer-rooms|waktu-solat-singapore|ramadan|travel|guides|ms)(?:\/|$)/.test(url.pathname)) return [];
         if (/^\/(?:business|halal|map|explore|hawker|events|deals|pricing|for-business)(?:\/|$)/.test(url.pathname) ||
           /^\/(?:muis-halal-certified-directory|best-halal-restaurants-singapore|new-halal-restaurants-singapore)$/.test(url.pathname)) {
           next = { label: "Check current MUIS certification", href: MUIS_REGISTER };

@@ -76,19 +76,12 @@ const CHECKS: RouteCheck[] = [
   { name: "blog hub", path: "/blog" },
   { name: "food guides", path: "/blog/category/restaurants-cafes" },
   { name: "blog post", path: "/blog/what-is-halal-singapore" },
-  { name: "tools hub", path: "/tools" },
-  {
-    name: "inheritance results table", path: "/tools/inheritance",
-    action: async (page) => {
-      await page.getByLabel("More Sons").click();
-      await page.getByRole("checkbox", { name: /Mother alive/ }).check();
-      await page.locator(".inh-table").waitFor();
-    },
-  },
-  { name: "prayer times", path: "/tools/prayer-times" },
-  { name: "is-halal brand", path: "/is-halal/paris-baguette" },
-  { name: "mosques", path: "/mosques" },
-  { name: "prayer rooms", path: "/prayer-rooms" },
+  { name: "halal basics", path: "/blog/category/halal-basics" },
+  { name: "neighbourhood guides", path: "/blog/category/areas-malls" },
+  { name: "about", path: "/about" },
+  { name: "faq", path: "/faq" },
+  { name: "contact", path: "/contact" },
+  { name: "privacy", path: "/privacy" },
 ];
 
 for (const check of CHECKS) {
@@ -111,7 +104,7 @@ test("axe critical violations", async ({ page }, testInfo) => {
   test.skip(testInfo.project.name !== "mobile-390", "axe runs on mobile-390 only");
   const { default: AxeBuilder } = await import("@axe-core/playwright");
   const critical: string[] = [];
-  for (const path of ["/", "/blog", "/tools", "/mosques"]) {
+  for (const path of ["/", "/blog", "/blog/category/halal-basics", "/blog/what-is-halal-singapore"]) {
     await page.goto(path, { waitUntil: "domcontentloaded" });
     await page.locator("#main-content, main").first().waitFor();
     await settle(page);

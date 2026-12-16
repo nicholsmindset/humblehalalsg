@@ -1,11 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
   "ignoreCommand": "bash scripts/ignore-build.sh",
   "git": {
-    "deploymentEnabled": {
-      "master": true,
-      "**": false
-    }
+    "deploymentEnabled": false
   },
   "crons": [
     { "path": "/api/cron/social-enqueue", "schedule": "0 1 * * *" },

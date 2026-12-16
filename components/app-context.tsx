@@ -143,23 +143,8 @@ export function AppProvider({ children, ramadanModeEnabled: ramadanModeInitial =
   const [requests, setRequests] = useState<AppRequest[]>([]);
   const [tweaks, setTweaks] = useState<Tweaks>(DEFAULT_TWEAKS);
   const [collections, setCollections] = useState<Collection[]>(DEFAULT_COLLECTIONS);
-  // Server-resolved flags (DB override → env) hydrate the client context.
-  // Before this, flags started at DEFAULT_FLAGS (all off) + localStorage —
-  // so surfaces gated by useApp().flags (paid tickets/plans, cert vault,
-  // PayNow copy) stayed hidden even when the server flag was ON, while the
-  // APIs were already live. Two layers: the layout prop (correct on dynamic
-  // routes) seeds initial state; /api/flags refreshes after mount (static
-  // routes bake the layout at build in this Next version, so their prop is
-  // stale — the fetch is what makes admin flag flips reach every page).
+  // The public blog has no feature switches. Keep defaults for shared UI.
   const [flags, setFlags] = useState<Flags>({ ...DEFAULT_FLAGS, ...serverFlags });
-  useEffect(() => {
-    let alive = true;
-    fetch("/api/flags")
-      .then((r) => r.json())
-      .then((d) => { if (alive && d?.ok && d.flags) setFlags({ ...DEFAULT_FLAGS, ...d.flags }); })
-      .catch(() => { /* keep the seeded values */ });
-    return () => { alive = false; };
-  }, []);
   const [toastMsg, setToastMsg] = useState("");
   const [hydrated, setHydrated] = useState(false);
   // Admin-controlled Ramadan mode (server-hydrated; admins flip it for the season).

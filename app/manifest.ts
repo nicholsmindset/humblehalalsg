@@ -10,7 +10,7 @@ export default function manifest(): MetadataRoute.Manifest {
     display: "standalone",
     background_color: SITE.backgroundColor,
     theme_color: SITE.themeColor,
-    categories: ["food", "lifestyle", "travel", "shopping"],
+    categories: ["food", "lifestyle", "news"],
     icons: [
       // SVG for crisp scaling, plus raster 192/512 PNGs so Android/Chrome install
       // prompts get real bitmaps (maskable-as-SVG is weakly supported), and a
