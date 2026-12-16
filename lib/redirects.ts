@@ -1,3 +1,4 @@
+import { guideDestinations } from "./guide-destinations";
 import { CATEGORY_URL_MIGRATIONS } from "./category-presentation";
 import { indexableIngredients, ingredientSlug, ingredientAltSlugs } from "./tools/ingredients";
 
@@ -80,10 +81,10 @@ export function ingredientRedirects(): Redirect[] {
 export function seoRedirects(): Redirect[] {
   return [
     { source: "/subscribe", destination: "/guides", permanent: true },
-    // Orphaned flat URLs with an equivalent published guide. Retired
-    // services and brand-verdict routes keep their existing 410 responses.
-    { source: "/halal-breakfast-singapore", destination: "/blog/best-halal-breakfast-singapore", statusCode: 301 },
-    { source: "/halal-dessert-singapore", destination: "/blog/halal-desserts-singapore-guide", statusCode: 301 },
+    ...Array.from(guideDestinations).flatMap(([slug, destination]) =>
+      [`/${slug}`, `/halal/${slug}`].map(source => ({ source, destination, statusCode: 301 as const })),
+    ),
+    { source: "/halal/halal-brunch-singapore", destination: "/blog/best-halal-breakfast-singapore", statusCode: 301 },
     { source: "/blog/halal-christmas-food-singapore", destination: "/blog/halal-holiday-season-food-singapore", permanent: true },
     { source: "/blog/halal-food-near-me-singapore", destination: "/blog/category/areas-malls", permanent: true },
     ...LEGACY_HALAL_REDIRECTS,
@@ -122,7 +123,7 @@ export function seoRedirects(): Redirect[] {
     })),
     ...CUISINE_ALIASES.map(([from, to]) => ({
       source: `/${from}`,
-      destination: `/${to}`,
+      destination: guideDestinations.get(to) ?? `/${to}`,
       permanent: true,
     })),
     // ---- Pattern rules: migrate the whole legacy /halal/* URL space ----

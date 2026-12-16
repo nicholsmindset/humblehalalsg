@@ -48,7 +48,12 @@ function applyRedirects(url: string): { to: string; hops: number } {
 
 const pages = allSeoPages();
 const placePages = pages.filter((p) => p.kind === "area" || p.kind === "venue");
-const topLevelPages = pages.filter((p) => p.kind === "cuisine" || p.kind === "cat");
+const migratedGuides = new Map([
+  ["halal-breakfast-singapore", "/blog/best-halal-breakfast-singapore"],
+  ["halal-dessert-singapore", "/blog/halal-desserts-singapore-guide"],
+]);
+const cuisineAndCategory = pages.filter((p) => p.kind === "cuisine" || p.kind === "cat");
+const topLevelPages = cuisineAndCategory.filter(p => !migratedGuides.has(p.slug));
 const legacyKindPages = pages.filter(
   (p) => !["area", "venue", "cuisine", "cat"].includes(p.kind ?? ""),
 );
@@ -80,10 +85,21 @@ describe("flat-URL migration — canonical paths", () => {
 
 describe("flat-URL migration — 301 map", () => {
   it("every migrated page's old URL resolves to seoPagePath in exactly one hop", () => {
-    for (const p of [...placePages, ...topLevelPages]) {
+    for (const p of [...placePages, ...cuisineAndCategory]) {
       const { to, hops } = applyRedirects(`/halal/${p.slug}`);
       expect(to, `/halal/${p.slug}`).toBe(seoPagePath(p));
       expect(hops, `/halal/${p.slug} should be one hop`).toBe(1);
+    }
+  });
+
+  it("routes the retired cuisine pages and brunch aliases directly to published articles", () => {
+    for (const [slug, to] of migratedGuides) {
+      for (const source of [`/${slug}`, `/halal/${slug}`]) {
+        expect(applyRedirects(source)).toEqual({to, hops: 1});
+      }
+    }
+    for (const source of ["/halal-brunch-singapore", "/halal/halal-brunch-singapore"]) {
+      expect(applyRedirects(source)).toEqual({to: "/blog/best-halal-breakfast-singapore", hops: 1});
     }
   });
 

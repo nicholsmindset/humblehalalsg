@@ -1,3 +1,4 @@
+import { guideDestinations } from "./guide-destinations";
 /* Humble Halal — programmatic SEO landing pages.
    Dimensions: area × category, malls/venues, cuisines, districts.
    Each slug resolves to a real filtered listing view + heading/intro copy.
@@ -386,6 +387,8 @@ export const SEO_CUISINE_IDS = CUISINES.map((c) => c.id);
    never string-build "/halal/…" directly.
 ============================================================= */
 export function seoPagePath(page: SeoPage): string {
+  const guide = guideDestinations.get(page.slug);
+  if (guide) return guide;
   if ((page.kind === "area" || page.kind === "venue") && page.locationId) {
     return `/halal-food/${page.locationId}`;
   }
