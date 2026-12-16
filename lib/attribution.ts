@@ -1,3 +1,4 @@
+import { marketingConsented } from "./site-consent";
 /* Humble Halal — marketing attribution for ticket sales (PDPA-conscious).
    Identifies the CHANNEL that brought a buyer — an organiser tracking link
    (/e/[slug]?ref=CODE), UTM-tagged campaign, or external referrer — never the
@@ -91,7 +92,7 @@ export function serializeAttributionCookie(a: Attribution): string {
 /** Client, first-touch only: record how this visit arrived if we haven't yet.
  *  Mounted once site-wide (components/analytics/page-view.tsx). Never throws. */
 export function captureAttribution(): void {
-  if (typeof window === "undefined") return;
+  if (!marketingConsented()) return;
   try {
     if (document.cookie.includes(`${ATTR_COOKIE}=`)) return; // first touch wins
     const a = attributionFromLanding(window.location.search, document.referrer, window.location.hostname);

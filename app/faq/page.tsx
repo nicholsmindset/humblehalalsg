@@ -11,10 +11,10 @@ const questions = [
 
 export default function Page() {
   return <div className="screen-in hh-page">
-    <section className="seo-hero hh-pattern"><div className="hh-wrap"><span className="eyebrow">Help</span><h1>Frequently asked questions</h1></div></section>
+    <section className="seo-hero hh-pattern"><div className="hh-wrap"><h1>Frequently asked questions</h1></div></section>
     <div className="hh-wrap hh-section" style={{ maxWidth: 800 }}>
       {questions.map(({ q, a }) => <details className="faq-item" key={q}><summary>{q}<span className="faq-chevron" aria-hidden="true" /></summary><p className="muted">{a}</p></details>)}
-      <p style={{ marginTop: 24 }}>Still have a question? <Link href="/contact">Contact us</Link>.</p>
+      <p style={{ marginTop: 24 }}><Link className="link-inline" href="/about#checks">How we check outlets</Link> or <Link className="link-inline" href="/contact">contact us</Link>.</p>
     </div>
   </div>;
 }

@@ -1,9 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import {
   Spectral,
-  Hanken_Grotesk,
+  Schibsted_Grotesk,
   Newsreader,
   Amiri,
 } from "next/font/google";
@@ -15,6 +13,9 @@ import "../styles/moat.css";
 import "../styles/mobile.css";
 import "../styles/mobile-a11y.css";
 import "../styles/ads.css";
+import "../styles/publication.css";
+import "../styles/planner.css";
+import "../styles/meals.css";
 import { AdminClerkBoundary } from "@/components/admin-clerk-boundary";
 import { AppProviders } from "@/components/providers";
 import { AppShell } from "@/components/app-shell";
@@ -83,16 +84,17 @@ const spectral = Spectral({
   weight: ["600", "700"],
   style: ["normal"],
   variable: "--font-spectral",
+  preload: false,
   // Avoid a late brand-font swap moving headings on slow first visits. The
   // metric-compatible fallback renders immediately; the real face is used
   // when it arrives within the browser's short optional window or from cache.
   display: "optional",
 });
-const hanken = Hanken_Grotesk({
+const grotesk = Schibsted_Grotesk({
   subsets: ["latin"],
-  weight: ["400", "600", "700"],
+  weight: "variable",
   variable: "--font-hanken",
-  display: "optional",
+  display: "swap",
 });
 const newsreader = Newsreader({
   subsets: ["latin"],
@@ -111,7 +113,7 @@ const amiri = Amiri({
   preload: false,
 });
 
-const fontVars = [spectral, hanken, newsreader, amiri]
+const fontVars = [spectral, grotesk, newsreader, amiri]
   .map((f) => f.variable)
   .join(" ");
 
@@ -130,8 +132,6 @@ export default function RootLayout({
           <CookieConsent />
           <AnalyticsPageView />
         </AdminClerkBoundary>
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   );

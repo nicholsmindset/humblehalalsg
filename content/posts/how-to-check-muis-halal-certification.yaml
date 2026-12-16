@@ -1,0 +1,96 @@
+author: The Humble Halal Team
+datePublished: '2026-06-11'
+category: halal-basics
+tags:
+- MUIS
+- How-to
+- Guides
+image: /blog/editorial/legacy/diagram-record-example.webp
+imageAlt: Annotated MUIS entry for CRAVE at Jurong Point identifying its trading name, premises and certificate
+  reference
+imageCredit: 'The CRAVE entry at #B1-03, Jurong Point, illustrates how to identify the precise outlet. The record
+  was checked on 6 December 2026. Original editorial diagram by Humble Halal. https://halal.muis.gov.sg/halal/establishments'
+title: How to check a Singapore halal certificate with MUIS
+status: published
+dateModified: '2026-12-16'
+dek: A shop sign, a company name and a certificate can look different. Use the unit number, scheme and original
+  document to match them.
+answer: Start with the full address, including the unit or stall number. Search for the trading name, then try
+  the operator’s name and address. A search without a match leaves the question open. Ask for the current certificate
+  before relying on a claim.
+readMins: 2
+sections:
+- h2: When two counters share a sign
+  body:
+  - A food kiosk can display two brands across one fascia. Write down the name above the till where you will
+    pay. Include the building, street number and full unit, including any K before the number. A record for
+    one counter cannot settle the status of its neighbour.
+  - Look at the shared storefront example in Bedok Mall. A useful search starts at the counter, even when a
+    map pin ends at the shopping centre.
+  links:
+  - label: See the Bedok shared storefront example
+    href: /blog/bedok-mall-halal-food
+- h2: Search three ways
+  body:
+  - Try the signboard spelling first. If the result is another branch, ask staff for the registered operator’s
+    name. Search by that name and compare the street and unit. Finally try the building name or street address.
+    A former tenant can share a location with the business you see today.
+  - If more than one result looks plausible, keep both names and ask who handles this order. Record the reference
+    and the date you checked once the details agree.
+  links:
+  - label: Search MUIS establishments
+    href: https://halal.muis.gov.sg/halal/establishments
+  image: /blog/editorial/legacy/diagram-lookup.webp
+  imageAlt: One postal code can return several outlets. Search the address, Open the result and Check the scope.
+  caption: Use the mall's postal code to find potential matches. Original editorial diagram by Humble Halal.
+- h2: Check an original certificate
+  body:
+  - If the business supplies an original MUIS PDF, use the official document verifier. A screenshot does not
+    provide the original file for upload. Check the document dates, the named premises and what the document
+    covers even after it verifies.
+  links:
+  - label: Verify an original MUIS certificate PDF
+    href: https://halal.muis.gov.sg/verify
+- h2: A restaurant table and an outside event
+  body:
+  - MUIS lists retail food premises and catering kitchens under distinct schemes. For a catered lunch, ask which
+    kitchen will prepare the trays. For a food court, identify the stall preparing the meal. A building name
+    alone leaves both questions unanswered.
+  links:
+  - label: Compare MUIS certification schemes
+    href: https://www.muis.gov.sg/halal/for-business/scheme-types---eligibility-criteria/
+  - label: Check a catering quote
+    href: /blog/halal-catering-singapore-guide
+  image: /blog/editorial/legacy/diagram-schemes.webp
+  imageAlt: What exactly has been certified?. Eating establishment, Food preparation area and Product.
+  caption: A named restaurant, stall or retail food premises. Original editorial diagram by Humble Halal.
+- h2: If the details still disagree
+  body:
+  - Send the operator this question with your order details. “Which company prepares this order, at what address,
+    and can you share the current document covering this service?” If a guest needs a confirmed match, choose
+    an option whose record you can establish.
+  links:
+  - label: A product or a restaurant? Choose the right check
+    href: /blog/is-it-halal-how-to-tell-singapore
+faq:
+- q: Does an empty search prove a shop lacks certification?
+  a: No. It means that search did not establish a match. Check the legal name, address and service before drawing
+    a conclusion.
+- q: What should I save for a group booking?
+  a: Keep the exact unit, service, operator, lookup date and relevant certificate reference with the booking.
+    Recheck if the venue or kitchen changes.
+- q: Can I upload a screenshot to the MUIS verifier?
+  a: The verifier needs the original PDF. Ask the business to send the file, then check its dates, premises
+    and service even after verification.
+- q: Which unit should I search for when two counters share a sign?
+  a: Use the unit at the till where you’ll pay. Include any K in the unit number and ask who prepares your
+    order if both counters appear in the results.
+dropcap: false
+metaTitle: How to check a Singapore halal certificate with MUIS
+metaDescription: A shop sign, a company name and a certificate can look different. Use the unit number, scheme
+  and original document to match them.
+canonicalUrl: https://www.humblehalal.com/blog/how-to-check-muis-halal-certification
+noindex: false
+related:
+- what-is-halal-singapore
+- halal-hawker-centre-guide-singapore

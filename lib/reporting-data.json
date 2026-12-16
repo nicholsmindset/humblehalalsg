@@ -1,0 +1,810 @@
+{
+  "features": {
+    "halal-food-jurong-east": [
+      {
+        "name": "Jem",
+        "station": "Jurong East",
+        "address": "50 Jurong Gateway Road 608549",
+        "approach": "Entrance G takes you from Jurong East MRT straight into Level 2. Go up one floor for Level 3 dining, or down to B1 for the kiosks.",
+        "decision": "Travelling with a baby? Jem lists family rooms on B1, Level 3 and Level 5. You can eat on either B1 or Level 3 without changing floors for a nappy change.",
+        "source": "https://www.jem.sg/accessibility-guide/",
+        "options": [
+          {
+            "name": "So Pho",
+            "unit": "#03-22",
+            "detail": "Vietnamese noodle soup one floor above the MRT entrance. If you’re arriving after 9pm, check the kitchen cut-off before waiting for a table.",
+            "hours": "11am–10pm · last order 9.30pm",
+            "source": "https://www.sopho.com.sg/stores/",
+            "ref": "EERN21070012677"
+          },
+          {
+            "name": "Old Chang Kee",
+            "unit": "#B1-K05",
+            "detail": "Curry puffs to carry away. Include the K when sharing the kiosk number. There’s another Old Chang Kee at IMM.",
+            "hours": "",
+            "source": "https://www.jem.sg/store-directory/old-chang-kee/",
+            "ref": "EEBN20090011394"
+          },
+          {
+            "name": "Go-Ang Pratunam Chicken Rice",
+            "unit": "#B1-08",
+            "detail": "Thai-style chicken rice on the same basement level as the takeaway kiosks. Look for unit 08 in the restaurant row.",
+            "hours": "11am–10pm",
+            "source": "https://www.minorfoodsingapore.com/brands/go-ang-chicken-rice/",
+            "ref": "EERN21100012904"
+          },
+          {
+            "name": "Pepper Lunch",
+            "unit": "#04-10/11/12",
+            "detail": "Pepper rice on a sizzling plate. Jem’s directory shortens the unit to #04-10, the first of the three numbers on the restaurant’s listing.",
+            "hours": "10am–10pm daily",
+            "source": "https://pepperlunch.com/intl/en/locations/plr-jem",
+            "ref": "EERN22010013432"
+          }
+        ]
+      },
+      {
+        "name": "Westgate",
+        "station": "Jurong East",
+        "address": "3 Gateway Drive 608532",
+        "approach": "Follow the Westgate signs from the MRT. Level 2 also leads to the hospital and the J-Walk route to IMM, so this is a useful stop before crossing.",
+        "decision": "For a B1 lunch with a pushchair, use Lift Lobby A. The mall’s access notice says the lifts at Lobby B skip B1. Check the notice before choosing a car park drop-off.",
+        "source": "https://www.capitaland.com/sg/malls/westgate/en/concierge.html",
+        "options": [
+          {
+            "name": "JINJJA Chicken",
+            "unit": "#02-05",
+            "detail": "Korean fried chicken on the link level. After 9pm the branch lists takeaway service only.",
+            "hours": "11am–9.30pm daily · last orders 9pm dine-in, 9.30pm takeaway",
+            "source": "https://www.jinjjachicken.com/find-us-sg",
+            "ref": "EERN21040012289"
+          },
+          {
+            "name": "Bebek Goreng Pak Ndut",
+            "unit": "#B1-11",
+            "detail": "Indonesian fried duck. A useful choice on B1 when everyone wants to order a separate plate.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/malls/westgate/en/stores/bebek-goreng-pakndut.html",
+            "ref": "EERN22020013460"
+          },
+          {
+            "name": "Sanook Kitchen",
+            "unit": "#B1-25",
+            "detail": "Thai curries, soup and seafood for the table. Agree on a spice level before ordering dishes to share.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/malls/westgate/en/stores/sanook-kitchen.html",
+            "ref": "EERT20240000492"
+          }
+        ]
+      },
+      {
+        "name": "IMM",
+        "station": "Jurong East",
+        "address": "2 Jurong East Street 21 609601",
+        "approach": "From Level 2 of Westgate follow the sheltered J-Walk signs towards Ng Teng Fong General Hospital and Devan Nair Institute, then continue to IMM. The mall’s directions include a walking video.",
+        "decision": "If you’re meeting people who arrived by car, agree on a lobby as well as a floor. IMM lists nursing rooms near lobbies C and D on Level 2 and near Lobby D on Level 3.",
+        "source": "https://www.capitaland.com/sg/malls/imm/en/concierge.html",
+        "options": [
+          {
+            "name": "Swensen’s Restaurant",
+            "unit": "#01-92/93",
+            "detail": "A sit-down meal with baked rice, fish and chips or an ice cream sundae. Share both unit numbers when arranging a family dinner.",
+            "hours": "11am–10.30pm daily",
+            "source": "https://swensens.com.sg/outlets/swensens-imm/",
+            "ref": "EERT20250000027"
+          },
+          {
+            "name": "Old Chang Kee",
+            "unit": "#01-35",
+            "detail": "Takeaway curry puffs at street level. The Jem kiosk is in a different building on B1.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/en/shop/malls/stores/old-chang-kee.html",
+            "ref": "EEBN20090011397"
+          },
+          {
+            "name": "Saap Saap Thai",
+            "unit": "#01-48",
+            "detail": "Beef or chicken boat noodles. Pick this Level 1 stop if you want a bowl each and time to continue shopping.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/malls/imm/en/stores/saap-saap-thai.html",
+            "ref": "EERN21070012635"
+          },
+          {
+            "name": "Yakiniku Shokudo",
+            "unit": "#02-53",
+            "detail": "Japanese grill sets and à la carte meat. Allow time for cooking at the table before a timed pickup.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/malls/imm/en/stores/yakiniku-shokudo.html",
+            "ref": "EERT20220000119"
+          }
+        ]
+      }
+    ],
+    "halal-food-bugis-arab-street": [
+      {
+        "name": "Bugis Junction",
+        "station": "Bugis",
+        "address": "200 Victoria Street 188021",
+        "approach": "Use the basement connection from Bugis MRT to enter Bugis Junction. Stay on B1 for a takeaway or head to Level 1 to meet over a seated meal.",
+        "decision": "For a family stop, the mall lists nursing rooms on Level 2 near #02-15 and Level 3 near #03-05B. Take a picture of the unit number if your group splits up.",
+        "source": "https://www.capitaland.com/sg/malls/bugisjunction/en/concierge.html",
+        "options": [
+          {
+            "name": "Swensen’s Restaurant",
+            "unit": "#01-68",
+            "detail": "Fish and chips, pasta and sundaes on Level 1. The mall and restaurant give different opening times. Call 6255 2052 before an early visit.",
+            "hours": "",
+            "source": "https://swensens.com.sg/outlets/swensens-bugis-junction/",
+            "ref": "EERN21050012415"
+          },
+          {
+            "name": "Old Chang Kee",
+            "unit": "#B1-13",
+            "detail": "For a snack on the way out, pick up a curry puff on the same level as the MRT connection.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/en/shop/malls/stores/old-chang-kee.html",
+            "ref": "EEBN20090011461"
+          }
+        ]
+      },
+      {
+        "name": "Bugis+",
+        "station": "Bugis",
+        "address": "201 Victoria Street 188067",
+        "approach": "Cross the overhead bridge from Bugis Junction. Check the Bugis+ sign before going to your floor. The shopping complex also connects to Bugis Street.",
+        "decision": "If you’re choosing where to eat after a show, check the last order for a table first. A later takeaway cut-off won’t get a group seated. The mall lists nursing rooms on Levels 1 to 7.",
+        "source": "https://www.capitaland.com/sg/malls/bugisplus/en/concierge.html",
+        "options": [
+          {
+            "name": "JINJJA Chicken",
+            "unit": "#01-11",
+            "detail": "Korean fried chicken on Level 1. Takeaway orders run 15 minutes later than orders for a table.",
+            "hours": "Sun–Thu 11am–9pm, last dine-in 8.30pm · Fri–Sat 11am–9.30pm, last dine-in 9pm",
+            "source": "https://www.jinjjachicken.com/find-us-sg",
+            "ref": "EERT20220000399"
+          },
+          {
+            "name": "Poulet",
+            "unit": "#04-12",
+            "detail": "French-style roast chicken with a choice of sauces. Head to Level 4 for a sit-down meal.",
+            "hours": "11.30am–10pm",
+            "source": "https://www.capitaland.com/sg/malls/bugisplus/en/stores/poulet.html",
+            "ref": "EERN21110013062"
+          },
+          {
+            "name": "Pratunam Plus",
+            "unit": "#04-09",
+            "detail": "Thai noodles or hotpot on Level 4. Confirm evening service on 6509 4790 as the mall and operator differ on closing time.",
+            "hours": "",
+            "source": "https://www.pratunam.sg/locations",
+            "ref": "EERT26010000038"
+          }
+        ]
+      }
+    ],
+    "halal-food-suntec-marina-square": [
+      {
+        "name": "Suntec City",
+        "station": "Esplanade",
+        "address": "3 Temasek Boulevard 038983",
+        "approach": "Esplanade Exit A takes you towards the convention centre. From Promenade, Exit C takes you through the mall. If you are meeting for ramen, send the B1 unit number to both groups.",
+        "decision": "Send the last digit with the restaurant name. Unit 134 serves Thai dishes for sharing and unit 135 serves ramen. If you need takeaway before the basement restaurants open, check Level 2.",
+        "source": "https://www.suntecsingapore.com/visit",
+        "options": [
+          {
+            "name": "Ichikokudo",
+            "unit": "#B1-135",
+            "detail": "Hokkaido ramen in the North Wing. If your session finishes at 9.30pm, you have already reached the listed order cut-off.",
+            "hours": "Daily 11am–10pm · last order 9.30pm",
+            "source": "https://www.ichikokudo.com/locations",
+            "ref": "EERN22020013483"
+          },
+          {
+            "name": "Burger King",
+            "unit": "#03-371",
+            "detail": "Burgers on Level 3. On Friday and Saturday the listed hours extend beyond the ramen kitchen’s last order.",
+            "hours": "Sun–Thu 10.30am–9pm · Fri–Sat 10.30am–11.30pm · check holiday hours",
+            "source": "https://www.burgerking.com.sg/Locator/Details/33",
+            "ref": "EERN20030011340"
+          },
+          {
+            "name": "Sanook Kitchen",
+            "unit": "#B1-134",
+            "detail": "Choose a curry or soup to share. Use unit 134 as the meeting point if the queue for ramen at 135 is too long.",
+            "hours": "11am–10pm",
+            "source": "https://www.minorfoodsingapore.com/brands/sanook-kitchen/",
+            "ref": "EERN21040012312"
+          },
+          {
+            "name": "Go-Ang Pratunam Chicken Rice",
+            "unit": "#B1-126",
+            "detail": "Order Thai chicken rice by the plate. Specify Suntec when arranging collection as there is another branch at Plaza Singapura.",
+            "hours": "11am–10pm",
+            "source": "https://www.minorfoodsingapore.com/brands/go-ang-chicken-rice/",
+            "ref": "EERT20250000850"
+          },
+          {
+            "name": "Fried Chicken Master",
+            "unit": "#02-601",
+            "detail": "Fried chicken for dine-in or takeaway. This counter opens an hour before the listed B1 restaurants.",
+            "hours": "Daily 10am–10pm",
+            "source": "https://www.chickenmaster.com.sg/locateus/",
+            "ref": "EERT20240001243"
+          }
+        ]
+      },
+      {
+        "name": "Marina Square",
+        "station": "Promenade",
+        "address": "6 Raffles Boulevard 039594",
+        "approach": "From Promenade, cross Millenia Walk and leave on the Raffles Boulevard side. Take the escalator to Level 2, then go up one more floor. From Esplanade, follow Marina Link in the basement.",
+        "decision": "For a short break, try Level 2 first. Allow more time for the tabletop grill upstairs and check the buffet session before joining the queue.",
+        "source": "https://www.marinasquare.com.sg/directions",
+        "options": [
+          {
+            "name": "Seoul Garden",
+            "unit": "#03-210",
+            "detail": "The weekday regular adult lunch is listed at S$28.90++ until 3.59pm. At 4pm dinner pricing starts. Confirm the session before paying.",
+            "hours": "",
+            "source": "https://www.marinasquare.com.sg/stores/205",
+            "ref": "EERN21120013323",
+            "menu": "https://www.seoulgarden.com.sg/menu"
+          },
+          {
+            "name": "Pizza Hut",
+            "unit": "#03-211",
+            "detail": "For a shared pizza, look for unit 211 on the same floor. Check the collection time if you are taking it back to an event.",
+            "hours": "",
+            "source": "https://www.marinasquare.com.sg/stores/177",
+            "ref": "EERN21080012805"
+          },
+          {
+            "name": "The Tree Cafe",
+            "unit": "#02-100A/100B",
+            "detail": "A self-service café with Western and Asian-inspired dishes. Leave time to order before 8.30pm, a full hour before closing.",
+            "hours": "11.30am–9.30pm · last order 8.30pm",
+            "source": "https://www.thetreecafesg.com/location-ms",
+            "ref": "EERT20240000398"
+          }
+        ]
+      }
+    ],
+    "halal-food-orchard-road": [
+      {
+        "name": "ION Orchard",
+        "station": "Orchard",
+        "address": "2 Orchard Turn 238801",
+        "approach": "Follow the ION Orchard signs at Orchard MRT. Go down to B4 for these counters. Send the unit number as well as the floor to anyone joining you.",
+        "decision": "Use B4 for a takeaway between shops. If you need a table for a group, consider the restaurants at Somerset or Dhoby Ghaut.",
+        "source": "https://www.ionorchard.com/en.html",
+        "options": [
+          {
+            "name": "Old Chang Kee",
+            "unit": "#B4-36",
+            "detail": "Pick up a Curry’O filled with chicken, potato and egg for a savoury snack.",
+            "hours": "Daily 10am–10pm",
+            "source": "https://www.ionorchard.com/en/dine/old-chang-kee.html",
+            "ref": "EEBN20090011444"
+          },
+          {
+            "name": "Lee Wee & Brothers",
+            "unit": "#B4-72",
+            "detail": "For otah to take home, check the pack size and ask how to store it if you have more shopping to do.",
+            "hours": "Daily 10am–10pm",
+            "source": "https://www.ionorchard.com/en/dine/lee-wee-brothers.html",
+            "ref": "EEBX21070012616"
+          },
+          {
+            "name": "Rive Gauche Patisserie",
+            "unit": "#B4-71",
+            "detail": "Collect a cake on B4. Confirm the collection branch on the order before heading downstairs.",
+            "hours": "Daily 10am–10pm",
+            "source": "https://www.ionorchard.com/en/dine/rive-gauche-patisserie.html",
+            "ref": "EESB25110000015"
+          }
+        ]
+      },
+      {
+        "name": "The Centrepoint",
+        "station": "Somerset",
+        "address": "176 Orchard Road 238843",
+        "approach": "Use Somerset Exit C for The Centrepoint. Head to B1 for dim sum.",
+        "decision": "For a 10am dim sum breakfast, Friday through Sunday works on the published timetable. From Monday to Thursday, move the meeting to 10.30am.",
+        "source": "https://www.thecentrepoint.com.sg/visit",
+        "options": [
+          {
+            "name": "The Dim Sum Place",
+            "unit": "#B1-07",
+            "detail": "The restaurant menu lists DSP egg tarts at S$6.90. Check the portion size before ordering for the table.",
+            "hours": "Mon–Thu 10.30am–9.30pm · last order 9pm. Fri–Sun 10am–10pm · last order 9.30pm",
+            "source": "https://www.thedimsumplace.sg/",
+            "ref": "EERT20220000951",
+            "menu": "https://www.thedimsumplace.sg/our-menu/"
+          },
+          {
+            "name": "Bird Avenue",
+            "unit": "#B1-18",
+            "detail": "Spring chicken, mixed grill or pasta on the same floor as the dim sum restaurant. This kitchen opens later in the morning.",
+            "hours": "11am–10pm",
+            "source": "https://www.minorfoodsingapore.com/brands/bird-avenue/",
+            "ref": "EERT20240000208"
+          }
+        ]
+      },
+      {
+        "name": "Plaza Singapura",
+        "station": "Dhoby Ghaut",
+        "address": "68 Orchard Road 238839",
+        "approach": "Follow the direct B2 link from Dhoby Ghaut MRT. The Atrium@Orchard connects on Levels 1, 3 and 4, so include Plaza Singapura in your meeting message.",
+        "decision": "Stay on B2 for a takeaway before changing lines. For a meal at a table, head upstairs to the dining floors.",
+        "source": "https://www.capitaland.com/sg/malls/plazasingapura/en/concierge.html",
+        "options": [
+          {
+            "name": "Steak 99",
+            "unit": "#04-65",
+            "detail": "Lava stone steak on Level 4. Check the weight and whether sides come with the cut you are comparing.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/en/shop/malls/stores/steak-99.html",
+            "ref": "EERT26010000086"
+          },
+          {
+            "name": "Old Chang Kee",
+            "unit": "#B2-02",
+            "detail": "Curry puffs on the same level as the station link. A useful pickup if the rest of the group is still on the train.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/en/shop/malls/stores/old-chang-kee.html",
+            "ref": "EEBN20090011455"
+          },
+          {
+            "name": "Mamma Mia! Trattoria E Caffe",
+            "unit": "#03-79, #03-83",
+            "detail": "Handmade pasta cooked to order. The mall lists two unit numbers for this restaurant on Level 3.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/en/shop/malls/stores/mamma-mia-trattoriaecaffe.html",
+            "ref": "EERT20230000950"
+          },
+          {
+            "name": "Go-Ang Pratunam Chicken Rice",
+            "unit": "#03-24",
+            "detail": "For Thai chicken rice, head to unit 24 on Level 3. Give the mall name if meeting someone travelling from Suntec.",
+            "hours": "11am–10pm",
+            "source": "https://www.minorfoodsingapore.com/brands/go-ang-chicken-rice/",
+            "ref": "EERN21100012906"
+          }
+        ]
+      }
+    ],
+    "halal-food-tampines": [
+      {
+        "name": "Century Square",
+        "station": "Tampines",
+        "address": "2 Tampines Central 5 529509",
+        "approach": "Take Exit C and look for number 2 on Tampines Central 5. Tampines Mall is number 4. Exit D also serves both buildings and has a taxi stand.",
+        "decision": "For an early start, check access to the Level 1 breakfast counter before the rest of the mall opens. If you’re meeting a taxi, agree on the Exit D stand first.",
+        "source": "https://www.sbstransit.com.sg/Service/TrainInformation?Station=TAM&TrainLine=DTL",
+        "options": [
+          {
+            "name": "SUKIYA",
+            "unit": "#01-21",
+            "detail": "A small gyudon is S$4.50 on the Singapore menu. The medium costs 40 cents more. Two medium beef bowls come to S$9.80 including GST, with no service charge or extras.",
+            "hours": "24 hours daily · breakfast 5am–11am",
+            "source": "https://www.sukiya.com.sg/location",
+            "ref": "EERT20240000360",
+            "menu": "https://www.sukiya.com.sg/menu-gyudon"
+          },
+          {
+            "name": "The Original Vadai",
+            "unit": "#01-37",
+            "detail": "A prawn vadai for the road. The online shop lists S$1.60 each. Check the counter price before ordering a batch.",
+            "hours": "Daily 9am–8.45pm",
+            "source": "https://theoriginalvadai.sg/index.php?route=information%2Fcontact",
+            "ref": "EEBN22020013082",
+            "menu": "https://theoriginalvadai.sg/index.php?product_id=P002&route=product%2Fproduct"
+          },
+          {
+            "name": "Big Fish Small Fish",
+            "unit": "#02-06",
+            "detail": "Take the lift to Level 2 for fish and chips. If the group arrives at 9pm, the kitchen is already at last orders.",
+            "hours": "11am–9.30pm · last order 9pm",
+            "source": "https://bigfishsmallfish.com/store-locations/",
+            "ref": "EERT20240001277"
+          }
+        ]
+      },
+      {
+        "name": "Tampines Mall",
+        "station": "Tampines",
+        "address": "4 Tampines Central 5 529510",
+        "approach": "Take Exit C or D. Check the name above the door before heading upstairs. Century Square shares both exits.",
+        "decision": "Meeting family with a pushchair? Send the floor with the restaurant name. There are chicken options on the ground floor, while a sit-down meal with sundaes takes you to Level 3.",
+        "source": "https://www.sbstransit.com.sg/Service/TrainInformation?Station=TAM&TrainLine=DTL",
+        "options": [
+          {
+            "name": "Nando’s",
+            "unit": "#01-46",
+            "detail": "Choose the heat level for your flame-grilled chicken here. Send the unit number if someone is meeting you outside the restaurant.",
+            "hours": "Daily 10am–10pm",
+            "source": "https://nandos.com.sg/restaurants",
+            "ref": "EERN21110013090"
+          },
+          {
+            "name": "Swensen’s Restaurant",
+            "unit": "#03-30",
+            "detail": "Battered Fish & Chips is listed at S$17.90 before dine-in service charge and GST. The branch takes table reservations if you want to stay for sundaes.",
+            "hours": "Daily 11am–10.30pm",
+            "source": "https://swensens.com.sg/outlets/swensens-tampines-mall/",
+            "ref": "EERN21050012416",
+            "menu": "https://swensens.com.sg/menu/"
+          },
+          {
+            "name": "Seoul Garden",
+            "unit": "#04-01",
+            "detail": "The weekend Premium buffet lists S$39.90++ per adult and S$19.95++ for ages 5–12. Two adults and a child come to S$99.75 before charges. Bring proof of age and confirm holiday pricing.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/malls/tampinesmall/en/stores/seoul-garden.html",
+            "ref": "EERN21120013320",
+            "menu": "https://www.seoulgarden.com.sg/menu"
+          },
+          {
+            "name": "IM QALB by Pun Im",
+            "unit": "#04-02",
+            "detail": "For a table sharing Southern Thai dishes, look for unit 02 on Level 4. Ask which dishes can be made milder before ordering for children.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/malls/tampinesmall/en/stores/im-qalb-by-pun-im.html",
+            "ref": "EERT26110000076"
+          },
+          {
+            "name": "KFC",
+            "unit": "#01-47",
+            "detail": "A fried chicken stop on the ground floor. Use unit 47 for collection to avoid a mix-up with the other chicken restaurant at 46.",
+            "hours": "",
+            "source": "https://www.capitaland.com/sg/malls/tampinesmall/en/stores/kfc.html",
+            "ref": "EERN21110012971"
+          }
+        ]
+      },
+      {
+        "name": "Tampines 1",
+        "station": "Tampines",
+        "address": "10 Tampines Central 1 529536",
+        "approach": "Follow Exit B towards Tampines One. Include Central 1 in the address if you’re booking a ride. The other two malls are on Central 5.",
+        "decision": "The mall lists nursing rooms, changing stations and water refills. For a late dinner, check the kitchen cut-off before you take the lift to B1. Two restaurants with a 10pm closing time can stop taking orders half an hour apart.",
+        "source": "https://www.tampines1.com.sg/family",
+        "options": [
+          {
+            "name": "Namu Bulgogi",
+            "unit": "#B1-K18",
+            "detail": "For Korean oakwood-grilled meat, keep the K in the unit number. On a regular Sunday, plan to order before 9pm.",
+            "hours": "11.30am–10pm · last order 9pm, or 9.30pm on Fridays, Saturdays and public holiday eves",
+            "source": "https://www.namubulgogi.com/contact",
+            "ref": "EERT20240001289"
+          },
+          {
+            "name": "Haruyama Udon",
+            "unit": "#B1-09",
+            "detail": "For a bowl of udon after 9pm, head to unit 09 while the kitchen is still taking orders. Leave time to queue.",
+            "hours": "Daily 11am–10pm · last order 9.30pm",
+            "source": "https://www.haruyamaudon.sg/locations",
+            "ref": "EERT20250000627"
+          },
+          {
+            "name": "Monster Planet",
+            "unit": "#01-08/09/10",
+            "detail": "For Japanese curry rice, stay on Level 1. The restaurant spans three units, so unit 09 on its own could send a friend to the wrong floor.",
+            "hours": "11am–10pm",
+            "source": "https://monsterplanet.com.sg/outlets/",
+            "ref": "EERT26050000079"
+          }
+        ]
+      },
+      {
+        "name": "Our Tampines Hub",
+        "station": "Tampines",
+        "address": "1 Tampines Walk 528523",
+        "approach": "Follow signs for Exits F and G towards Our Tampines Hub. The pool is on Level 6. After a swim, agree on a Festive Mall unit before taking the lift down for dinner.",
+        "decision": "On Level 1 the hawker centre occupies units 31 to 73. The restaurants outside that range have their own trading hours. Check any hawker stall separately by stall number.",
+        "source": "https://www.pa.gov.sg/our-network/our-tampines-hub/festive-mall-directory/",
+        "options": [
+          {
+            "name": "Fish & Co.",
+            "unit": "#01-15",
+            "detail": "Choose this Level 1 restaurant for a seafood dinner. If training finishes late, check the kitchen’s last order before everyone changes and comes down.",
+            "hours": "11am–9.30pm",
+            "source": "https://www.fish-co.com/outlets",
+            "ref": "EERT20230001266"
+          },
+          {
+            "name": "Old Chang Kee",
+            "unit": "#01-105",
+            "detail": "Pick up a curry puff on Level 1. Use the Festive Mall unit when sending directions to someone inside the hawker centre.",
+            "hours": "",
+            "source": "https://www.pa.gov.sg/our-network/our-tampines-hub/festive-mall-directory/",
+            "ref": "EERT25100000145"
+          },
+          {
+            "name": "Encik Tan",
+            "unit": "#01-12",
+            "detail": "For a local noodle meal, look for the restaurant at unit 12 on Level 1, outside the hawker stall block.",
+            "hours": "",
+            "source": "https://www.pa.gov.sg/our-network/our-tampines-hub/festive-mall-directory/",
+            "ref": "EERN22010013412"
+          },
+          {
+            "name": "D’Penyetz",
+            "unit": "#02-90/91",
+            "detail": "Head upstairs for ayam penyet. Agree on Level 2 if you’re splitting up to collect food for the family.",
+            "hours": "",
+            "source": "https://www.pa.gov.sg/our-network/our-tampines-hub/festive-mall-directory/",
+            "ref": "EERT20250000294"
+          }
+        ]
+      }
+    ]
+  },
+  "districts": [
+    {
+      "name": "The Star Vista",
+      "station": "Buona Vista",
+      "address": "1 Vista Exchange Green 138617",
+      "approach": "The Buona Vista walkway brings you to Level 2. For the family changing room, go down to B1 near Star Plaza. The nursing room is on Level 1.",
+      "decision": "For an evening performance, check the curtain time against the kitchen’s last order. A 10pm closing time leaves little room for dinner after a late show.",
+      "source": "https://www.thestar.sg/visit",
+      "options": [
+        {
+          "name": "Nando’s",
+          "unit": "#B1-09",
+          "detail": "Flame-grilled chicken on the same floor as the family changing room. Call 6694 0630 for the last order before a show.",
+          "hours": "Daily 10am–10pm",
+          "source": "https://nandos.com.sg/restaurants",
+          "ref": "EERN21110013070"
+        }
+      ],
+      "region": "central",
+      "id": "the-star-vista"
+    },
+    {
+      "name": "The Shoppes at Marina Bay Sands",
+      "station": "Bayfront",
+      "address": "2 Bayfront Avenue 018972",
+      "approach": "Take Bayfront MRT Exit C or D for The Shoppes. Put 2 Bayfront Avenue in the meeting message so nobody heads for the hotel lobby.",
+      "decision": "The B2 nursing rooms near units 50 and 101 open at 10.30am. That leaves a two-hour gap after Beanstro’s listed 8.30am opening. Confirm arrangements for an early breakfast.",
+      "source": "https://www.marinabaysands.com/company-information/directions-to-marina-bay-sands.html",
+      "options": [
+        {
+          "name": "Beanstro",
+          "unit": "#B2-20",
+          "detail": "MUIS lists #B2-020, shown as #B2-20 by the mall. This check covers unit 20 only. The separate 20A designation on the operator’s page is outside this match.",
+          "source": "https://www.marinabaysands.com/restaurants/beanstro.html",
+          "hours": "Sun–Thu 8.30am–10.30pm · Fri–Sat 8.30am–11.30pm. Confirm holiday hours.",
+          "ref": "EERN21120013230"
+        }
+      ],
+      "region": "central",
+      "id": "the-shoppes-at-marina-bay-sands"
+    },
+    {
+      "name": "AMK Hub",
+      "station": "Ang Mo Kio",
+      "address": "53 Ang Mo Kio Avenue 3 569933",
+      "approach": "Use the MRT underpass or come in from Ang Mo Kio Bus Interchange. If you need the baby room, look near Yun Nam Hair Care on Level 3.",
+      "decision": "Decide on Level 1 whether there’s time to sit down before your bus. Units 32 and 34 give you a takeaway and a hot-plate meal on the same floor.",
+      "source": "https://sg.linkreit.com/malls/amk-hub/mall-info/about-mall/",
+      "options": [
+        {
+          "name": "Old Chang Kee",
+          "unit": "#01-32",
+          "detail": "Pick up a curry puff on Level 1 before heading home.",
+          "hours": "Daily 10am–10pm",
+          "source": "https://sg.linkreit.com/malls/amk-hub/stores/old-chang-kee/",
+          "ref": "EEBN20090011410"
+        },
+        {
+          "name": "Pepper Lunch",
+          "unit": "#01-34",
+          "detail": "Allow time for the pepper rice to cook on the hot plate at your table.",
+          "hours": "Daily 10am–10pm",
+          "source": "https://sg.linkreit.com/malls/amk-hub/stores/pepper-lunch/",
+          "ref": "EERN22010013433"
+        }
+      ],
+      "region": "north-east",
+      "id": "amk-hub"
+    },
+    {
+      "name": "City Square Mall",
+      "station": "Farrer Park",
+      "address": "180 Kitchener Road 208539",
+      "approach": "Follow Farrer Park MRT Exit I to the B1 mall entrance. The nursing room is beside the toilets on B1. A second one is on Level 2.",
+      "decision": "With a pushchair, you can stay on B1 from the station to the meal. Keep the K in kiosk numbers when sharing collection details.",
+      "source": "https://www.citysquaremall.com.sg/about-us/getting-here/",
+      "options": [
+        {
+          "name": "KFC",
+          "unit": "#B1-29/30",
+          "detail": "Fried chicken in the double unit on the station entrance floor.",
+          "hours": "",
+          "source": "https://www.citysquaremall.com.sg/shops/shop-list/kfc/",
+          "ref": "EERN21110012972"
+        },
+        {
+          "name": "Old Chang Kee",
+          "unit": "#B1-K5",
+          "detail": "Pick up a pastry at kiosk K5 before leaving the basement.",
+          "hours": "",
+          "source": "https://www.citysquaremall.com.sg/shops/shop-list/old-chang-kee/",
+          "ref": "EEBN20090011436"
+        }
+      ],
+      "region": "central",
+      "id": "city-square-mall"
+    },
+    {
+      "name": "Tiong Bahru Plaza",
+      "station": "Tiong Bahru",
+      "address": "302 Tiong Bahru Road 168732",
+      "approach": "Take Exit B into the mall from Tiong Bahru MRT. Use the full name Tiong Bahru Plaza when arranging lunch. Tiong Bahru Market is a separate stop.",
+      "decision": "Pick up a takeaway on B1 before heading into the neighbourhood. The mall also lists a water refill station and family rooms. Ask at the Level 2 service counter for directions.",
+      "source": "https://www.tiongbahruplaza.com.sg/visit",
+      "options": [
+        {
+          "name": "WOK HEY",
+          "unit": "#B1-113",
+          "detail": "Collect a stir-fried rice or noodle box at unit 113. Check the pickup time before leaving the station.",
+          "hours": "",
+          "source": "https://www.tiongbahruplaza.com.sg/whats-on/offers/wok-hey-gives-back-this-christmas-",
+          "ref": "EEBN20090011429"
+        }
+      ],
+      "region": "central",
+      "id": "tiong-bahru-plaza"
+    },
+    {
+      "name": "Lot One Shoppers’ Mall",
+      "station": "Choa Chu Kang",
+      "address": "21 Choa Chu Kang Avenue 4 689812",
+      "approach": "Lot One sits beside Choa Chu Kang MRT, LRT and the bus interchange. Meet inside the mall on B1 if the group is arriving on different services.",
+      "decision": "The B1 nursing room is near Raffles Medical at #B1-07A. The Level 3 room is inside the women’s toilet, which may affect who can use it.",
+      "source": "https://www.capitaland.com/sg/malls/lotone/en/concierge.html",
+      "options": [
+        {
+          "name": "Old Chang Kee",
+          "unit": "#B1-K23",
+          "detail": "Look for kiosk K23 on the same level as the basement nursing room for a snack to take home.",
+          "hours": "",
+          "source": "https://www.capitaland.com/sg/en/shop/malls/stores/old-chang-kee.html",
+          "ref": "EEBN20090011391"
+        },
+        {
+          "name": "Sanook Kitchen",
+          "unit": "#01-06/07",
+          "detail": "For a sit-down lunch, meet on Level 1 for Thai curries and seafood. Call 6235 2670 to check space for a large table.",
+          "source": "https://sanookkitchen.com.sg/sanook-kitchen-locations/",
+          "hours": "11am–10pm",
+          "ref": "EERT20230000026"
+        },
+        {
+          "name": "WOK HEY",
+          "unit": "#B1-K27",
+          "detail": "Pick up fried rice, ramen or udon at kiosk K27 before changing to the LRT.",
+          "source": "https://www.capitaland.com/sg/en/shop/malls/stores/wok-hey.html",
+          "hours": "",
+          "ref": "EEBN21070012608"
+        },
+        {
+          "name": "CRAVE",
+          "unit": "#B1-K19",
+          "detail": "For nasi lemak to take home, head to K19 on the same level as the basement nursing room.",
+          "source": "https://www.capitaland.com/sg/malls/lotone/en/stores/crave0.html",
+          "hours": "",
+          "ref": "EERT20230001332"
+        }
+      ],
+      "region": "west",
+      "id": "lot-one-shoppers-mall"
+    },
+    {
+      "name": "Hougang Mall",
+      "station": "Hougang",
+      "address": "90 Hougang Avenue 10 538766",
+      "approach": "Leave Hougang MRT by Exit B. Check that your group has the Avenue 10 address. Hougang 1 is a different mall.",
+      "decision": "Coming from the library? SUKIYA takes its last order at 9.30pm. Leave time to get to the basement before the kitchen closes.",
+      "source": "https://www.hougangmall.com.sg/visit",
+      "options": [
+        {
+          "name": "SUKIYA",
+          "unit": "#B1-27",
+          "detail": "For a late rice bowl, allow for the 9.30pm last order. The kitchen stops taking orders half an hour before closing.",
+          "source": "https://www.sukiya.com.sg/location",
+          "hours": "Daily 8am–10pm · last order 9.30pm",
+          "ref": "EERT26020000074"
+        },
+        {
+          "name": "Sanook Kitchen",
+          "unit": "#02-22",
+          "detail": "The Level 2 Thai restaurant is on the same floor as the customer service counter. Call 6485 3848 to check the last seating.",
+          "source": "https://sanookkitchen.com.sg/sanook-kitchen-locations/",
+          "hours": "11am–10pm",
+          "ref": "EERT26100000048"
+        },
+        {
+          "name": "Old Chang Kee",
+          "unit": "#01-18D",
+          "detail": "For a snack before heading to the bus interchange, look for the D in 18D on Level 1.",
+          "source": "https://www.oldchangkee.com/outlets.htm",
+          "hours": "",
+          "ref": "EESB26050000034"
+        }
+      ],
+      "region": "north-east",
+      "id": "hougang-mall"
+    },
+    {
+      "name": "Bukit Panjang Plaza",
+      "station": "Bukit Panjang",
+      "address": "1 Jelebu Road 677743",
+      "approach": "From Bukit Panjang MRT or LRT, aim for Jelebu Road. Friends on Petir Road may be waiting at Hillion Mall.",
+      "decision": "For a library outing, Bukit Panjang Public Library is on Level 4. Plan a sit-down lunch one floor below or pick up breakfast on Level 1.",
+      "source": "https://www.bukitpanjangplaza.com/visit-us/",
+      "options": [
+        {
+          "name": "Andes by Astons",
+          "unit": "#03-10",
+          "detail": "Steak, chicken or fish on Level 3 after the library. Check which mains include two sides before adding extras.",
+          "hours": "Daily 11.30am–10pm",
+          "source": "https://andes.sg/",
+          "ref": "EERN21070012653"
+        },
+        {
+          "name": "CRAVE",
+          "unit": "#01-18",
+          "detail": "The Level 1 nasi lemak counter lists a 7am start. Check which mall entrance opens early.",
+          "hours": "Daily 7am–10pm",
+          "source": "https://www.bukitpanjangplaza.com/store-directory/crave/",
+          "ref": "EEBN21050012335"
+        }
+      ],
+      "region": "west",
+      "id": "bukit-panjang-plaza"
+    },
+    {
+      "name": "Hillion Mall",
+      "station": "Bukit Panjang",
+      "address": "17 Petir Road 678278",
+      "approach": "Follow the B3 MRT linkway to the B2 escalator at Hillion. The mall also serves the Bukit Panjang LRT and bus interchange.",
+      "decision": "For a quick stop between trains, B2 has a changing room. For nursing, head to Level 2. Allow time to travel between the two floors.",
+      "source": "https://www.hillionmall.com.sg/mall-information/amenities/",
+      "options": [
+        {
+          "name": "Old Chang Kee",
+          "unit": "#B2-36",
+          "detail": "Collect takeaway snacks on the floor above the B3 station linkway.",
+          "hours": "",
+          "source": "https://www.oldchangkee.com/outlets.htm",
+          "ref": "EESB25100000108"
+        }
+      ],
+      "region": "west",
+      "id": "hillion-mall"
+    },
+    {
+      "name": "Punggol Coast Mall",
+      "station": "Punggol Coast",
+      "address": "84 Punggol Way 829911",
+      "approach": "Stay on the North East Line to Punggol Coast, NE18. Both exits lead into Punggol Digital District. Alighting at Punggol puts you by Waterway Point instead.",
+      "decision": "Include the block and floor in your meeting message. The hawker centre is on Level 2 of 84 Punggol Way, while the rice bowl restaurant is on Level 1.",
+      "source": "https://www.punggoldigitaldistrict.sg/get-to-pdd",
+      "options": [
+        {
+          "name": "SUKIYA",
+          "unit": "#01-86/87",
+          "detail": "For a gyudon before class or a late supper, confirm service directly. The mall and operator publish different opening times.",
+          "hours": "",
+          "source": "https://www.sukiya.com.sg/location",
+          "ref": "EERT20250000667"
+        }
+      ],
+      "region": "north-east",
+      "id": "punggol-coast-mall"
+    }
+  ]
+}

@@ -1,144 +1,114 @@
-import type { Metadata } from "next";
+import { notes } from "@/lib/pair-notes";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { STATUS_META } from "@/lib/halal-status";
-import { allComparePairs, getComparePair, compareSummary } from "@/lib/brand-compare";
-import { HALALSG_BASE } from "@/lib/muis";
-import { pageMeta } from "@/lib/seo";
-import { JsonLd, articleJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/components/seo/json-ld";
-import { StatusCard } from "@/components/halal-check/status-card";
-import { Alternatives } from "@/components/halal-check/content-sections";
-
-/* Curated "X vs Y: which is halal?" comparison pages. The pair list in
-   lib/brand-compare.ts is the whole universe — dynamicParams=false means an
-   uncurated pair 404s at the router, and the sitemap only ever lists pages
-   that actually build. */
-export const revalidate = 3600;
+import { pageMeta, SITE } from "@/lib/seo";
+import { JsonLd, breadcrumbJsonLd } from "@/components/seo/json-ld";
+import { pairs, brands, directory } from "@/lib/brand-guides";
+import "../../../../styles/brands.css";
+type Props = { params: Promise<{ pair: string }> };
 export const dynamicParams = false;
-
-export async function generateStaticParams() {
-  return (await allComparePairs()).map((p) => ({ pair: p.pairSlug }));
+export function generateStaticParams() {
+  return pairs.map((p) => ({ pair: p.slug }));
 }
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ pair: string }>;
-}): Promise<Metadata> {
+async function getPair({ params }: Props) {
   const { pair } = await params;
-  const p = await getComparePair(pair);
-  if (!p) return pageMeta({ title: "Is it halal?", path: `/is-halal/compare/${pair}` });
-  const desc = compareSummary(p.a, p.b);
+  const p = pairs.find((x) => x.slug === pair);
+  if (!p) notFound();
+  return p;
+}
+export async function generateMetadata(props: Props) {
+  const p = await getPair(props);
   return pageMeta({
-    title: `${p.a.brand} vs ${p.b.brand}: Which Is Halal in Singapore? (2026)`,
-    description: desc.length > 155 ? desc.slice(0, 152) + "…" : desc,
-    path: `/is-halal/compare/${p.pairSlug}`,
+    path: p.path,
+    title: p.name + " · Singapore halal checks (2027 edition)",
     absoluteTitle: true,
+    description:
+      "Compare the Singapore evidence for " +
+      p.name +
+      ". Check the sources, outlet details and what to ask before ordering.",
   });
 }
-
-export default async function Page({ params }: { params: Promise<{ pair: string }> }) {
-  const { pair } = await params;
-  const p = await getComparePair(pair);
-  if (!p) notFound();
-  const { a, b } = p;
-  const title = `${a.brand} vs ${b.brand}: Which Is Halal in Singapore?`;
-  const summary = compareSummary(a, b);
-
-  const faq = [
-    { q: `Is ${a.brand} halal in Singapore?`, a: a.answer },
-    { q: `Is ${b.brand} halal in Singapore?`, a: b.answer },
-    { q: `${a.brand} or ${b.brand} — which should halal-conscious diners choose?`, a: summary },
-  ];
-
-  // Certified alternatives only matter when neither side is certified.
-  const neitherCertified = a.status !== "certified" && b.status !== "certified";
-  const alternatives = neitherCertified ? (a.alternatives || b.alternatives || []) : [];
-
-  const others = (await allComparePairs()).filter((x) => x.pairSlug !== p.pairSlug).slice(0, 8);
-
+export default async function Compare(props: Props) {
+  const p = await getPair(props);
   return (
-    <>
+    <article className="hh-page hh-wrap brand-ed">
       <JsonLd
         data={[
-          articleJsonLd({
-            headline: `${title} (2026)`,
-            description: summary,
-            path: `/is-halal/compare/${p.pairSlug}`,
-          }),
           breadcrumbJsonLd([
             { name: "Home", path: "/" },
             { name: "Is it halal?", path: "/is-halal" },
-            { name: `${a.brand} vs ${b.brand}`, path: `/is-halal/compare/${p.pairSlug}` },
+            { name: p.name, path: p.path },
           ]),
-          faqJsonLd(faq),
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            name: p.name + " · Singapore halal checks (2027 edition)",
+            url: SITE.url + p.path,
+            lastReviewed: "2026-12-16",
+            inLanguage: "en-SG",
+            about: p.sides.map((s) => ({ "@type": "Brand", name: s.name })),
+            citation: Array.from(
+              new Set([
+                directory,
+                ...p.sides.flatMap((s) => s.sources.map((r) => r.url)),
+              ]),
+            ),
+          },
         ]}
       />
-      <div className="screen-in hh-page">
-        <section className="seo-hero hh-pattern">
-          <div className="hh-wrap">
-            <nav className="flex g6 center faint" aria-label="Breadcrumb" style={{ fontSize: ".82rem", fontWeight: 600, marginBottom: 10 }}>
-              <Link className="link-inline" href="/">Home</Link><span>›</span>
-              <Link className="link-inline" href="/is-halal">Is it halal?</Link><span>›</span>
-              <span style={{ color: "var(--ink)" }}>{a.brand} vs {b.brand}</span>
-            </nav>
-            <span className="eyebrow">Halal comparison</span>
-            <h1 style={{ fontSize: "clamp(1.7rem,4vw,2.5rem)", maxWidth: 760, marginTop: 8 }}>{title}</h1>
-            <p className="hs-answer" style={{ marginTop: 12, maxWidth: 680 }}>{summary}</p>
-          </div>
-        </section>
-
-        <div className="hh-wrap hh-section">
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: 18, alignItems: "start" }}>
-            <StatusCard b={a} />
-            <StatusCard b={b} />
-          </div>
-
-          <div className="notice notice-warn" style={{ marginTop: 22 }}>
-            <span>
-              <strong>Important:</strong> Halal certification is per-premises and can change. Statuses reflect publicly
-              available information as of {a.lastChecked} — always confirm the current status on the official{" "}
-              <a className="link-inline" href={HALALSG_BASE} target="_blank" rel="noopener noreferrer">MUIS HalalSG register</a>.
-              Humble Halal is a discovery platform, not a halal certifier.
-            </span>
-          </div>
-
-          {alternatives.length ? (
-            <div style={{ marginTop: 26 }}>
-              <Alternatives items={alternatives} />
+      <nav className="be-crumb" aria-label="Breadcrumb">
+        <Link href="/">Home</Link> / <Link href="/is-halal">Is it halal?</Link>{" "}
+        / Comparisons
+      </nav>
+      <div className="be-k">Singapore halal checks　 /　 2027 edition</div>
+      <h1>{p.name}</h1>
+      <p className="be-date">
+        Reviewed <time dateTime="2026-12-16">16 Dec 2026</time> · Evidence
+        applies to the premises or products named below.
+      </p>
+      <p style={{ maxWidth: "68ch", fontSize: "1.13rem" }}>{notes[p.slug]}</p>
+      <div className="be-pair">
+        {p.sides.map((b) => (
+          <section key={b.slug} className={"be-" + b.group}>
+            <h2>{b.name}</h2>
+            <p className="be-answer">{b.answer}</p>
+            <p>{b.detail}</p>
+            {b.outlets.map((o) => (
+              <p key={o.ref}>
+                {o.unit}
+                <br />
+                <a href={directory}>MUIS reference {o.ref}</a>
+              </p>
+            ))}
+            <div className="be-tip">
+              <h3>Before you order</h3>
+              {b.tip}
             </div>
-          ) : null}
-
-          <section style={{ marginTop: 26 }}>
-            <h2 style={{ fontSize: "1.2rem", marginBottom: 12 }}>Read the full answers</h2>
-            <div className="hub-grid">
-              {[a, b].map((x) => {
-                const m = STATUS_META[x.status];
-                return (
-                  <Link key={x.slug} href={`/is-halal/${x.slug}`} className="hs-row">
-                    <span className="hs-row-name">Is {x.brand} halal?</span>
-                    <span className={`hs-pill hs-${m.tone}`}>{m.verdict}</span>
-                  </Link>
-                );
-              })}
-            </div>
+            <h3>Sources</h3>
+            {b.sources.map((s) => (
+              <p key={s.url}>
+                <a href={s.url}>{s.label} ↗</a>
+              </p>
+            ))}
+            {brands.some((x) => x.slug === b.slug) && (
+              <Link prefetch={false} href={b.path}>
+                Read the {b.name} check →
+              </Link>
+            )}
           </section>
-
-          {others.length ? (
-            <section style={{ marginTop: 26 }}>
-              <h2 style={{ fontSize: "1.2rem", marginBottom: 12 }}>More halal comparisons</h2>
-              <div className="hub-grid">
-                {others.map((x) => (
-                  <Link key={x.pairSlug} href={`/is-halal/compare/${x.pairSlug}`} className="hs-row">
-                    <span className="hs-row-name">{x.a.brand} vs {x.b.brand}</span>
-                  </Link>
-                ))}
-              </div>
-            </section>
-          ) : null}
-
-        </div>
+        ))}
       </div>
-    </>
+      <p>
+        A missing directory match alone cannot establish whether food is halal.{" "}
+        <Link href="/blog/how-to-check-muis-halal-certification">
+          How to check a certificate
+        </Link>
+      </p>
+      <div className="be-bottom">
+        <Link href="/is-halal#comparisons">All comparisons</Link>
+        <a href={directory}>Search MUIS ↗</a>
+        <Link href="/contact">Send a correction</Link>
+      </div>
+    </article>
   );
 }

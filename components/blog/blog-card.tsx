@@ -1,10 +1,10 @@
 /* Reusable blog card with a feature image. Used on the blog index, category
    pages, and the related-posts rail. Server component — pure markup. */
+import { Message } from "./message";
 import Link from "next/link";
-import Image from "next/image";
+import { CoverImage } from "@/components/blog/cover-image";
 import type { BlogPost } from "@/lib/blog";
 import { getCategory } from "@/lib/blog-categories";
-import { isUnoptimizedImageSrc } from "@/lib/img";
 
 type CardPost = Pick<
   BlogPost,
@@ -20,12 +20,10 @@ function fmtDate(iso: string) {
 export function BlogCard({
   post,
   headingLevel = "h3",
-  priority = false,
 }: {
   post: CardPost;
   /** Use h2 on the index (SEO heading order); h3 inside grids/rails. */
   headingLevel?: "h2" | "h3";
-  priority?: boolean;
 }) {
   const Heading = headingLevel;
   const cat = getCategory(post.category);
@@ -33,14 +31,11 @@ export function BlogCard({
     <Link prefetch={false} href={`/blog/${post.slug}`} className="blog-card">
       <div className="blog-card-media">
         {post.image ? (
-          <Image
+          <CoverImage
             src={post.image}
             alt={post.imageAlt || post.title}
-            fill
-            sizes="(max-width:560px) 100vw, (max-width:860px) 50vw, 360px"
-            priority={priority}
-            unoptimized={isUnoptimizedImageSrc(post.image)}
-            style={{ objectFit: "cover" }}
+            sizes="(max-width:600px) 29vw, (max-width:960px) 30vw, 280px"
+            compact
           />
         ) : (
           <div className="blog-card-media-ph" aria-hidden="true" />
@@ -51,7 +46,8 @@ export function BlogCard({
         <Heading className="blog-card-title">{post.title}</Heading>
         <p className="blog-card-dek">{post.dek}</p>
         <span className="blog-card-meta">
-          {fmtDate(post.datePublished)} · {post.readMins} min read
+          <time dateTime={post.datePublished}>{fmtDate(post.datePublished)}</time>
+          <span>{post.readMins} <Message id="mag.minutes" /></span>
         </span>
       </div>
     </Link>

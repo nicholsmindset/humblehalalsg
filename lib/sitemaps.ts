@@ -1,3 +1,5 @@
+import {brandPaths} from "./brand-slugs";
+import {islandUrls} from "./island";
 /* Segmented sitemaps. The index lives at /sitemap.xml and each section at
    /sitemap/<segment>.xml, so Search Console can report indexation per content
    type and no single file approaches Google's 50k-URL limit. Served by explicit
@@ -5,6 +7,7 @@
    convention, which does not emit an index alongside generateSitemaps. */
 import { allBlogPosts } from "@/lib/cms-blog";
 import { allCategories } from "@/lib/blog-categories";
+import {keys,href} from "./plan";
 import { SITE } from "@/lib/seo";
 
 export const SITEMAP_SEGMENTS = ["core", "blog"] as const;
@@ -67,7 +70,7 @@ export async function segmentUrls(seg: string): Promise<SitemapUrl[]> {
         priority: 0.6,
         image: c.heroImage || undefined,
       }));
-      return [...blogEntries, ...blogCatEntries];
+      return [...blogEntries, ...blogCatEntries, ...["/is-halal",...brandPaths.map(slug=>"/is-halal/"+slug),"/plan",...islandUrls, ...keys.filter(id=>id!=="my-list").map(href)].map(path=>({loc:base+path,changefreq:"weekly" as const}))];
     }
 
     default:

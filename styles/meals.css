@@ -1,0 +1,44 @@
+.hh-app .meal-box {
+  --meal-ink:#073e3e;
+  --meal-line:#bbcec6;
+  color:var(--meal-ink);
+  background:#f4f7f1;
+  border-block:2px solid var(--meal-ink);
+  font:1rem/1.5 var(--font-hanken),sans-serif;
+  padding:clamp(14px,3vw,28px);
+  margin:2rem auto;
+  scroll-margin-top:7rem;
+  font-variant-numeric:tabular-nums;
+  overflow-wrap:anywhere;
+}
+.hh-app .meal-box h2 {margin:6px 0 12px; font:700 clamp(1.6rem,3vw,2.25rem)/1.1 var(--serif);letter-spacing:-.025em}
+.meal-box p {margin:10px 0}
+.hh-app .meal-note {color:#405b56;font-size:.92rem}
+.meal-box a {color:#085d55;text-decoration:underline;text-underline-offset:.18em}
+.meal-kicker {font-size:.77rem;font-weight:740;letter-spacing:.08em;text-transform:uppercase;color:#92381c}
+.meal-grid,.meal-offers {display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));margin:14px 0}
+.meal-offers {grid-template-columns:repeat(2,minmax(0,1fr))}
+.meal-offers fieldset {padding:14px;border:1px solid var(--meal-line);margin:0;background:white;min-width:0}
+.meal-offers legend {font-size:1.16rem;font-weight:740}
+.meal-offers .meal-grid {grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0}
+.meal-box label,.meal-wait label {font-size:.94rem;font-weight:680;line-height:1.4;min-width:0}
+.meal-box :is(input:not([type=checkbox]),select),.meal-box button {background:#fffefa;border:1px solid #567c72;border-radius:5px;color:inherit;font:500 1rem/1.3 var(--font-hanken),sans-serif;padding:10px;min-height:46px}
+.meal-box :is(input:not([type=checkbox]),select) {display:block;width:100%;min-width:0;margin-top:5px}
+.meal-box button {cursor:pointer;color:#075349;font-weight:670}
+.meal-box button:hover {background:#e7efdc}
+.meal-box input::placeholder {color:#586b63}
+.hh-app .meal-box :is(select,input,button,a):focus-visible,.hh-app .meal-wait input:focus-visible {outline:3px solid #ae4819;outline-offset:3px}
+.meal-result {margin:14px 0 0;padding:16px;background:#073e3e;color:white}
+.meal-result strong {font:700 1.65rem/1.2 var(--serif);color:#deff7d;display:block;margin-bottom:4px}
+.meal-breakdown {margin-top:18px;padding-top:12px;border-top:1px solid var(--meal-line)}
+.meal-breakdown :is(strong,span) {display:block}
+.meal-terms,.meal-links {display:flex;gap:8px 18px;align-items:center;min-height:44px}
+.meal-terms input {width:20px;height:20px;flex-shrink:0;accent-color:#085d55}
+.meal-links {flex-wrap:wrap;font-weight:700;margin:.45rem 0}
+.meal-links a {display:inline-flex;align-items:center;min-height:44px}
+.order-table .meal-wait {background:#edf5ee;margin:4px 4% 12px;padding:12px 16px}
+.order-table .meal-wait label {display:flex;justify-content:space-between;margin:0;min-height:22px;flex-wrap:wrap}
+.order-table .meal-wait input {width:100%;height:44px;display:block;cursor:pointer}
+.order-table .meal-wait small {font-size:.9rem}
+@media(max-width:730px){.meal-offers{grid-template-columns:1fr}}
+@media(max-width:380px){.meal-offers .meal-grid{grid-template-columns:1fr}.meal-box .meal-links{gap:5px}}

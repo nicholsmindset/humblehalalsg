@@ -3,10 +3,12 @@
    published set (allBlogPosts), so scheduled/future posts never leak. */
 import { allBlogPosts } from "@/lib/cms-blog";
 import { getCategory } from "@/lib/blog-categories";
+import { publicationImage } from "@/lib/publication-media";
 import { SITE } from "@/lib/seo";
 
 export const dynamic = "force-static";
-export const revalidate = 86400;
+// Release the RSS snapshot with the static posts and sitemaps.
+export const revalidate = false;
 
 function esc(s: string): string {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -18,7 +20,8 @@ export async function GET() {
   const items = posts
     .map((p) => {
       const url = `${SITE.url}/blog/${p.slug}`;
-      const pub = new Date(`${p.dateModified || p.datePublished}T09:00:00+08:00`).toUTCString();
+      const pub = new Date(`${p.datePublished}T09:00:00+08:00`).toUTCString();
+      const meta = p.image && publicationImage(p.image);
       const cat = getCategory(p.category)?.name || "";
       return [
         "    <item>",
@@ -28,7 +31,7 @@ export async function GET() {
         `      <pubDate>${pub}</pubDate>`,
         cat ? `      <category>${esc(cat)}</category>` : "",
         `      <description>${esc(p.metaDescription || p.dek)}</description>`,
-        p.image ? `      <enclosure url="${esc(p.image)}" type="image/jpeg" />` : "",
+        meta ? `      <enclosure url="${esc(new URL(p.image, SITE.url).href)}" type="${meta.type}" length="${meta.bytes}" />` : "",
         "    </item>",
       ]
         .filter(Boolean)
@@ -52,7 +55,7 @@ ${items}
   return new Response(xml, {
     headers: {
       "content-type": "application/rss+xml; charset=utf-8",
-      "cache-control": "public, max-age=3600, s-maxage=86400",
+      "cache-control": "public, max-age=0, must-revalidate",
     },
   });
 }

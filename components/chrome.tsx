@@ -8,9 +8,10 @@ import { SITE } from "@/lib/seo";
 import { allCategories } from "@/lib/blog-categories";
 import { track } from "@/lib/analytics";
 import { useApp } from "./app-context";
-import { Badge, Icon, Logo, useBodyScrollLock, useDialog } from "./ui";
+import { Badge, Icon, useBodyScrollLock, useDialog } from "./ui";
 import { ScreenLink } from "./screen-link";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 /* ---------------- CERTIFIED-ONLY TOGGLE ---------------- */
 export function CertifiedToggle({ compact }: { compact?: boolean }) {
@@ -200,29 +201,52 @@ export function Onboarding() {
 }
 
 /* ---------------- TOP NAV (desktop) ---------------- */
+function Wordmark({ close }: { close?: () => void }) {
+  return <Link prefetch={false} className="press-logo" href="/" onClick={close}>
+    <svg width="36" height="36" viewBox="-20 -20 40 40" aria-hidden="true">
+      {Array.from({ length: 8 }, (_, i) => <ellipse key={i} transform={`rotate(${45*i})`} cx="0" cy="-11.8" rx="3.9" ry="7.8" />)}
+    </svg>
+    Humble Halal
+  </Link>;
+}
+
+const sections = [
+  ["/blog/category/restaurants-cafes", "mag.eat"],
+  ["/blog/category/areas-malls", "mag.areas"],
+  ["/blog/category/cuisines", "mag.cuisines"],
+  ["/is-halal", "mag.checkHalal"],
+  ["/blog/category/prayers-deen", "mag.life"],
+  ["/plan", "plan.plan"],
+  ["/blog", "mag.guides"],
+] as const;
+
+function SectionLinks({ close }: { close?: () => void }) {
+  const { t } = useApp();
+  const pathname = usePathname();
+  return sections.map(([href, key]) => (
+    <Link key={href} href={href} prefetch={false} onClick={close} aria-current={pathname === href ? "page" : undefined}>
+      {t(key)}
+    </Link>
+  ));
+}
+
+function SearchLink() {
+  const pathname = usePathname();
+  const { t } = useApp();
+  return <Link className="press-search" href="/blog#guide-search" prefetch={false}
+    aria-label={t("mag.search")} onClick={() => { if (pathname === "/blog") document.getElementById("guide-search")?.focus(); }}>
+    <Icon name="search" size={23} />
+  </Link>;
+}
+
 export function TopNav() {
-  const { navigate } = useApp();
-  const links = [
-    { id: "blog", label: "Guides" },
-    { id: "contact", label: "Contact" },
-    { id: "about", label: "About" },
-  ];
   return (
     <header className="hh-topnav">
       <div className="hh-wrap inner">
-        <Logo onClick={() => navigate("home")} />
-        <nav aria-label="Primary">
-          {links.map((l, i) => (
-            <ScreenLink key={i} screen={l.id} activeClassName="active">
-              {l.label}
-            </ScreenLink>
-          ))}
-        </nav>
-        <div className="spacer" />
-        <div className="top-actions flex g8 center">
-          <LangToggle />
-          <ScreenLink screen="blog" className="btn btn-primary btn-sm">Read the guides</ScreenLink>
-        </div>
+        <Wordmark />
+        <nav aria-label="Primary"><SectionLinks /></nav>
+        <LangToggle />
+        <SearchLink />
       </div>
     </header>
   );
@@ -230,7 +254,7 @@ export function TopNav() {
 
 /* ---------------- MOBILE TOP BAR + MENU DRAWER ---------------- */
 export function MobileBar() {
-  const { navigate } = useApp();
+  const { t } = useApp();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const close = useCallback(() => setOpen(false), []);
@@ -247,40 +271,16 @@ export function MobileBar() {
       background.forEach((node) => { node.inert = false; });
     };
   }, [open]);
-  const go = (screen: string) => {
-    close();
-    navigate(screen);
-  };
-
-  // Mobile primary nav — keep parity with desktop TopNav.
-  const links: [string, string, string][] = [
-    ["blog", "Guides", "doc"],
-    ["home", "Home", "home"],
-    ["about", "About", "heart"],
-  ];
-  const more: [string, string, string][] = [
-    ["faq", "FAQ", "doc"],
-    ["contact", "Contact us", "mail"],
-  ];
-
   return (
     <>
-      <div className="hh-mobilebar">
-        <Logo onClick={() => navigate("home")} />
-        <div className="flex g8 center">
-          <LangToggle />
-          <button
-            className="mobilebar-burger"
-            onClick={() => setOpen(true)}
-            aria-label="Open menu"
-            aria-expanded={open}
-            aria-controls="mobile-navigation-menu"
-          >
-            <Icon name="menu" size={24} />
-          </button>
-        </div>
-      </div>
-
+      <header className="hh-mobilebar">
+        <button className="mobilebar-burger" onClick={() => setOpen(true)}
+          aria-label={t("mag.open")} aria-expanded={open} aria-controls="mobile-navigation-menu">
+          <Icon name="menu" size={24} />
+        </button>
+        <Wordmark />
+        <SearchLink />
+      </header>
       {open && (
         <div
           className="nav-drawer-veil"
@@ -290,49 +290,26 @@ export function MobileBar() {
         >
           <aside id="mobile-navigation-menu" className="nav-drawer" ref={ref} role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title">
             <div className="nav-drawer-head">
-              <div id="mobile-menu-title"><Logo onClick={() => go("home")} /></div>
+              <div id="mobile-menu-title"><Wordmark close={close} /></div>
               <button
                 className="btn btn-ghost btn-sm"
                 style={{ padding: 8 }}
                 onClick={() => setOpen(false)}
-                aria-label="Close menu"
+                aria-label={t("mag.close")}
                 data-dialog-initial-focus
               >
                 <Icon name="x" size={20} />
               </button>
             </div>
 
-            <nav className="nav-drawer-links" aria-label="Primary">
-              {links.map(([id, label, icon]) => (
-                <ScreenLink
-                  key={id}
-                  screen={id}
-                  className="nav-drawer-link"
-                  activeClassName="active"
-                  intent
-                  onClick={close}
-                >
-                  <Icon name={icon} size={20} />
-                  <span>{label}</span>
-                  <Icon name="arrow" size={16} className="nav-drawer-arrow" />
-                </ScreenLink>
-              ))}
+            <nav className="press-menu" aria-label="Primary">
+              <SectionLinks close={close} />
+              <Link href="/plan/my-list" onClick={close}>{t("plan.my")}</Link>
+              <Link href="/about" onClick={close}>{t("footer.link.about")}</Link>
+              <Link href="/contact" onClick={close}>{t("footer.link.contact")}</Link>
+              <Link href="/faq" onClick={close}>{t("footer.link.faq")}</Link>
             </nav>
-
-            {/* Real anchors (crawlable, middle-clickable — audit #167); still
-                close the drawer on tap. */}
-            <div className="nav-drawer-cta">
-              <ScreenLink screen="blog" className="btn btn-primary btn-block" onClick={close}>Read the guides</ScreenLink>
-            </div>
-
-            <div className="nav-drawer-more">
-              {more.map(([id, label, icon]) => (
-                <ScreenLink key={id} screen={id} className="nav-drawer-morelink" intent onClick={close}>
-                  <Icon name={icon} size={16} />
-                  <span>{label}</span>
-                </ScreenLink>
-              ))}
-            </div>
+            <LangToggle />
           </aside>
         </div>
       )}
@@ -342,19 +319,24 @@ export function MobileBar() {
 
 /* ---------------- BOTTOM NAV (mobile) ---------------- */
 export function BottomNav() {
+  const { t } = useApp();
+  const path = usePathname();
   const tabs = [
-    { id: "home", icon: "home", label: "Home" },
-    { id: "blog", icon: "doc", label: "Guides" },
-    { id: "about", icon: "heart", label: "About" },
-    { id: "contact", icon: "mail", label: "Contact" },
+    { href: "/", icon: "home", label: t("tab.home") },
+    { href: "/plan", icon: "pin", label: t("plan.explore") },
+    { href: "/blog#guide-search", icon: "search", label: t("plan.search") },
+    { href: "/plan/my-list", icon: "bookmark", label: t("plan.savedTab") },
+    { href: "/blog", icon: "doc", label: t("mag.guides") },
   ];
+  const current = tabs.some(tab => tab.href === path) ? path : path.startsWith("/blog/") ? "/blog" : path.startsWith("/plan/")?"/plan":"";
   return (
     <nav className="hh-tabbar" aria-label="Primary mobile">
-      {tabs.map((tab) => (
-        <ScreenLink key={tab.label} screen={tab.id} className="hh-tab" activeClassName="active">
-          <Icon name={tab.icon} size={23} />
-          <span>{tab.label}</span>
-        </ScreenLink>
+      {tabs.map(({href, icon, label}) => (
+        <Link key={href} href={href} onClick={()=>{if(path==="/blog"&&href.endsWith("#guide-search"))document.getElementById("guide-search")?.focus()}} className={current === href ? "hh-tab active" : "hh-tab"}
+          prefetch={false} aria-current={current === href ? "page" : undefined}>
+          <Icon name={icon} size={23} />
+          <span>{label}</span>
+        </Link>
       ))}
     </nav>
   );
@@ -395,24 +377,24 @@ function FooterSection({ title, cloud, children }: { title: string; cloud?: bool
 }
 
 export function Footer() {
-  const { navigate, t } = useApp();
+  const { t } = useApp();
   // "Halal disclaimer" lives in the legal row only (it was duplicated here).
   // Labels are i18n keys resolved via t() so the footer follows the EN/BM toggle
   // like the header nav (previously the whole footer was hardcoded English).
   const cols: [string, [string, string][]][] = [
     [
-      "Explore",
+      t("mag.guides"),
       [
-        ["All guides", "blog"],
-        ["Home", "home"],
+        [t("mag.all"), "blog"],
+        [t("tab.home"), "home"],
       ],
     ],
     [
       "Humble Halal",
       [
-        ["About", "about"],
-        ["Contact", "contact"],
-        ["FAQ", "faq"],
+        [t("footer.link.about"), "about"],
+        [t("footer.link.contact"), "contact"],
+        [t("footer.link.faq"), "faq"],
       ],
     ],
   ];
@@ -422,8 +404,8 @@ export function Footer() {
         <div className="hh-wrap hh-footer-grid">
           <div className="hh-footer-brand">
             <div>
-              <Logo light onClick={() => navigate("home")} />
-              <p className="hh-footer-intro">Independent guides to halal food and Muslim life in Singapore.</p>
+              <Wordmark />
+              <p className="hh-footer-intro">{t("mag.intro")}</p>
             </div>
             <address className="hh-footer-addr">
               <span>{t("footer.operatedBy")} <strong>{SITE.org.legalName}</strong></span>
@@ -449,13 +431,17 @@ export function Footer() {
           </div>
         </div>
         <div className="hh-wrap hh-footer-clouds">
-          <FooterSection title="Browse guides" cloud>
-            {allCategories().slice(0, 6).map((c) => (
+          <FooterSection title={t("mag.guides")} cloud>
+            {allCategories().map((c) => (
               <li key={c.slug}>
                 <Link prefetch={false} href={`/blog/category/${c.slug}`}>{c.name}</Link>
               </li>
             ))}
-            <li><Link href="/blog">All guides</Link></li>
+            <li><Link prefetch={false} href="/is-halal">{t("mag.checkHalal")}</Link></li>
+            <li><Link href="/plan">{t("plan.plan")}</Link></li>
+            <li><Link href="/plan/my-list">{t("plan.my")}</Link></li>
+            <li><Link href="/about#checks">{t("mag.standards")}</Link></li>
+            <li><Link href="/blog">{t("mag.all")}</Link></li>
           </FooterSection>
         </div>
       </nav>
@@ -464,7 +450,7 @@ export function Footer() {
         <Link href="/privacy">{t("footer.legal.privacy")}</Link>
         <Link href="/pdpa">{t("footer.legal.pdpa")}</Link>
         <Link href="/cookies">{t("footer.legal.cookies")}</Link>
-        <button className="privacy-settings-link" onClick={() => window.dispatchEvent(new Event("hh:privacy-settings"))}>Cookie settings</button>
+        <button className="privacy-settings-link" onClick={() => window.dispatchEvent(new Event("hh:privacy-settings"))}>{t("mag.cookies")}</button>
         <Link href="/accessibility">{t("footer.legal.accessibility")}</Link>
         <Link href="/disclaimer">{t("footer.legal.disclaimer")}</Link>
       </nav>

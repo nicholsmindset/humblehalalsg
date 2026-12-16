@@ -8,6 +8,7 @@ import { Icon } from "../ui";
 import { HOME_FAQ, VERIFY_FAQ, BUSINESS_FAQ, type QA } from "@/lib/faq";
 import { HELP, type FaqCategory } from "@/lib/help-content";
 import type { Flags } from "@/lib/flags";
+import { useApp } from "@/components/app-context";
 import { CONTACT_EMAILS } from "@/lib/contact";
 import { track } from "@/lib/analytics";
 import { Turnstile } from "@/components/turnstile";
@@ -69,13 +70,22 @@ export function AboutScreen() {
 
 /* ── Contact ──────────────────────────────────────────────────────────────── */
 export function ContactScreen() {
-  const [form, setForm] = useState({ name: "", email: "", subject: "General enquiry", message: "", website: "" });
+  const { params } = useApp();
+  const guide = typeof params.guide === "string" && /^[a-z0-9-]{1,140}$/.test(params.guide) ? params.guide : "";
+  return <ContactForm key={guide} guide={guide} />;
+}
+
+function ContactForm({ guide }: {guide:string}) {
+  const [form, setForm] = useState({
+    name: "", email: "", subject: guide ? "Guide correction" : "General enquiry",
+    message: guide ? `https://www.humblehalal.com/blog/${guide}\n\n` : "", website: "",
+  });
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [tsToken, setTsToken] = useState("");
   const set = (k: keyof typeof form, v: string) => setForm((f) => ({ ...f, [k]: v }));
   const submit = async (e: FormEvent) => {
     e.preventDefault();
-    if (!form.name.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email) || form.message.trim().length < 5) { setState("error"); return; }
+    if (!form.name.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email) || form.message.trim().replace(`https://www.humblehalal.com/blog/${guide}`, "").trim().length < 5) { setState("error"); return; }
     setState("sending");
     try {
       const r = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...form, ...(tsToken ? { turnstileToken: tsToken } : {}) }) });
@@ -89,8 +99,8 @@ export function ContactScreen() {
     <div className="screen-in hh-page">
       <Crumb trail={[{ label: "Home", href: "/" }, { label: "Contact" }]} />
       <div className="hh-wrap hh-section">
-        <h1 style={{ fontSize: "1.9rem", marginBottom: 6, textAlign: "center" }}>Contact us</h1>
-        <p className="muted" style={{ maxWidth: 620, margin: "0 auto 26px", textAlign: "center" }}>Have a question or a correction for a guide? We'd love to hear from you. We aim to reply within <strong>1–2 business days</strong>.</p>
+        <h1 className="contact-title">Contact us</h1>
+        <p className="muted" style={{ maxWidth: 620, margin: "12px 0 28px" }}>{guide ? "Include the outlet, unit number and what changed." : "Send a question or a correction to the editorial team."} We aim to reply within <strong>1–2 business days</strong>.</p>
 
         <div className="contact-grid">
           <div className="card" style={{ padding: 22 }}>
@@ -106,7 +116,7 @@ export function ContactScreen() {
                 </div>
                 <div className="field"><label htmlFor="contact-subject">Subject</label><select id="contact-subject" value={form.subject} onChange={(e) => set("subject", e.target.value)}><option>General enquiry</option><option>Guide correction</option><option>Privacy &amp; data request</option><option>Press / media</option></select></div>
                 <div className="field"><label htmlFor="contact-message">Message *</label><textarea id="contact-message" required rows={5} value={form.message} onChange={(e) => set("message", e.target.value)} placeholder="How can we help?" /></div>
-                {state === "error" && <p style={{ color: "var(--danger)", fontSize: ".9rem" }}>Please enter your name, a valid email and a short message.</p>}
+                {state === "error" && <p style={{ color: "var(--danger)", fontSize: ".9rem" }} role="alert">Please enter your name, a valid email and a short message.</p>}
                 <Turnstile onToken={setTsToken} />
                 <button className="btn btn-primary btn-lg" type="submit" disabled={state === "sending"}>{state === "sending" ? "Sending…" : "Send message"}</button>
               </form>
@@ -115,22 +125,22 @@ export function ContactScreen() {
 
           <aside className="stack g16">
             <div className="card" style={{ padding: 18 }}>
-              <h3 style={{ fontSize: "1.02rem", marginBottom: 10 }}>Email us</h3>
+              <h2 style={{ fontSize: "1.02rem", marginBottom: 10 }}>Email us</h2>
               <ul className="contact-list">
                 <li><Icon name="mail" size={15} /><div><strong>General &amp; support</strong><a href={`mailto:${CONTACT_EMAILS.general}`}>{CONTACT_EMAILS.general}</a></div></li>
                 <li><Icon name="mail" size={15} /><div><strong>Privacy &amp; data requests</strong><a href={`mailto:${CONTACT_EMAILS.privacy}`}>{CONTACT_EMAILS.privacy}</a></div></li>
               </ul>
             </div>
             <div className="card" style={{ padding: 18 }}>
-              <h3 style={{ fontSize: "1.02rem", marginBottom: 8 }}>Office</h3>
+              <h2 style={{ fontSize: "1.02rem", marginBottom: 8 }}>Office</h2>
               <p className="muted" style={{ fontSize: ".9rem", lineHeight: 1.6 }}>Operated by ONN GROUP LLP<br />60 Paya Lebar Road, #06-28<br />Paya Lebar Square, Singapore 409051</p>
               <p className="muted" style={{ fontSize: ".84rem", marginTop: 10 }}>Support hours: Mon–Fri, 9am–6pm (SGT)</p>
             </div>
             <div className="card" style={{ padding: 18 }}>
-              <h3 style={{ fontSize: "1.02rem", marginBottom: 10 }}>Quick help</h3>
+              <h2 style={{ fontSize: "1.02rem", marginBottom: 10 }}>Quick help</h2>
               <ul className="contact-quick">
-                <li><Link href="/blog">Browse the guides →</Link></li>
-                <li><Link href="/faq">Browse the FAQ →</Link></li>
+                <li><Link href="/blog">Browse the guides</Link></li>
+                <li><Link href="/faq">Browse the FAQ</Link></li>
               </ul>
             </div>
           </aside>
