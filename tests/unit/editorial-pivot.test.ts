@@ -16,6 +16,12 @@ describe("editorial site transition", () => {
       .toBe("https://www.humblehalal.com/blog/category/halal-basics");
   });
 
+  it("points visitors on retired pages back to active guides", async () => {
+    const html = await retiredFeatureResponse(new NextRequest("https://www.humblehalal.com/tools"))?.text();
+    expect(html).toContain('href="/blog"');
+    expect(html).not.toContain('href="/tools');
+  });
+
   it("only displays an update date for a revision after publication", () => {
     const post = { ...allPosts()[0], datePublished: "2026-09-08" };
     for (const dateModified of [undefined, "2026-08-30", "2026-09-08"]) {

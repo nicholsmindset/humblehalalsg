@@ -1,5 +1,5 @@
 // Keep retired source and tests in Git, outside Next's production route graph.
-// Only the isolated Vercel checkout uses this script. Next ignores _private folders.
+// Production, CI and local builds use the same route set. Next ignores _private folders.
 import { existsSync, readdirSync, renameSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { createRequire } from "node:module";

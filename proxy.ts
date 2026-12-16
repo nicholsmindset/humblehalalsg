@@ -36,7 +36,7 @@ const TRAVEL_CONTENT_PATH = /^\/blog\/(?:category\/muslim-travel|(?:halal-cruise
 
 // The publication no longer accepts listings, events or paid placements.
 // Return a real 410 for retired public URLs so stale profiles and event pages
-// are not mistaken for maintained recommendations. Keep editorial and tools
+// are not mistaken for maintained recommendations. Keep editorial
 // routes available; administrative and webhook paths remain for wind-down.
 const RETIRED_PUBLIC_PATH = /^\/(?:explore|map|halal|halal-food|hawker|business|events|deals|pricing|add-listing|claim|owner|for-business|advertise|host-event|quotes|checkout|success|growth-partner|feature-tiktok|saved|dashboard|ask|verify|suggest|report|tools|is-halal|mosques|prayer-rooms|waktu-solat-singapore|ramadan|tickets|passport|scorecard)(?:\/|$)/;
 const RETIRED_LANDING_PATH = /^\/(?:halal-food-singapore|halal-food-near-me|best-halal-restaurants-singapore|new-halal-restaurants-singapore|muis-halal-certified-directory|halal-business-directory-singapore|muslim-owned-businesses-singapore|halal-marketing-services)$/;
@@ -72,7 +72,7 @@ export function retiredFeatureResponse(req: NextRequest): NextResponse | null {
   if (Object.prototype.hasOwnProperty.call(LEGACY_GUIDE_DESTINATIONS, path)) return null;
   if (!RETIRED_PUBLIC_PATH.test(path) && !RETIRED_LANDING_PATH.test(path) &&
       !/^\/(?:ms|c|e|i|r)(?:\/|$)/.test(path)) return null;
-  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page retired | Humble Halal</title><style>body{font:18px/1.6 system-ui,sans-serif;background:#f8f6f1;color:#18383c;max-width:700px;margin:12vh auto;padding:24px}h1{font:700 2.4rem Georgia,serif}a{color:#12525b;font-weight:700}</style></head><body><p>Humble Halal</p><h1>This page has been retired.</h1><p>Read our guides to halal food and Muslim life in Singapore.</p><p><a href="/blog">Read the guides</a> · <a href="/tools">Explore tools</a></p></body></html>`;
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page retired | Humble Halal</title><style>body{font:18px/1.6 system-ui,sans-serif;background:#f8f6f1;color:#18383c;max-width:700px;margin:12vh auto;padding:24px}h1{font:700 2.4rem Georgia,serif}a{color:#12525b;font-weight:700}</style></head><body><p>Humble Halal</p><h1>This page has been retired.</h1><p>Read our guides to halal food and Muslim life in Singapore.</p><p><a href="/blog">Read the guides</a></p></body></html>`;
   return new NextResponse(html, { status: 410, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=0, s-maxage=86400" } });
 }
 
