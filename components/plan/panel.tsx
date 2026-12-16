@@ -38,6 +38,15 @@ function subscribe(notify: () => void) {
     window.removeEventListener(key, notify);
   };
 }
+function persistPicks(next: string) {
+  try {
+    localStorage.setItem(key, next);
+    memory = null;
+  } catch {
+    memory = next;
+  }
+  window.dispatchEvent(new Event(key));
+}
 function usePicks() {
   const raw = useSyncExternalStore(subscribe, read, () => "[]");
   const items = readSelection(raw);
@@ -45,13 +54,7 @@ function usePicks() {
     if(items.has(id)) items.delete(id);
     else if (place) items.set(id, revision(place));
     const next = encodeSelection(items);
-    try {
-      localStorage.setItem(key, next);
-      memory = null;
-    } catch {
-      memory = next;
-    }
-    window.dispatchEvent(new Event(key));
+    persistPicks(next);
   }
   return { ids: Array.from(items.keys()), items, toggle, temporary: memory !== null };
 }

@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 
 import { useState } from "react";
 import { bowlBill, cents, familyTotal, orderWindow, type Quote } from "./meal-maths";
@@ -84,7 +85,7 @@ function Bowls() {
     <p className="meal-note">Menu estimate · 16 Dec 2026. No purchase or receipt. Check for price changes and branch availability.</p>
     <div className="meal-links">
       <a href="https://www.sukiya.com.sg/menu-gyudon">Check the menu</a>
-      <a href="/blog/halal-food-tampines#branch-EERT20240000360">Century Square #01-21 · branch record</a>
+      <Link prefetch={false} href="/blog/halal-food-tampines#branch-EERT20240000360">Century Square #01-21 · branch record</Link>
     </div>
   </section>;
 }
@@ -120,7 +121,7 @@ function Family() {
     <span className="meal-kicker">Family buffet calculator</span>
     <h2 id="family-title">What does your whole table pay?</h2>
     <p>Use one party for two offers. For example, Seoul Garden’s weekend Premium menu lists S$39.90 per adult and S$19.95 for ages 5–12 before service and GST. Two adults with one eligible child start at S$99.75.</p>
-    <p className="meal-note">Menu estimate · 16 Dec 2026. <a href="https://www.seoulgarden.com.sg/menu">Recheck the sitting and proof of age</a> or <a href="/blog/halal-food-tampines#branch-EERN21120013320">see the Tampines Mall branch record</a>. Confirm holiday terms.</p>
+    <p className="meal-note">Menu estimate · 16 Dec 2026. <a href="https://www.seoulgarden.com.sg/menu">Recheck the sitting and proof of age</a> or <Link prefetch={false} href="/blog/halal-food-tampines#branch-EERN21120013320">see the Tampines Mall branch record</Link>. Confirm holiday terms.</p>
     <div className="meal-links">
       <button type="button" onClick={()=>reset(true)}>Load weekend example</button>
       <button type="button" onClick={()=>reset(false)}>Clear prices</button>

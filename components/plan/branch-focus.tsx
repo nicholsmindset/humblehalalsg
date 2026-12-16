@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useApp } from "@/components/app-context";
 import { requestedBranch } from "@/lib/branch-links";
@@ -86,7 +87,7 @@ export function BranchSurface({
         {lang === "ms"
           ? "Cawangan ini tidak ditemui dalam panduan terkini. Semak semula sebelum membuat rancangan."
           : "This branch link no longer matches the guide. Check the outlet again before arranging a meeting."}{" "}
-        <a href="/plan/outlet-checks">{t("plan.checked")}</a>
+        <Link prefetch={false} href="/plan/outlet-checks">{t("plan.checked")}</Link>
       </div>
       <Reset key={revision}>{children}</Reset>
     </div>
