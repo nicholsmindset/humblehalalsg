@@ -11,6 +11,11 @@ on:
 permissions:
   contents: read
   pull-requests: write
+# Only superseded PR runs share a group. Keep scheduled, push and manual runs independent.
+concurrency:
+  group: claude-content-qa-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   qa:
     runs-on: ubuntu-latest
