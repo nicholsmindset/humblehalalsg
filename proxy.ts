@@ -104,13 +104,9 @@ function featureTikTokRedirect(req: NextRequest): NextResponse | null {
   return null;
 }
 
-// Content routes whose entities can go away (closed business, finished event,
-// unpublished post). Gone URLs 301 here — in MIDDLEWARE, because page-level
-// redirect()/notFound() degrade to a soft 200 under this app's streaming layout,
-// which is useless for SEO. Targets come from the `redirects` table (populated at
-// suspend/cancel time + self-healed by the routes) via a 60s-cached in-memory map,
-// so a live request costs only a Map.get.
-const REDIRECTABLE = /^\/(business|events|blog)\//;
+// Check the daily redirect map only for individual articles. Keep redirects
+// ahead of page rendering so crawlers receive an HTTP redirect.
+const REDIRECTABLE = /^\/blog\/(?!feed\.xml$)[^/]+\/?$/;
 
 async function goneRedirect(req: NextRequest): Promise<NextResponse | null> {
   const { pathname } = req.nextUrl;

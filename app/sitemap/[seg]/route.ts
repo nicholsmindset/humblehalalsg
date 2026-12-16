@@ -1,7 +1,7 @@
 import { SITEMAP_SEGMENTS, isSitemapSegment, segmentUrls, urlsetXml } from "@/lib/sitemaps";
 
 // Per-section sitemap at /sitemap/<segment>.xml (e.g. /sitemap/blog.xml).
-export const revalidate = 3600;
+export const revalidate = 86400;
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -18,7 +18,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ seg: st
   return new Response(urlsetXml(urls), {
     headers: {
       "content-type": "application/xml; charset=utf-8",
-      "cache-control": "public, max-age=0, s-maxage=3600",
+      "cache-control": "public, max-age=0, s-maxage=86400",
     },
   });
 }
