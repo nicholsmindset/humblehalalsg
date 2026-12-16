@@ -9,9 +9,8 @@ const base = (process.argv[2] || process.env.SITE_URL || "https://humblehalal.co
 const CHECKS = [
   ["/", ["Organization", "WebSite"]],
   ["/blog", ["Blog"]],
-  ["/tools", ["ItemList"]],
-  ["/is-halal/paris-baguette", ["FAQPage"]],
-  ["/blog/what-is-halal-singapore", ["BlogPosting"]],
+  ["/blog/category/halal-basics", ["CollectionPage", "ItemList", "BreadcrumbList"]],
+  ["/blog/what-is-halal-singapore", ["BlogPosting", "FAQPage", "BreadcrumbList"]],
 ];
 
 function typesIn(node, acc = new Set()) {
@@ -39,6 +38,18 @@ async function pageTypes(url) {
 }
 
 let failed = 0;
+// These former schema samples were intentionally retired in proxy.ts.
+for (const path of ["/tools", "/is-halal/paris-baguette"]) {
+  try {
+    const res = await fetch(base + path, { headers: { "user-agent": "hh-schema-check" } });
+    await res.body?.cancel();
+    if (res.status !== 410) throw new Error(`expected HTTP 410, got ${res.status}`);
+    console.log(`OK   ${path} — retired (410)`);
+  } catch (e) {
+    failed++;
+    console.error(`FAIL ${path} — ${e.message}`);
+  }
+}
 for (const [path, required] of CHECKS) {
   const url = base + path;
   try {
