@@ -7,59 +7,91 @@ tags:
 image: /blog/editorial/covers/fine-dining.webp
 imageAlt: Seared fish on asparagus with herb oil
 imageCredit: Humble Halal editorial illustration created with ChatGPT Images.
-title: A halal fine dining budget for two in Singapore
+title: "Halal fine dining in Singapore: 7 restaurants for a special occasion"
 status: published
-dateModified: '2026-12-16'
-dek: Compare what a tasting menu includes, which upgrades are optional and what happens to the booking deposit.
-answer: For an anniversary dinner, ask for a quote for two people, including any compulsory drinks, supplements
-  and table charges. Confirm which kitchen serves the menu and whether the deposit comes off the final bill.
-readMins: 2
+dateModified: '2026-12-17'
+dek: A table overlooking Jewel, a steak lunch in Telok Ayer or a trolley that brings the buffet to you. Here’s how to choose between seven Singapore restaurants.
+answer: For a plated dinner with a view, book Elfuego on Level 5 of Jewel. For two steak lunches, budget S$116 before charges at ASAP & Co. If you want to stay at the table while the food comes round, The White Label’s weekend trolley buffet costs S$98++ for two adults.
+readMins: 4
 sections:
-- h2: Build the anniversary bill
-  image: "/blog/editorial/legacy/diagram-plating.webp"
-  imageAlt: "Annotated tasting plate with crayfish, green asparagus spears and a base of gazpacho"
-  caption: "Crayfish, asparagus and gazpacho on a plate by Jacques Lameloise illustrate the composition of a tasting course. Photograph by Jacques Lameloise, edited by Arnaud 25 · CC BY-SA 3.0. Layout and annotations by Humble Halal. Adaptation licensed under CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Jacques_Lameloise,_escab%C3%A8che_d%27%C3%A9crevisses_sur_gaspacho_d%27asperge_et_cresson.jpg https://creativecommons.org/licenses/by-sa/3.0/"
+- h2: Elfuego for the view or Kucina for Italian food
   body:
-  - For an example S$95 menu, two guests start at S$190. Two S$18 drink pairings and one S$12 anniversary plate
-    bring the subtotal to S$238. If a S$50 deposit is credited, S$188 remains before any further charges. The
-    deposit has not reduced the price of dinner.
+  - We checked the MUIS directory on 17 December 2026. It listed Elfuego, Kucina, Permata, Sofra and IndoChili as restaurants at the addresses below. The last two picks, ASAP & Co. and The White Label, are Muslim-owned according to their operators. We could not verify MUIS certification for those two.
+  - "Elfuego by COLLIN’S · Jewel Changi Airport, 78 Airport Boulevard, #05-203, Singapore 819666. For an anniversary, ask for a table facing the Rain Vortex when you reserve. The European restaurant moved upstairs to Canopy Park. Its old Level 2 address still appears online. Search for “El Fuego” in the MUIS directory and match the Level 5 unit."
+  - "Kucina Italian Restaurant · KINEX, 11 Tanjong Katong Road, #B1-09/10, Singapore 437157. Pick this one if you’d rather split a pizza and a pasta than commit to the same set menu. The mall lists last orders at 9.30pm. MUIS uses the building’s former name, One KM. The street address and both unit numbers match."
   links:
-  - label: Compare a high tea instead
-    href: /blog/halal-high-tea-singapore
-- h2: Look beyond the main course
+  - label: Check the restaurant and unit in the MUIS directory
+    href: https://halal.muis.gov.sg/halal/establishments
+  - label: Check Elfuego’s move to Canopy Park
+    href: https://www.elfuego.sg/
+  - label: Reserve at Elfuego
+    href: https://www.elfuego.sg/reservations
+  - label: See Kucina’s Italian menu
+    href: https://kucinaitalian.com/special-menu/
+  - label: Check Kucina’s hours at KINEX
+    href: https://kinex.com.sg/public/food-beverages/kucina-italian-restaurant/11
+- h2: Permata for a family dinner at Gedung Kuning
   body:
-  - Ask about the stock in reductions and the setting ingredient in desserts. Confirm which courses change for
-    a dietary request and whether the replacement carries a supplement. A hotel restaurant and an outside caterer
-    can use separate kitchens.
-  image: /blog/editorial/legacy/diagram-fine-ingredients.webp
-  imageAlt: Questions for a tasting menu. Savoury reduction, Set dessert and Cheese course.
-  caption: Ask what liquid was used for the sauce. Original editorial diagram by Humble Halal.
-- h2: Put the booking terms in one message
-  body:
-  - “Can you confirm the menu for two, final price, service address, certificate scope, deposit credit and last
-    date to move the booking?” Keep the written reply and flag any change of venue before accepting it.
+  - "Permata Nusantara Cuisine · 73 Sultan Gate, Gedung Kuning, Singapore 198497. This is a Nusantara buffet in Kampong Glam. It suits a family that wants to try several dishes at its own pace. If you want a waiter to bring each course, choose one of the plated options above."
+  - "Through 31 January 2027, Permata advertises a one-for-one adult dinner buffet at S$108++. Two eligible adults pay S$108++ together. Saturday has two sittings, 5pm to 7pm and 7.30pm to 9.30pm. Check eligibility for your date before paying, especially if someone in your party qualifies for the separate senior rate."
+  image: /blog/editorial/legacy/sultan.webp
+  imageAlt: Sultan Mosque’s golden dome beyond a row of Kampong Glam shophouses
+  caption: "Kampong Glam, the neighbourhood around Gedung Kuning. Photograph by Chainwit. · CC BY-SA 4.0. Resized and converted to WebP. https://commons.wikimedia.org/wiki/File:Masjid_Sultan,_Singapore_(2023_June)_-_img_07.jpg · https://creativecommons.org/licenses/by-sa/4.0"
   links:
-  - label: Check a specific kitchen
-    href: /blog/how-to-check-muis-halal-certification
+  - label: Check Permata’s buffet dates and book a sitting
+    href: https://www.gedungkuning.sg/
+  - label: More places around Bugis and Arab Street
+    href: /blog/halal-food-bugis-arab-street
+- h2: Sofra and IndoChili for a meal to share
+  body:
+  - "Sofra Turkish Cafe & Restaurant · Marina Square, 6 Raffles Boulevard, #03-129A/131C, Singapore 039594. The menu makes the choice easier than the names suggest. The Jumbo Kebab serves two. The Kebab Platter, with lamb chops, skewers and chicken wings, serves four. For a slower dinner for two, look for the claypot lamb called Testi Kebabı."
+  - "IndoChili · 54 Zion Road, Singapore 247779. For two people who want different mains, order the Balinese grilled snapper (S$38.80) and beef rendang (S$17.80) to share. Two portions of white rice at S$2 each bring the food subtotal to S$60.60 before drinks and any charges. Choose this relaxed Indonesian dinner if everyone wants a taste of both dishes."
+  links:
+  - label: Compare Sofra’s kebabs and platters
+    href: https://sofra.sg/menu/
+  - label: See IndoChili’s menu and prices
+    href: https://www.indochili.com/menu
+- h2: "Muslim-owned steakhouse: ASAP & Co. in Telok Ayer"
+  body:
+  - "70 Telok Ayer Street, #01-01, Singapore 048458. ASAP & Co. describes its smokehouse as Muslim-owned and fully halal. We checked its statement on 17 December 2026. We could not verify a MUIS restaurant listing for this address."
+  - "The S$48 executive lunch runs on weekdays excluding public holidays. The 180g lamb loin is included. Switching to the 200g King Island striploin adds S$10 per person. That puts two lunches at S$96 with lamb, S$106 if one of you chooses steak or S$116 for two striploins, before service charge and GST."
+  - "The similarly sized Margaret River Wagyu striploin adds S$48 per person. Pick it twice and lunch reaches S$192 before charges. That’s S$76 more for the table than the King Island order."
+  image: /blog/editorial/legacy/steak.webp
+  imageAlt: Sliced steak served on a board with fries and mustard
+  caption: "Steak frites, shown as a serving example. Photograph by LuvsMG481 · CC BY-SA 4.0. Resized and converted to WebP. https://commons.wikimedia.org/wiki/File:Steak_frites_-_yummy.jpg · https://creativecommons.org/licenses/by-sa/4.0"
+  links:
+  - label: Read the smokehouse’s ownership and halal statement
+    href: https://asapnco.sg/our-story
+  - label: Compare the executive lunch supplements
+    href: https://asapnco.sg/menu
+  - label: More halal steak options
+    href: /blog/halal-steak-singapore
+- h2: "Muslim-owned French-Malayan dining: The White Label"
+  body:
+  - "The Sultan, 101 Jalan Sultan, #01-02, Singapore 199002. The White Label displays a Muslim-owned establishment decal and describes its French-Malayan cooking as halal. We checked both on 17 December 2026. We could not verify MUIS certification for this restaurant."
+  - "The weekend trolley buffet brings the dishes to your table. That makes it a useful alternative to Permata if someone in your party would find repeated trips to a buffet line difficult. Two adults at S$49++ each and one child aged 6 to 12 at S$15++ come to S$113++. The restaurant lists different sitting times on the same page, so use the time on your reservation confirmation."
+  links:
+  - label: See The White Label’s halal and ownership information
+    href: https://thewhitelabel.sg/
+  - label: Book at The Sultan on Jalan Sultan
+    href: https://thewhitelabel.sg/contact-reservations/
+  - label: Check trolley buffet prices and availability
+    href: https://thewhitelabel.sg/weekend-trolleys-buffet-menu/
 faq:
-- q: Does a deposit count as a discount?
-  a: A credited deposit is a part-payment. A separate reservation fee may be additional. Ask which applies to
-    this booking.
-- q: What adds S$48 to the sample dinner for two?
-  a: Two S$18 drink pairings add S$36 and the anniversary plate adds S$12. Ask which extras you can decline
-    before comparing the quote with another menu.
-- q: What should I ask about the sauces and desserts on a tasting menu?
-  a: Ask which stock goes into the sauce and what sets the dessert. If the chef offers a different course, check
-    whether it costs extra.
-- q: What if the restaurant moves our anniversary booking to another venue?
-  a: Confirm the new service address, the kitchen preparing dinner and what its certificate covers. Get the
-    revised terms in writing, including the deadline for changing your booking.
+- q: Which of these restaurants are listed by MUIS?
+  a: We matched El Fuego at Jewel, Kucina Italian Restaurant at KINEX, Permata at Gedung Kuning, Sofra at Marina Square and IndoChili on Zion Road on 17 December 2026. Check the exact unit again before booking. The other two entries rely on the restaurants’ own statements.
+- q: Are all seven restaurants formal fine dining?
+  a: No. Elfuego offers a plated European dinner. ASAP & Co. is a smokehouse. Permata and The White Label offer different buffet formats, while Sofra and IndoChili are better suited to sharing. None of these prices assumes a chef’s tasting menu.
+- q: What does ++ mean on a restaurant menu?
+  a: Service charge and GST are added to the listed price. Ask the restaurant for the final amount for your party, including any cake fee or menu upgrades.
+- q: Does a reservation deposit reduce the price of dinner?
+  a: A credited deposit reduces the balance you owe. Confirm whether the restaurant will deduct it from your bill and how late you can change the date.
 dropcap: false
-metaTitle: A halal fine dining budget for two in Singapore
-metaDescription: Compare what a tasting menu includes, which upgrades are optional and what happens to the booking
-  deposit.
+metaTitle: "Halal Fine Dining Singapore: 7 Special-Occasion Restaurants"
+metaDescription: Compare seven Singapore restaurants for a special meal, with MUIS checks by outlet, Muslim-owned options, booking links and prices for two.
 canonicalUrl: https://www.humblehalal.com/blog/halal-fine-dining-singapore
 noindex: false
 related:
 - halal-steak-singapore
 - halal-high-tea-singapore
+- halal-buffet-guide-singapore
