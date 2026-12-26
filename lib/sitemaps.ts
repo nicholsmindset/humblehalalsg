@@ -1,3 +1,4 @@
+import { cnyPath, seasonCards } from "./season";
 import {brandPaths} from "./brand-slugs";
 import {islandUrls} from "./island";
 /* Segmented sitemaps. The index lives at /sitemap.xml and each section at
@@ -70,7 +71,7 @@ export async function segmentUrls(seg: string): Promise<SitemapUrl[]> {
         priority: 0.6,
         image: c.heroImage || undefined,
       }));
-      return [...blogEntries, ...blogCatEntries, ...["/is-halal",...brandPaths.map(slug=>"/is-halal/"+slug),"/plan",...islandUrls, ...keys.filter(id=>id!=="my-list").map(href)].map(path=>({loc:base+path,changefreq:"weekly" as const}))];
+      return [...blogEntries, ...blogCatEntries, ...["/is-halal",...brandPaths.map(slug=>"/is-halal/"+slug),"/plan", ...(seasonCards(posts,"cny").length ? [cnyPath] : []), ...islandUrls, ...keys.filter(id=>id!=="my-list").map(href)].map(path=>({loc:base+path,changefreq:"weekly" as const}))];
     }
 
     default:

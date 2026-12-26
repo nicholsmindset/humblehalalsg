@@ -139,6 +139,34 @@ const followUp: Record<string, Choice> = {
 const pathOf = (href: string) =>
   href.replace(/^https?:\/\/(?:www\.)?humblehalal\.com(?=\/)/i, "").split(/[?#]/)[0].replace(/\/$/, "");
 
+const seasonLinks: Record<string, readonly [string, string, string]> = {
+  "halal-office-potluck-singapore": [
+    "halal-cny-reunion-dinner-singapore",
+    "Plan a reunion dinner for eight in a small flat",
+    "Balance the menu with a worked example"
+  ],
+  "halal-imported-groceries-singapore": [
+    "halal-pen-cai-singapore",
+    "Check the stock and sauces in a pen cai order",
+    "Read the ingredients in context"
+  ],
+  "halal-food-delivery-singapore": [
+    "ramadan-tingkat-singapore",
+    "Compare eight and ten Ramadan deliveries",
+    "Halal tingkat and recurring meal delivery"
+  ],
+  "halal-food-orchard-road": [
+    "halal-food-plaza-singapura",
+    "Find four Plaza Singapura outlets by floor",
+    "Dhoby Ghaut for dinner before changing trains"
+  ],
+  "halal-food-vivocity-harbourfront": [
+    "swensens-unlimited-vivocity-child-buffet-prices",
+    "Compare the family buffet bill as children grow older",
+    "What two adults and an eight-year-old pay for lunch"
+  ]
+};
+
 export function guideContext(post: BlogPost, _index?: number, live?: BlogPost[]): BlogPost {
   if (post.noindex) return post;
   // Keep the previous season’s archive out of the everyday prayer guide.
@@ -150,6 +178,12 @@ export function guideContext(post: BlogPost, _index?: number, live?: BlogPost[])
   }
   const routes = [...(onward[post.slug] ? [onward[post.slug]] : []), ...(context[post.slug] ?? [])];
   if (live && followUp[post.slug]) routes.push(followUp[post.slug]);
+  const seasonal = seasonLinks[post.slug];
+  if (live && seasonal) {
+    const [destination, title, heading] = seasonal;
+    const exact = new RegExp("^" + heading.replace(/[^a-z0-9 ]/gi, c => "\\" + c) + "$", "i");
+    routes.push([destination, title, exact]);
+  }
   if (!routes.length) return post;
   const sections = [...post.sections];
   for (const [slug, label, match] of routes) {
