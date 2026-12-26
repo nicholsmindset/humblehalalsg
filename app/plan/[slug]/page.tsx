@@ -1,3 +1,5 @@
+import { ReadingList, Overlap } from "@/components/plan/season";
+import { available, seasonCards } from "@/lib/season";
 import {LastOrders,MealWidget} from "@/components/plan/report-brief";
 import {activeChecks,destinations} from "@/lib/island";
 import {RegionLinks} from "@/components/plan/island";
@@ -37,7 +39,7 @@ export async function generateMetadata({ params }: Props) {
     description,
     image:
       slug === "ramadan-2027"
-        ? (await allBlogPosts()).find(
+        ? seasonCards(await allBlogPosts(), "ramadan")[0]?.post.image ?? (await allBlogPosts()).find(
             (p) => p.slug === "ramadan-singapore-2026-guide" && !p.noindex,
           )?.image
         : post?.image,
@@ -57,7 +59,7 @@ const more: Record<PageKey, PageKey[]> = {
   "outlet-checks": ["malls", "mrt", "my-list"],
   "my-list": ["mrt", "malls", "food-trails"],
 };
-function Ramadan() {
+function Ramadan({posts}: {posts: BlogPost[]}) {
   return (
     <>
       <section className="plan-dates">
@@ -85,6 +87,8 @@ function Ramadan() {
         </a>
         .
       </p>
+      <ReadingList posts={posts} season="ramadan" />
+      <Overlap posts={posts} season="ramadan" />
       <div className="plan-pair">
         <section>
           <h2>
@@ -126,7 +130,7 @@ function Main({ id, posts }: { id: PageKey; posts: BlogPost[] }) {
     );
   switch (id) {
     case "ramadan-2027":
-      return <Ramadan />;
+      return <Ramadan posts={posts} />;
     case "breakfast":
       return <PlanPanel panel={{ kind: "breakfast", places: bf() }} />;
     case "mrt":
@@ -153,6 +157,9 @@ function Main({ id, posts }: { id: PageKey; posts: BlogPost[] }) {
       return (
         <>
           <MealWidget kind="family"/>
+          {available(posts,"swensens-unlimited-vivocity-child-buffet-prices") && (
+            <Link className="hh-fest-quote" prefetch={false} href="/blog/swensens-unlimited-vivocity-child-buffet-prices">Check the child prices at Swensen’s Unlimited VivoCity</Link>
+          )}
           <div className="plan-compare">
             <section>
               <h2>
@@ -266,7 +273,7 @@ export default async function Page({ params }: Props) {
     post = posts.find((p) => p.slug === source);
   const photo =
     slug === "ramadan-2027"
-      ? posts.find((p) => p.slug === "ramadan-singapore-2026-guide")
+      ? seasonCards(posts,"ramadan")[0]?.post ?? posts.find((p) => p.slug === "ramadan-singapore-2026-guide")
       : post;
   const image = photo?.image,
     credit = photo?.imageCredit;

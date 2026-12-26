@@ -1,3 +1,4 @@
+import { cnyPath, seasonCards } from "@/lib/season";
 import {Holiday} from "@/components/plan/holiday";
 import "../../styles/meal-calendar.css";
 import {RegionLinks} from "@/components/plan/island";
@@ -103,6 +104,7 @@ export default async function Page() {
       </nav>
       <p style={{margin:"22px 0"}}><Link prefetch={false} className="link-inline" href="/is-halal">Is it halal? Look up a brand by name →</Link></p>
       <div data-holiday-tool="dates"><Holiday /></div>
+      {seasonCards(posts,"cny").length > 0 && <p style={{margin:"22px 0"}}><Link className="link-inline" prefetch={false} href={cnyPath}>Chinese New Year 2027 · Reunion dinner and pen cai →</Link></p>}
       <RegionLinks/>
       <div className="plan-directory">
         {keys.map((id, i) => (

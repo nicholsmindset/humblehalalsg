@@ -1,3 +1,4 @@
+import { cny, cnyPath, ramadan, ramadanPath } from "@/lib/season";
 import { northArticle, northGuide } from "@/lib/island";
 import { byTopic } from "@/lib/branch-notes";
 import { GuideStops } from "../blog/guide-stops";
@@ -67,6 +68,10 @@ export function ArticleTools({ post: p }: { post: BlogPost }) {
         bakery.
       </p>
     );
+  if (cny.some(([slug]) => slug === p.slug))
+    return <div className="plan-notice"><Link href={cnyPath}>Plan a Chinese New Year reunion and visits</Link></div>;
+  if (ramadan.some(([slug]) => slug === p.slug) && !p.sections.some(s => s.links?.some(l => l.href === ramadanPath)))
+    return <div className="plan-notice"><Link href={ramadanPath}>Plan sahur, iftar and Hari Raya</Link></div>;
   if (format === "season")
     return (
       <div className="plan-notice">

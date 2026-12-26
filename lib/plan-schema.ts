@@ -1,3 +1,4 @@
+import { seasonCards } from "./season";
 import {placePath} from "./branch-links";
 import {reportGuide,reports,orderRows,sundaySlug} from "./reporting";
 import { activeChecks, destinations, islandPath, northArticle, northGuide } from "./island";
@@ -50,6 +51,8 @@ export function plannerLd(key: PageKey, posts: BlogPost[]) {
     entries = activeChecks(posts)
       .flatMap((g) => g.places)
       .map(item);
+  if (key === "ramadan-2027")
+    entries = seasonCards(posts, "ramadan").map(({label, path}) => ({ name: label, url: abs(path) }));
   if (!entries.length) return { ...base, "@type": "WebPage" };
   return {
     ...base,
