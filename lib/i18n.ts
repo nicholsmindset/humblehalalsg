@@ -224,8 +224,19 @@ export type Key =
   | "mag.life"
   | "mag.season"
   | "mag.ask"
+  | "home.mrt"
+  | "home.malls"
+  | "home.stops"
+  | "home.vivo"
+  | "home.nex"
+  | "home.vivoDek"
+  | "home.nexDek"
   | "mag.homeTitle"
   | "mag.around"
+  | "hh.check"
+  | "hh.weekend"
+  | "hh.pick"
+  | "hh.updated"
   | "mag.latest"
   | "mag.browse"
   | "mag.all"
@@ -323,7 +334,7 @@ const DICT: Record<Lang, Record<Key, string>> = {
     "plan.history": "What changed",
     "plan.published": "First published",
     "plan.recheck": "Matched the listed units and stall numbers against MUIS.",
-    "plan.breakChange": "Replaced the July list and revised the 100AM start time.",
+    "plan.breakChange": "Updated the Pasir Ris breakfast stop and rechecked all ten MUIS records.",
     "plan.directions": "Directions",
     "plan.proof": "MUIS directory match",
     "plan.shareVia": "Share on WhatsApp",
@@ -510,8 +521,19 @@ const DICT: Record<Lang, Record<Key, string>> = {
     "mag.life": "Muslim life",
     "mag.season": "Seasonal guides",
     "mag.ask": "Halal questions",
+    "home.mrt": "MRT",
+    "home.malls": "Malls",
+    "home.stops": "places",
+    "home.vivo": "Where to eat halal at VivoCity",
+    "home.nex": "Where to eat halal at NEX",
+    "home.vivoDek": "Pick up a wrap on B2, sit down for roast chicken on Level 1 or head upstairs for a family buffet.",
+    "home.nexDek": "Meeting at Pepper Lunch? The restaurant is on B1. The Express stall is at Food Junction on Level 4.",
     "mag.homeTitle": "Where to eat halal in Singapore",
     "mag.around": "Around Singapore",
+    "hh.check": "Is it halal?",
+    "hh.weekend": "Weekend reading",
+    "hh.pick": "Save a guide for your next meal.",
+    "hh.updated": "Updated",
     "mag.latest": "Latest from Humble Halal",
     "mag.browse": "Browse by neighbourhood",
     "mag.all": "All guides",
@@ -649,7 +671,7 @@ const DICT: Record<Lang, Record<Key, string>> = {
     "plan.history": "Perubahan",
     "plan.published": "Pertama kali diterbitkan",
     "plan.recheck": "Unit dan nombor gerai dipadankan dengan direktori MUIS.",
-    "plan.breakChange": "Senarai Julai diganti dan waktu mula di 100AM dikemas kini.",
+    "plan.breakChange": "Pilihan sarapan di Pasir Ris dikemas kini dan sepuluh rekod MUIS disemak semula.",
     "plan.directions": "Arah jalan",
     "plan.proof": "Padanan direktori MUIS",
     "plan.shareVia": "Kongsi di WhatsApp",
@@ -836,8 +858,19 @@ const DICT: Record<Lang, Record<Key, string>> = {
     "mag.life": "Kehidupan Muslim",
     "mag.season": "Panduan bermusim",
     "mag.ask": "Soalan halal",
+    "home.mrt": "MRT",
+    "home.malls": "Pusat beli-belah",
+    "home.stops": "tempat",
+    "home.vivo": "Pilihan makanan halal di VivoCity",
+    "home.nex": "Pilihan makanan halal di NEX",
+    "home.vivoDek": "Beli wrap di B2, nikmati ayam panggang di Aras 1 atau naik ke Aras 2 untuk bufet keluarga.",
+    "home.nexDek": "Berjumpa di Pepper Lunch? Restorannya di B1. Gerai Express pula di Food Junction di Aras 4.",
     "mag.homeTitle": "Tempat makan halal di Singapura",
     "mag.around": "Sekitar Singapura",
+    "hh.check": "Halal atau tidak?",
+    "hh.weekend": "Bacaan hujung minggu",
+    "hh.pick": "Simpan panduan untuk hidangan seterusnya.",
+    "hh.updated": "Dikemas kini",
     "mag.latest": "Terkini daripada Humble Halal",
     "mag.browse": "Cari mengikut kawasan",
     "mag.all": "Semua panduan",

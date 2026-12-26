@@ -64,5 +64,16 @@ export async function buildGuideImages() {
       console.warn("Using original cover:", path);
     }
   }
+  // Social artwork is served as-is, never as an in-article thumbnail.
+  const cards = JSON.parse(await readFile("lib/sharing-cards.json", "utf8"));
+  for (const slug of Object.keys(cards)) {
+    const path = "/blog/sharing/" + slug + ".png";
+    const bytes = await readFile("public" + path);
+    const { format, width, height } = await sharp(bytes).metadata();
+    if (format !== "png" || width !== 1200 || height !== 630) {
+      throw new Error("Invalid sharing artwork " + path);
+    }
+    result[path] = { width, height, bytes: bytes.length, type: "image/png" };
+  }
   return result;
 }

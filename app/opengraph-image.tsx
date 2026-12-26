@@ -1,62 +1,44 @@
 import { ImageResponse } from "next/og";
-import { SITE } from "@/lib/seo";
+import { SITE, publicationCard } from "@/lib/seo";
 
-export const size = { width: 1200, height: 630 };
+export const size = { width: publicationCard.width, height: publicationCard.height };
 export const contentType = "image/png";
-export const alt = SITE.name;
+export const alt = publicationCard.alt;
+
+// Use the masthead's eight petals. Keep outlet-specific claims on the guides.
+function Petals({ width }: { width: number }) {
+  return (
+    <svg width={width} height={width} viewBox="-20 -20 40 40">
+      {Array.from({ length: 8 }, (_, i) => (
+        <ellipse key={i} transform={`rotate(${45 * i})`} cx="0" cy="-11.8" rx="3.9" ry="7.8" fill="#ddfa98" />
+      ))}
+    </svg>
+  );
+}
 
 export default function OgImage() {
   return new ImageResponse(
     (
-      <div
-        style={{
-          width: "100%",
-          height: "100%",
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          padding: 72,
-          background: "#F8F6F1",
-          fontFamily: "Georgia, serif",
-        }}
-      >
-        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <div
-            style={{
-              width: 72,
-              height: 72,
-              borderRadius: 18,
-              background: "#12525B",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-            }}
-          >
-            <svg width="42" height="42" viewBox="0 0 64 64">
-              <path
-                d="M41 41a13 13 0 11-13-23 10.4 10.4 0 0013 23z"
-                fill="none"
-                stroke="#C97D3F"
-                strokeWidth={4}
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ fontSize: 40, fontWeight: 700, color: "#1F2933" }}>{SITE.name}</div>
-            <div style={{ fontSize: 18, letterSpacing: 4, color: "#A96430", textTransform: "uppercase" }}>
-              Singapore
-            </div>
+      <div style={{
+        display: "flex", flexDirection: "column", justifyContent: "space-between",
+        width: "100%", height: "100%", padding: "68px 76px",
+        background: "#093f3d", color: "#ffffff", overflow: "hidden",
+      }}>
+        <div style={{ position: "absolute", display: "flex", top: 92, right: -186 }}>
+          <Petals width={510} />
+        </div>
+        <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 51, fontWeight: 700, letterSpacing: -2 }}>
+          <Petals width={58} />
+          {SITE.name}
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+          <div style={{ display: "flex", color: "#ddfa98", fontSize: 24, letterSpacing: 5 }}>SINGAPORE</div>
+          <div style={{ display: "flex", maxWidth: 674, lineHeight: 1.06, fontSize: 80, letterSpacing: -3, fontWeight: 700 }}>
+            Halal food and Muslim life
           </div>
         </div>
-        <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-          <div style={{ fontSize: 64, fontWeight: 700, color: "#12525B", lineHeight: 1.1, maxWidth: 900 }}>
-            Find halal food &amp; Muslim-friendly businesses in Singapore
-          </div>
-          <div style={{ fontSize: 28, color: "#586471" }}>
-            MUIS-certified · Muslim-owned · trusted by the community
-          </div>
+        <div style={{ display: "flex", fontSize: 29, borderTop: "1px solid #78a3a0", paddingTop: 20, width: 738 }}>
+          humblehalal.com
         </div>
       </div>
     ),

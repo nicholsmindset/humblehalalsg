@@ -3,6 +3,7 @@ import { SITE, pageMeta } from "@/lib/seo";
 import { JsonLd, breadcrumbJsonLd } from "@/components/seo/json-ld";
 import { brands, pairs, groups, title, directory } from "@/lib/brand-guides";
 import { Motif } from "./art";
+import BranchFinder from "./branch-finder";
 import "../../styles/brands.css";
 export const metadata = pageMeta({
   title,
@@ -52,6 +53,7 @@ export default function Index() {
           premises on the certificate.
         </p>
       </header>
+      <BranchFinder guides={brands.map(({ name, path }) => ({ name, path }))} />
       <nav className="be-nav" aria-label="Jump to a type of food">
         {groups.map((name, i) => (
           <a key={name} href={"#group-" + i}>

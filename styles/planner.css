@@ -939,3 +939,17 @@
 }
 .hh-app .brief-stop a {font-size: 1.06rem;font-weight: 720;text-underline-offset: .2em;}
 .hh-app .brief-stop p {margin: .35rem 0 0;font-size: .94rem;}
+
+.hh-app .outlet-proof { border-top: 1px dotted var(--rule); overflow-wrap: anywhere; }
+.hh-app .outlet-proof summary {
+  display: list-item;
+  padding: 11px 0;
+  min-height: 44px;
+  font-size: .96rem;
+  cursor: pointer;
+  color: var(--teal);
+  font-weight: 700;
+}
+.hh-app .outlet-proof > div { padding: 12px 14px; margin-bottom: 8px; background: var(--tile); }
+.hh-app .outlet-proof > div p { margin: 0 0 6px; line-height: 1.5; font-size: .98rem; }
+.hh-app .outlet-proof a { display: inline-flex; align-items: center; min-height: 44px; }

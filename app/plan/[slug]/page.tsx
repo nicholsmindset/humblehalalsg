@@ -246,17 +246,13 @@ function Main({ id, posts }: { id: PageKey; posts: BlogPost[] }) {
           <PlanPanel
             panel={{
               kind: "saved",
-              places: Array.from(
-                new Map(
-                  [
-                    ...posts.map(articleChoice),
-                    ...allChoices(posts),
-                    ...bf(),
-                    ...activeChecks(posts).flatMap((g) => g.places),
-                  ].map((p) => [p.id, p]),
-                ).values(),
-              ),
-            }}
+              places: [
+                ...posts.map(articleChoice),
+                ...allChoices(posts),
+                ...bf(),
+                ...activeChecks(posts).flatMap((g) => g.places),
+              ],
+              }}
           />
         </>
       );

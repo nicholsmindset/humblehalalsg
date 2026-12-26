@@ -123,7 +123,8 @@ const nextConfig: NextConfig = {
 // Sentry wrapping is a no-op until NEXT_PUBLIC_SENTRY_DSN is set. tunnelRoute
 // proxies error ingestion through our own domain (dodges ad-blockers + keeps CSP
 // connect-src 'self'). Source-map upload disabled (no CI token needed yet).
-const sentryConfig = withSentryConfig(nextConfig, {
+const sentryConfig = process.env.HH_PRIVATE_BUILD === '1' ? nextConfig : withSentryConfig(nextConfig, {
+  telemetry: false,
   tunnelRoute: "/monitoring",
   silent: true,
   webpack: { treeshake: { removeDebugLogging: true } },

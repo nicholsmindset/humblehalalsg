@@ -1,0 +1,47 @@
+{
+  "halal-vietnamese-food-singapore": {
+    "photo": "/blog/editorial/cms/halal-vietnamese-food-singapore-0.webp",
+    "alt": "Pho and banh mi. What to ask about the broth, fillings and sauces. Noodles lifted from a bowl of pho beside a window.",
+    "author": "Andy Li",
+    "source": "https://commons.wikimedia.org/?curid=130299426",
+    "licence": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "layout": "Lower framing in the CSS layout"
+  },
+  "halal-food-delivery-singapore": {
+    "photo": "/blog/editorial/places/singapore-delivery.webp",
+    "alt": "Before you order. How to check the kitchen and compare delivery costs. A delivery scooter in Singapore with a green insulated food carrier",
+    "author": "Firzafp",
+    "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153031965",
+    "licence": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "layout": "Full frame in the CSS layout"
+  },
+  "halal-cake-delivery-singapore": {
+    "photo": "/blog/editorial/cms/halal-cake-delivery-singapore-0.webp",
+    "alt": "Cake for the office. When should it arrive for a 3pm celebration? A strawberry layer cake with whipped cream and fresh fruit.",
+    "author": "Dennis Sylvester Hurd",
+    "source": "https://commons.wikimedia.org/?curid=93854731",
+    "licence": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "layout": "Full frame in the CSS layout"
+  },
+  "songkok-kopiah-singapore": {
+    "photo": "/blog/editorial/cms/songkok-kopiah-singapore-0.webp",
+    "alt": "Songkok and kopiah. How to find the right fit in Singapore. A boy in Semporna, Sabah, wearing a black songkok.",
+    "author": "CEphoto, Uwe Aranas",
+    "source": "https://commons.wikimedia.org/?curid=40102349",
+    "licence": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "layout": "Full frame in the CSS layout"
+  },
+  "halal-high-tea-singapore": {
+    "photo": "/blog/editorial/legacy/tea.webp",
+    "alt": "Tea for two. What to check before you book an afternoon tea in Singapore. A three-tier afternoon tea stand beside a teacup and plates.",
+    "author": "Peachyeung316",
+    "source": "https://commons.wikimedia.org/wiki/File:Afternoon_meal_in_Tiffin.jpg",
+    "licence": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "layout": "Full frame in the CSS layout"
+  }
+}

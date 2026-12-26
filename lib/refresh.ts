@@ -105,16 +105,16 @@ export function refresh(p: BlogPost): BlogPost {
       dek,
       metaDescription: dek,
       metaTitle: "Halal breakfast in Singapore by MRT and opening time",
-      dateModified: checked,
+      dateModified: "2026-12-26",
       readMins: 5,
       answer:
-        "For a 7am start, CRAVE at Jurong Point 1 is the earliest stop on this list. From 8am, compare prata at Downtown East, eggs on Arab Street and vadai at Geylang Serai. For weekend brunch, Good Bites in Bishan starts at 9am.",
+        "For a 7am start, CRAVE at Jurong Point 1 is the earliest stop on this list. From 8am, compare coffee at Pasir Ris Mall, eggs on Arab Street and vadai at Geylang Serai. For weekend brunch, Good Bites in Bishan starts at 9am.",
       sections: [
         {
           h2: "How to use these opening times",
           body: [
             "A door opening at 8am does not guarantee the full menu is available. Check the branch link for public holidays, last orders and closures. Times below refer to Singapore local time.",
-            "We matched each name and unit in the MUIS directory on 16 December 2026. For a food centre, the match covers the individual stall. Check again before travelling.",
+            "We matched all ten locations to the MUIS directory on 26 December 2026. For a food centre, the match covers the individual stall. Check again before travelling.",
           ],
           links: [{ label: "Search MUIS by name or address", href: register }],
         },

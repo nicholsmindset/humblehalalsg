@@ -7,7 +7,7 @@ import { buildGuideImages } from "./guide-images.mjs";
 
 const publication = {
   app: [
-    "404", "plan", "about", "accessibility", "admin", "api", "blog", "contact",
+    ".well-known", "404", "plan", "about", "accessibility", "admin", "api", "blog", "contact",
     "cookies", "disclaimer", "faq", "indexnow-key.txt", "is-halal", "keystatic", "llms.txt",
     "login", "pdpa", "privacy", "sign-in", "sitemap", "sitemap.xml", "terms",
   ],

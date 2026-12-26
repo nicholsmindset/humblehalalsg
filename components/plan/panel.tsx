@@ -11,6 +11,7 @@ import { localCopy } from "@/lib/plan-copy";
 import { readSelection, encodeSelection, revision, hasChanged } from "@/lib/saved-places";
 import { logReturnPath, resolveGuide, placePath, shareUrl, meetingMessage } from "@/lib/branch-links";
 import { Meet } from "./meet";
+import { checkFor, outletTerms } from "@/lib/outlet-finder";
 import { BranchSurface } from "./branch-focus";
 import { normalize } from "@/lib/guide-search";
 function useCopy() {
@@ -82,7 +83,14 @@ function Saved({ places }: { places: Place[] }) {
   const { ids, items, toggle } = usePicks(),
     { t, lang } = useApp();
   const ms = lang === "ms";
-  const selected = ids.flatMap((id) => places.filter((p) => p.id === id));
+  // Match the original guide when a single branch appears on multiple routes.
+  const selected = ids.flatMap((id) => {
+    const options = places.filter((p) => p.id === id);
+    const origin = items.get(id)?.split(".")[1];
+    const choice = options.find((p) => origin && revision(p).split(".")[1] === origin)
+      ?? options[options.length - 1];
+    return choice ? [choice] : [];
+  });
   const removed = ids.filter(id=>!places.some(p=>p.id===id));
   const shareable = selected.filter(p=>!hasChanged(p,items.get(p.id)));
   const [copied, setCopied] = useState(""),
@@ -331,6 +339,7 @@ function Share({
 function Entry({ place: p, article, choices=[], log, locationGuide=false }: { place: Place; article?: boolean; choices?:Place[]; log?:boolean; locationGuide?:boolean }) {
   const copy = useCopy();
   const { t,lang } = useApp();
+  const record = checkFor(p.ref);
   if (article && p.section)
     return (
       <div className="plan-row brief-stop">
@@ -400,6 +409,26 @@ function Entry({ place: p, article, choices=[], log, locationGuide=false }: { pl
           )}
           <Share message={meetingMessage(p,lang==="ms")} />
         </div>
+        {record && (
+          <details className="outlet-proof">
+            <summary>
+              {lang === "ms" ? "Semak premis" : "Match this outlet"} · {record.postcode}
+            </summary>
+            <div>
+              <p><strong>{record.business}</strong> · {record.scope}</p>
+              <p>{record.address}</p>
+              <p>
+                {lang === "ms" ? "Cari di MUIS menggunakan " : "Search MUIS for "}
+                <strong>{record.lookup ?? record.postcode}</strong>.
+                {record.registeredUnit && <> {lang === "ms" ? "Unit dalam direktori" : "Directory unit"} {record.registeredUnit}.</>}
+                {" "}{record.scope === "Hawker"
+                  ? lang === "ms" ? "Semak gerai yang tepat." : "Match this stall individually."
+                  : lang === "ms" ? "Semak nama, unit dan jenis perkhidmatan." : "Match the name, unit and service."}
+              </p>
+              <a href="https://halal.muis.gov.sg/halal/establishments">{t("mag.verify")} ↗</a>
+            </div>
+          </details>
+        )}
         {p.ref && p.checked && <Meet place={p} choices={choices}/>}
         {p.ref && !log && <Link className="branch-back" prefetch={false} href={logReturnPath(p, locationGuide)}>{t("plan.checked")} →</Link>}
       </div>
@@ -422,7 +451,7 @@ function Breakfast({
     (p) =>
       (!time || p.group === time) &&
       match(
-        p.location +
+        outletTerms(p.ref) + " " + p.location +
           " " +
           p.name +
           " " +
@@ -449,7 +478,7 @@ function Breakfast({
         <Field value={q} set={setQ} title={t("plan.searchBreakfast")} />
       )}
       <p>
-        <strong>16 Dec 2026.</strong> {t("plan.hoursNote")}{" "}
+        {t("plan.hoursNote")}{" "}
         <a href="https://halal.muis.gov.sg/halal/establishments">
           {t("mag.verify")}
         </a>
@@ -484,12 +513,12 @@ function FloorGuide({
   return (
     <section className="guide-stops" id="locations">
       <div className="panel-title">
-        <h2>{t(byMall ? "mag.mall" : "mag.floor")}</h2>
-        <Choices
+        <h2>{g.places.length === 1 ? g.places[0].group : t(byMall ? "mag.mall" : "mag.floor")}</h2>
+        {g.places.length > 1 && <Choices
           items={[all, ...new Set(g.places.map((p) => p.group))]}
           active={group || all}
           set={(v) => set(v === all ? "" : v)}
-        />
+        />}
       </div>
       <div aria-live="polite">
         {g.places
@@ -519,7 +548,7 @@ function Log({ guides }: { guides: StopGuide[] }) {
       ...g,
       places: g.places.filter((p) =>
         match(
-          p.name + " " + p.location + " "+p.ref+" "+p.station+" "+p.detail + " " + copy(p.detail),
+          outletTerms(p.ref) + " " + p.name + " " + p.location + " "+p.ref+" "+p.station+" "+p.detail + " " + copy(p.detail),
           q,
         ),
       ),

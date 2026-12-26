@@ -84,8 +84,8 @@ const ms: Record<string, string> = {
     "Telur hancur dengan roti sourdough dari S$16.90 dalam menu pesanan. Semak harga makan di kedai.",
   "From 8am. Check the café’s closure notices.":
     "Mulai 8 pagi. Semak notis penutupan kafe.",
-  "Prata before a swim. Follow the mall signs for E!Avenue.":
-    "Prata sebelum berenang. Ikut papan tanda ke E!Avenue.",
+  "Meet for coffee on Level 2 by Pasir Ris MRT. Allow time to travel from the mall to Downtown East.":
+    "Bertemu untuk minum kopi di Aras 2 dekat MRT Pasir Ris. Luangkan masa untuk ke Downtown East dari pusat beli-belah ini.",
   "Daily from 8am": "Setiap hari mulai 8 pagi",
   "Prawn vadai · S$1.60 on the online menu. Counter prices may differ.":
     "Vadai udang · S$1.60 dalam menu dalam talian. Harga di kaunter mungkin berbeza.",
@@ -225,17 +225,17 @@ const ms: Record<string, string> = {
   "Hakka lei cha": "Lei cha Hakka",
   "Mains and ice cream": "Hidangan utama dan aiskrim",
   "Family day at Downtown East": "Hari keluarga di Downtown East",
-  "Eat together before Wild Wild Wet. Anyone skipping the park can join the meal in the public shopping area.":
-    "Makan bersama sebelum ke Wild Wild Wet. Ahli keluarga yang tidak masuk ke taman air juga boleh makan di kawasan awam.",
+  "Start by Pasir Ris MRT and meet again at E!Hub after the swim.":
+    "Bermula di MRT Pasir Ris dan bertemu semula di E!Hub selepas berenang.",
   "Before the swim": "Sebelum berenang",
-  "Start with prata at E!Avenue. Check the water park calendar for your date.":
-    "Mulakan dengan prata di E!Avenue. Semak jadual taman air untuk tarikh pilihan anda.",
+  "Meet on Level 2 of Pasir Ris Mall for coffee. Downtown East is a separate stop.":
+    "Bertemu untuk minum kopi di Aras 2 Pasir Ris Mall. Downtown East di lokasi lain.",
+  "At the park": "Di taman air",
+  "Check the opening hours and ask about re-entry before leaving for lunch.":
+    "Semak waktu operasi dan tanya tentang cara masuk semula sebelum keluar makan tengah hari.",
   "Dinner after the park": "Makan malam selepas ke taman air",
-  "Meet upstairs at E!Avenue for a main course.":
-    "Bertemu di tingkat atas E!Avenue untuk hidangan utama.",
-  "If the family wants dessert": "Jika keluarga mahu pencuci mulut",
-  "Switch to E!Hub for ice cream or a full meal under one roof.":
-    "Beralih ke E!Hub untuk aiskrim atau hidangan lengkap di satu tempat.",
+  "Meet at E!Hub on Level 2 for a meal or ice cream.":
+    "Bertemu di Aras 2 E!Hub untuk makan atau menikmati aiskrim.",
   "Meeting an arrival at Jewel": "Menyambut ketibaan di Jewel",
   "Keep the meal on the public side, especially if part of the group is not travelling.":
     "Pilih tempat makan di kawasan awam, terutamanya jika ada yang tidak menaiki penerbangan.",

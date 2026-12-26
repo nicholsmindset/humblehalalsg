@@ -22,7 +22,7 @@ it("uses one exact, real branch URL per outlet across the log and schema", async
   const posts = await allBlogPosts();
   const places = activeChecks(posts).flatMap((g) => g.places);
   const targets = places.map(shareUrl);
-  expect(new Set(targets).size).toBe(122);
+  expect(new Set(targets).size).toBe(120);
   const schema = plannerLd("outlet-checks", posts);
   expect(
     "mainEntity" in schema &&

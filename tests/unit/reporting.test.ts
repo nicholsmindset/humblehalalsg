@@ -15,7 +15,7 @@ it("uses the same outlets for reading, saving and schema", async () => {
   const posts = await allBlogPosts();
   const entries = activeChecks(posts).flatMap((g) => g.places);
   expect(new Set(entries.map((r) => r.ref)).size).toBe(entries.length);
-  expect(entries).toHaveLength(122);
+  expect(entries).toHaveLength(120);
   expect(neighbourhoods).toHaveLength(10);
   for (const slug of Object.keys(reports)) {
     const post = posts.find((p) => p.slug === slug)!;
@@ -94,7 +94,7 @@ it("retains evidence after an edit date or punctuation change and blocks changed
         : p,
     );
     assertEvidence(draft);
-    expect(activeChecks(draft).flatMap((g) => g.places)).toHaveLength(122);
+    expect(activeChecks(draft).flatMap((g) => g.places)).toHaveLength(120);
     const altered = posts.map((p) =>
       p === page ? { ...p, answer: p.answer + " Meet at #Z9-01." } : p,
     );

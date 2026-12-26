@@ -127,8 +127,17 @@ const context: Record<string, Choice[]> = {
   ],
 };
 
+// Only add these links when the publication supplies the live article list.
+// Editors can stage either side first. The slug check does not certify a venue.
+const followUp: Record<string, Choice> = {
+  "halal-food-nex-serangoon": ["how-to-check-muis-halal-certification", "How to check a food court stall separately", /Food Junction/i],
+  "halal-food-vivocity-harbourfront": ["halal-buffet-guide-singapore", "What to check before booking a buffet", /buffet lasts|buffet for/i],
+  "halal-high-tea-singapore": ["how-to-check-muis-halal-certification", "Check which kitchen a certificate covers", /check the lounge|verify the venue/i],
+  "halal-catering-singapore-guide": ["how-to-check-muis-halal-certification", "How to verify the catering kitchen", /kitchen will prepare|choose your caterer/i],
+};
+
 const pathOf = (href: string) =>
-  href.replace(/^https:\/\/www\.humblehalal\.com(?=\/)/i, "").split(/[?#]/)[0].replace(/\/$/, "");
+  href.replace(/^https?:\/\/(?:www\.)?humblehalal\.com(?=\/)/i, "").split(/[?#]/)[0].replace(/\/$/, "");
 
 export function guideContext(post: BlogPost, _index?: number, live?: BlogPost[]): BlogPost {
   if (post.noindex) return post;
@@ -140,6 +149,7 @@ export function guideContext(post: BlogPost, _index?: number, live?: BlogPost[])
         : link)})};
   }
   const routes = [...(onward[post.slug] ? [onward[post.slug]] : []), ...(context[post.slug] ?? [])];
+  if (live && followUp[post.slug]) routes.push(followUp[post.slug]);
   if (!routes.length) return post;
   const sections = [...post.sections];
   for (const [slug, label, match] of routes) {
@@ -150,6 +160,8 @@ export function guideContext(post: BlogPost, _index?: number, live?: BlogPost[])
     if (i === -1) i = sections.findIndex(s => match.test([...(s.body ?? []), ...(s.bullets ?? [])].join(" ")));
     if (i === -1) continue;
     const existing = sections[i].links ?? [];
+    // Keep a compact mobile link list without removing editorial choices.
+    if (slug === followUp[post.slug]?.[0] && existing.length >= 3) continue;
     if (existing.filter(l => pathOf(l.href).startsWith("/blog/")).length >= 4) continue;
     sections[i] = { ...sections[i], links: [...existing, { label, href }] };
   }

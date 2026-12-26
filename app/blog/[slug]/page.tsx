@@ -1,3 +1,4 @@
+import { articlePreview } from "@/lib/article-preview";
 import { assertEvidence } from "@/lib/evidence-preflight";
 import { FieldNote } from "@/components/plan/field-note";
 import { northGuide,northArticle } from "@/lib/island";
@@ -48,6 +49,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = await getBlogPost(slug);
   // Unknown slug → noindex (matches the category route); the page body 404s.
   if (!p) return pageMeta({ title: "Blog", path: `/blog/${slug}`, index: false });
+  const preview = articlePreview(p);
   const fallbackDesc = p.dek.length > 155 ? p.dek.slice(0, 152) + "…" : p.dek;
   return pageMeta({
     title: (p.metaTitle || p.title) + (["what-is-halal-singapore","how-to-check-muis-halal-certification"].includes(p.slug)?" (2027 edition)":""),
@@ -55,8 +57,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     path: `/blog/${p.slug}`,
     canonical: p.canonicalUrl,
     index: !p.noindex,
-    image: p.socialImage || p.image || `/blog/${p.slug}/opengraph-image`,
-    imageAlt: p.socialImage && p.socialImage !== p.image ? undefined : p.imageAlt,
+    image: preview.image,
+    imageAlt: preview.imageAlt,
     article: {
       publishedTime: p.datePublished,
       modifiedTime: p.dateModified,
@@ -133,6 +135,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               wordCount: postWordCount(p),
               section: cat?.name || p.tags[0],
               image: p.image,
+              alternateImage: articlePreview(p).alternate,
             }),
             ...detailsFor(p),
             "@id": SITE.url + "/blog/" + p.slug + "#article",
