@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPrayerCalendar } from "@/lib/prayer-times";
@@ -19,13 +20,17 @@ export function generateStaticParams() {
   return WAKTU_MONTHS.map((m) => ({ month: m.slug }));
 }
 
+function monthNames({ ms, en }: (typeof WAKTU_MONTHS)[number]) {
+  return ms === en ? ms : `${ms} (${en})`;
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ month: string }> }): Promise<Metadata> {
   const { month } = await params;
   const m = waktuMonthBySlug(month);
   if (!m) return pageMeta({ title: "Waktu Solat Singapore", path: `/waktu-solat-singapore/${month}` });
   return pageMeta({
     title: `Waktu Solat Singapore — ${m.ms} ${WAKTU_YEAR} Prayer Timetable`,
-    description: `Full ${m.ms} ${WAKTU_YEAR} (${m.en}) prayer timetable for Singapore — daily Imsak, Subuh, Syuruk, Zohor, Asar, Maghrib and Isyak times, MUIS calculation method.`,
+    description: `Full ${monthNames(m)} ${WAKTU_YEAR} prayer timetable for Singapore — daily Imsak, Subuh, Syuruk, Zohor, Asar, Maghrib and Isyak times, MUIS calculation method.`,
     path: `/waktu-solat-singapore/${m.slug}`,
     absoluteTitle: true,
   });
@@ -37,6 +42,8 @@ export default async function Page({ params }: { params: Promise<{ month: string
   if (!m) notFound();
 
   const rows = await getPrayerCalendar(WAKTU_YEAR, m.month);
+  const todayISO = sgTodayISO();
+  const isArchive = `${WAKTU_YEAR}-${String(m.month).padStart(2, "0")}` < todayISO.slice(0, 7);
   const monthLabel = `${m.ms} ${WAKTU_YEAR}`;
   const prev = WAKTU_MONTHS[m.month - 2]; // undefined for Januari
   const next = WAKTU_MONTHS[m.month];     // undefined for Disember
@@ -86,26 +93,40 @@ export default async function Page({ params }: { params: Promise<{ month: string
               <Link className="link-inline" href="/waktu-solat-singapore">Waktu Solat Singapore</Link><span>›</span>
               <span style={{ color: "var(--ink)" }}>{monthLabel}</span>
             </nav>
-            <span className="eyebrow">Monthly prayer timetable</span>
-            <h1 style={{ fontSize: "clamp(1.8rem,4vw,2.6rem)", maxWidth: 760, marginTop: 8 }}>
-              Waktu Solat Singapore — {monthLabel}
-            </h1>
-            <p className="muted" style={{ maxWidth: 700, marginTop: 12, fontSize: "1.05rem" }}>
-              The full {m.ms} ({m.en}) {WAKTU_YEAR} prayer timetable for Singapore — daily Imsak, Subuh, Syuruk, Zohor,
-              Asar, Maghrib and Isyak times, computed with the <strong>MUIS calculation method</strong> (Islamic Religious
-              Council of Singapore) via the Aladhan API. Confirm against the official MUIS timetable for religious observance.
-            </p>
+            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "1rem 2rem" }}>
+              <div style={{ flex: "2 1 32rem", minWidth: 0 }}>
+                <span className="eyebrow">{isArchive ? "Archived prayer timetable" : "Monthly prayer timetable"}</span>
+                <h1 style={{ fontSize: "clamp(1.8rem,4vw,2.6rem)", maxWidth: 760, marginTop: 8 }}>
+                  Waktu Solat Singapore — {monthLabel}
+                </h1>
+                <p className="muted" style={{ maxWidth: 700, marginTop: 12, fontSize: "1.05rem" }}>
+                  The full {monthNames(m)} {WAKTU_YEAR} prayer timetable for Singapore — daily Imsak, Subuh, Syuruk, Zohor,
+                  Asar, Maghrib and Isyak times, computed with the <strong>MUIS calculation method</strong> (Islamic Religious
+                  Council of Singapore) via the Aladhan API. Confirm against the official MUIS timetable for religious observance.
+                </p>
+              </div>
+              <figure style={{ flex: "1 1 16rem", margin: 0 }}>
+                <Image src="/guides/prayer-mat.webp" alt="A green prayer mat beside a sunlit window" width={900} height={507}
+                  unoptimized style={{ display: "block", width: "100%", height: "clamp(110px, 16vw, 190px)", objectFit: "cover", borderRadius: 12 }} />
+                <figcaption className="faint" style={{ fontSize: ".75rem", marginTop: 4 }}>Editorial illustration created with ChatGPT Images.</figcaption>
+              </figure>
+            </div>
           </div>
         </section>
 
         <div className="hh-wrap hh-section">
+          <p style={{ margin: "0 0 1rem" }}>
+            <Link className="link-inline" href="/waktu-solat-singapore" style={{ fontWeight: 600 }}>
+              View today&apos;s Singapore prayer times
+            </Link>
+          </p>
           {rows ? (
-            <WaktuTable rows={rows} monthLabel={monthLabel} todayISO={sgTodayISO()} />
+            <WaktuTable rows={rows} monthLabel={monthLabel} todayISO={todayISO} />
           ) : (
             <WaktuUnavailable monthLabel={monthLabel} />
           )}
 
-          {/* Prev / next month + back to the hub */}
+          {/* Previous and next month */}
           <nav aria-label="Other months" style={{ display: "flex", flexWrap: "wrap", gap: 10, justifyContent: "space-between", marginTop: 18 }}>
             <span>
               {prev && (
@@ -114,9 +135,6 @@ export default async function Page({ params }: { params: Promise<{ month: string
                 </Link>
               )}
             </span>
-            <Link className="link-inline" href="/waktu-solat-singapore" style={{ fontWeight: 600 }}>
-              Today&apos;s waktu solat
-            </Link>
             <span>
               {next && (
                 <Link className="link-inline" href={`/waktu-solat-singapore/${next.slug}`} style={{ fontWeight: 600 }}>
