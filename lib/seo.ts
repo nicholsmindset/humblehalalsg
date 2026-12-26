@@ -24,6 +24,14 @@ export const SITE = {
   },
 } as const;
 
+// Same source as the generated image route. Other assets still require build measurements.
+export const publicationCard = {
+  width: 1200,
+  height: 630,
+  type: "image/png",
+  alt: "Humble Halal — Halal food and Muslim life in Singapore",
+} as const;
+
 interface PageMetaInput {
   title: string;
   description?: string;
@@ -77,10 +85,11 @@ export function pageMeta({
   // render NO og:image at all (breaks social/chat link previews). Per-page
   // images (e.g. business/listing photos) still win when passed in.
   const ogImage = image || `${SITE.url}/opengraph-image`;
-  const media = publicationImage(ogImage);
+  const media = !image && index ? publicationCard : publicationImage(ogImage);
+  const alt = imageAlt?.trim() || (!image && index ? publicationCard.alt : undefined);
   const preview = {
     url: new URL(ogImage, SITE.url).href,
-    ...(imageAlt?.trim() ? { alt: imageAlt.trim() } : {}),
+    ...(alt ? { alt } : {}),
   };
   const images = [{
     ...preview,

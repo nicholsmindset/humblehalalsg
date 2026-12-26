@@ -316,3 +316,60 @@
     grid-template-columns: 34% 1fr;
   }
 }
+
+/* Scoped to branch lookup. Keep existing brand links available below it. */
+.brand-ed .be-finder {
+  --accent: #145851;
+  margin-block: 22px;
+  border-inline-start: 4px solid var(--accent);
+  background: #e1eee6;
+  padding: clamp(14px, 3vw, 28px);
+  overflow-wrap: anywhere;
+  color: #18383c;
+}
+.be-finder p { margin: 4px 0 10px; max-width: 70ch; }
+.be-finder label { display: block; font-weight: 700; margin: 16px 0 6px; }
+.be-search-controls { display: flex; flex-wrap: wrap; gap: 10px; }
+.be-finder button, .be-finder input {
+  font: inherit;
+  font-size: max(16px, 1rem);
+  min-height: 48px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+.be-finder button { cursor: pointer; background: var(--accent); color: #fff; font-weight: 700; }
+.be-finder input { flex: 1 1 12rem; width: 100%; min-width: 0; color: #18383c; background: white; }
+.be-finder ul {
+  list-style: none;
+  margin: 16px 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+  gap: 12px;
+  align-items: start;
+}
+.be-finder li { margin: 0; background: #fff; padding: 16px; }
+.be-finder h3 { color: #145851; font: 700 1.3rem/1.15 var(--font-spectral), Georgia, serif; margin: 0 0 8px; }
+.be-finder a { display: flex; align-items: center; min-height: 48px; width: fit-content; font-weight: 650; }
+.be-finder summary { min-height: 48px; padding-block: 10px; font-weight: 700; cursor: pointer; }
+.be-finder :focus-visible { outline: 3px solid #8d4224; outline-offset: 3px; }
+.be-finder [role=status]:empty { margin: 0; }
+
+.be-examples, .be-guide-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.be-finder .be-examples button {
+  border-radius: 999px;
+  min-height: 44px;
+  padding: 8px 14px;
+  color: var(--accent);
+  font-size: .94rem;
+  background: white;
+}
+.be-finder .be-examples button:hover { text-decoration: underline; }
+.be-finder li > a { border-top: 1px solid var(--rule); width: 100%; }

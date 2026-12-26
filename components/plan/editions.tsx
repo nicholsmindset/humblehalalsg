@@ -158,7 +158,7 @@ export function Notes({ post: p, live }: { post: BlogPost; live: string[] }) {
         )}
         {documented && (
           <p>
-            <time>{checked}</time> · <Message id="plan.recheck" />
+            <time>{p.slug === breakfast || p.slug === "downtown-east-halal-food" ? "2026-12-26" : checked}</time> · <Message id="plan.recheck" />
           </p>
         )}
       </details>

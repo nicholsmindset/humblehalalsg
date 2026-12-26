@@ -856,3 +856,26 @@ a.hcx-alt-card:hover { border-color:var(--emerald-300); transform:translateY(-1p
 .pp-how-grid p { font-size:.84rem; color:var(--ink-soft); margin:4px 0 0; line-height:1.55; }
 .pp-how-grid strong { display:block; margin-top:8px; }
 .pp-step { display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; border-radius:50%; background:var(--emerald); color:#fff; font-size:.82rem; font-weight:800; }
+
+/* Footer preferences. Keep every choice reachable on a rotated phone. */
+html:has(dialog.hh-preferences[open]) { overflow: hidden; }
+dialog.hh-preferences {
+  position:fixed; inset:0; margin:auto; box-sizing:border-box;
+  width:min(36rem, calc(100% - 24px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)));
+  max-width:none; max-height:calc(100vh - 24px);
+  max-height:calc(100dvh - 24px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  overflow:auto; overscroll-behavior:contain; overflow-wrap:anywhere;
+  background:var(--white); color:var(--ink); border:1px solid var(--line-strong);
+  border-radius:var(--r-lg); padding:16px; font-size:1rem; line-height:1.45;
+}
+.hh-preferences::backdrop { background:rgba(4,35,33,.57); }
+.hh-preferences-top, .hh-preferences-links { display:flex; align-items:center; flex-wrap:wrap; column-gap:16px; }
+.hh-preferences-top { justify-content:space-between; margin-bottom:8px; }
+.hh-preferences-top h2 { margin:0; font:700 1.2rem/1.2 var(--sans); }
+.hh-preferences-links a { display:inline-flex; align-items:center; min-height:44px; text-decoration:underline; color:var(--emerald); }
+.hh-preferences label { display:flex; gap:12px; align-items:flex-start; padding:12px 0; border-top:1px solid var(--line); cursor:pointer; }
+.hh-preferences label:has(:disabled) { cursor:default; }
+.hh-preferences input { flex:none; width:22px; height:22px; margin:1px 0 0; accent-color:var(--emerald); }
+.hh-preferences-actions { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr)); gap:8px; margin-top:8px; }
+.hh-preferences .btn { min-width:0; min-height:44px; max-width:100%; white-space:normal; padding:10px; }
+.hh-preferences :focus-visible { outline:3px solid var(--emerald); outline-offset:2px; }

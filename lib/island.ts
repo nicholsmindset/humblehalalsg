@@ -88,7 +88,7 @@ export const districts: District[] = [
       [
         "downtown-east-halal-food",
         "A day at Downtown East",
-        "Plan prata before swimming or a sit-down meal after the park.",
+        "Meet for lunch or ice cream at E!Hub after a swim.",
       ],
       [
         "halal-food-jewel-changi-airport",
@@ -286,7 +286,7 @@ export const centres: Store[] = [
       [
         "Swensen’s Restaurant",
         "#02-35",
-        "EERN21060012413",
+        "EERN21050012413",
         "West Wing · a sit-down meal or ice cream on the same level as the play area.",
         "https://swensens.com.sg/singapore/",
         "11am–10.30pm daily",
@@ -516,7 +516,7 @@ export function branch(
     group: byMall ? label : floor.startsWith("B") ? floor : "L" + Number(floor),
     detail,
     source,
-    checked: lookupDay,
+    checked: slug === mallPath("waterway-point") ? "2026-12-26" : lookupDay,
     ...(hours ? { hours } : {}),
   };
 }
@@ -547,7 +547,7 @@ export const northGuide: StopGuide = {
 export const centreGuide = (s: Store): StopGuide => ({
   label: s.name,
   slug: mallPath(s.id),
-  checked: lookupDay,
+  checked: s.id === "waterway-point" ? "2026-12-26" : lookupDay,
   places: s.rows.map((r) =>
     branch(r, mallPath(s.id), s.station, s.name, s.location),
   ),

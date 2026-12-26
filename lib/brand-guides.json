@@ -353,17 +353,17 @@
     "slug": "pizza-hut",
     "name": "Pizza Hut",
     "question": "Is Pizza Hut halal in Singapore?",
-    "answer": "MUIS lists the Pizza Hut at Downtown East, #01-342, as halal-certified.",
-    "detail": "There is a naming wrinkle at Pasir Ris. Downtown East’s shop guide places Pizza Hut in E!Avenue, while MUIS uses E!Hub. Both give the same unit at Downtown East.",
-    "tip": "For directions, follow the mall’s E!Avenue listing. For delivery, check the dispatch outlet before relying on this record.",
+    "answer": "MUIS lists Pizza Hut at Marina Square, #03-211, as a halal-certified restaurant.",
+    "detail": "Search MUIS for 039594. Match Pizza Hut Singapore Pte Ltd to Level 3, unit #03-211 at 6 Raffles Boulevard. This check covers that restaurant only.",
+    "tip": "For delivery, check which kitchen will make your pizza. Look up that address before ordering.",
     "sources": [
       {
-        "label": "MUIS halal establishments directory · search Pizza Hut",
+        "label": "MUIS halal establishments directory · search 039594",
         "url": "https://halal.muis.gov.sg/halal/establishments"
       },
       {
-        "label": "Downtown East · Pizza Hut",
-        "url": "https://www.downtowneast.com.sg/experience/shops/details/pizza-hut"
+        "label": "Marina Square · Pizza Hut",
+        "url": "https://www.marinasquare.com.sg/stores/177"
       },
       {
         "label": "Pizza Hut Singapore · delivery and self-collection",
@@ -372,8 +372,8 @@
     ],
     "outlets": [
       {
-        "unit": "Downtown East, 1 Pasir Ris Close #01-342, Singapore 519599",
-        "ref": "EERN21080012767"
+        "unit": "Marina Square, 6 Raffles Boulevard #03-211, Singapore 039594",
+        "ref": "EERN21080012805"
       }
     ],
     "group": 4

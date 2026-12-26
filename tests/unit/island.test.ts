@@ -48,6 +48,6 @@ it("keeps a dated branch source and a unique reference for every new selection",
     expect(r.location).toContain("#");
     expect(r.source).toMatch(/^https:\/\//);
     expect(r.ref).toMatch(/^EE/);
-    expect(r.checked).toBe("2026-12-16");
+    expect(r.checked).toBe(r.slug === "/plan/malls/waterway-point" ? "2026-12-26" : "2026-12-16");
   }
 });

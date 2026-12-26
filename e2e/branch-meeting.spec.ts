@@ -31,7 +31,7 @@ test("a branch fragment restores a hidden floor and shares the selected meeting 
   );
 });
 
-test("all 122 log rows share their exact anchor", async ({ page }) => {
+test("all 120 log rows share their exact anchor", async ({ page }) => {
   await page.goto("/plan/outlet-checks");
   const targets = await page
     .locator(".panel-log .plan-row")
@@ -52,7 +52,7 @@ test("all 122 log rows share their exact anchor", async ({ page }) => {
         );
       }),
     );
-  expect(targets).toHaveLength(122);
+  expect(targets).toHaveLength(120);
   expect(targets.every(Boolean)).toEqual(true);
 });
 

@@ -45,14 +45,14 @@ const data: Record<string, Note> = {
     "https://theoriginalvadai.sg/index.php?route=information/contact",
     "8am",
   ],
-  prata: [
-    "Springleaf Prata Place",
-    "Downtown East · 1 Pasir Ris Close #01-340",
+  pasirRis: [
+    "Tim Hortons",
+    "Pasir Ris Mall · 7 Pasir Ris Central #02-64",
     "Pasir Ris",
-    "EERT20240000049",
-    "Prata before a swim. Follow the mall signs for E!Avenue.",
+    "EERT26020000007",
+    "Meet for coffee on Level 2 by Pasir Ris MRT. Allow time to travel from the mall to Downtown East.",
     "Daily from 8am",
-    "https://www.downtowneast.com.sg/experience/shops/details/springleaf-prata-place",
+    "https://timhortons.sg/restaurants",
     "8am",
   ],
   plq: [
@@ -186,7 +186,7 @@ export function pick(key: string, slug: string): Place {
     source,
     menu: menu[key],
     group: group || "",
-    checked,
+    checked: slug === breakfast ? "2026-12-26" : checked,
   };
 }
 export function byTopic(slug: string) {
@@ -199,6 +199,70 @@ export function allChoices(posts: BlogPost[]) {
   return [...seen.values()];
 }
 export const evidence: Record<string, [string, string, string, string][]> = {
+  "halal-food-nex-serangoon": [
+    [
+      "Mr Bean",
+      "#B2-04",
+      "EESB20250000014",
+      "Serangoon"
+    ],
+    [
+      "Stuff’d",
+      "#B2-47A",
+      "EEBN21110012924",
+      "Serangoon"
+    ],
+    [
+      "Pepper Lunch",
+      "#B1-45",
+      "EERT20240001173",
+      "Serangoon"
+    ],
+    [
+      "Swensen’s",
+      "#02-07/08",
+      "EERN21050012409",
+      "Serangoon"
+    ],
+    [
+      "Pepper Lunch Express",
+      "#04-36/37",
+      "EEHK20250000573",
+      "Serangoon"
+    ]
+  ],
+  "halal-food-vivocity-harbourfront": [
+    [
+      "Stuff’d",
+      "#B2-K17",
+      "EESB20250000115",
+      "HarbourFront"
+    ],
+    [
+      "Polar Puffs & Cakes",
+      "#B2-K5",
+      "EESB20250000678",
+      "HarbourFront"
+    ],
+    [
+      "Encik Tan",
+      "#B2-45",
+      "EERT25120000006",
+      "HarbourFront"
+    ],
+    [
+      "Poulét",
+      "#01-175",
+      "EERN21110013064",
+      "HarbourFront"
+    ],
+    [
+      "Swensen’s Unlimited",
+      "#02-117",
+      "EERT20250000409",
+      "HarbourFront"
+    ]
+  ],
   "bedok-mall-halal-food": [
     ["Old Chang Kee", "#B2-K4", "EEBN20090011408", "Bedok"],
     ["CRAVE", "#B2-22", "EEHN21050012344", "Bedok"],
@@ -225,8 +289,6 @@ export const evidence: Record<string, [string, string, string, string][]> = {
     ["Fishball Noodle (S1)", "#01-210", "EEHK20230000279", "Paya Lebar"],
   ],
   "downtown-east-halal-food": [
-    ["Springleaf Prata Place", "#01-340", "EERT20240000049", "Pasir Ris"],
-    ["ANDES by ASTONS", "#02-325", "EERN21070012650", "Pasir Ris"],
     ["Swensen’s", "#02-121/122", "EERN21050012414", "Pasir Ris"],
   ],
   "halal-food-paya-lebar": [
@@ -245,6 +307,6 @@ const bedokSources:Record<string,string> = {
 };
 export function branchMatch(slug: string, name: string, unit: string) {
   const record = evidence[slug]?.find(([n, u]) => n === name && unit === u);
-  return record ? { id: "branch|" + record[2], ref: record[2], station: record[3], checked,
+  return record ? { id: "branch|" + record[2], ref: record[2], station: record[3], checked: (slug === "downtown-east-halal-food" || slug === "halal-food-nex-serangoon" || slug === "halal-food-vivocity-harbourfront") ? "2026-12-26" : checked,
     ...(bedokSources[record[2]] ? {source:"https://www.capitaland.com/sg/malls/bedokmall/en/stores/"+bedokSources[record[2]]+".html"} : {}) } : undefined;
 }

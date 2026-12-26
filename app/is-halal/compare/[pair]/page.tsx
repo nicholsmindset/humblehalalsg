@@ -30,6 +30,8 @@ export async function generateMetadata(props: Props) {
 }
 export default async function Compare(props: Props) {
   const p = await getPair(props);
+  const updated = p.slug === "pizza-hut-vs-dominos";
+  const reviewDate = updated ? "2026-12-26" : "2026-12-16";
   return (
     <article className="hh-page hh-wrap brand-ed">
       <JsonLd
@@ -44,7 +46,7 @@ export default async function Compare(props: Props) {
             "@type": "WebPage",
             name: p.name + " · Singapore halal checks (2027 edition)",
             url: SITE.url + p.path,
-            lastReviewed: "2026-12-16",
+            lastReviewed: reviewDate,
             inLanguage: "en-SG",
             about: p.sides.map((s) => ({ "@type": "Brand", name: s.name })),
             citation: Array.from(
@@ -63,7 +65,7 @@ export default async function Compare(props: Props) {
       <div className="be-k">Singapore halal checks　 /　 2027 edition</div>
       <h1>{p.name}</h1>
       <p className="be-date">
-        Reviewed <time dateTime="2026-12-16">16 Dec 2026</time> · Evidence
+        Reviewed <time dateTime={reviewDate}>{updated ? "26 Dec 2026" : "16 Dec 2026"}</time> · Evidence
         applies to the premises or products named below.
       </p>
       <p style={{ maxWidth: "68ch", fontSize: "1.13rem" }}>{notes[p.slug]}</p>

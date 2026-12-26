@@ -98,7 +98,7 @@ export default async function Page(p: Props) {
           </h2>
           <p>{c.pick}</p>
           <div className="isle-verify">
-            <b>MUIS · 16 Dec 2026</b>
+            <b>MUIS · <time dateTime={g.checked}>{g.checked}</time></b>
             <p>
               <Message id="plan.scope" />
             </p>

@@ -10,10 +10,106 @@ type Guide = {
 // Reading aids for the published guides, never a live status or a new verification.
 // The publishing preflight separately checks the reviewed claims and outlet identities.
 const summaries: Record<string, Guide> = {
+  "halal-food-nex-serangoon": {
+  "kind": "floor",
+  "checked": "2026-12-26",
+  "sections": [
+    {
+      "label": "B2",
+      "stops": [
+        [
+          "Mr Bean",
+          "#B2-04",
+          "Soya drink"
+        ],
+        [
+          "Stuff’d",
+          "#B2-47A",
+          "Wrap or bowl"
+        ]
+      ]
+    },
+    {
+      "label": "B1",
+      "stops": [
+        [
+          "Pepper Lunch",
+          "#B1-45",
+          "Restaurant"
+        ]
+      ]
+    },
+    {
+      "label": "L2",
+      "stops": [
+        [
+          "Swensen’s",
+          "#02-07/08",
+          "Dinner and ice cream"
+        ]
+      ]
+    },
+    {
+      "label": "L4",
+      "stops": [
+        [
+          "Pepper Lunch Express",
+          "#04-36/37",
+          "Food Junction · S18"
+        ]
+      ]
+    }
+  ]
+},
+  "halal-food-vivocity-harbourfront": {
+  "kind": "floor",
+  "checked": "2026-12-26",
+  "sections": [
+    {
+      "label": "B2",
+      "stops": [
+        [
+          "Polar Puffs & Cakes",
+          "#B2-K5",
+          "Pastries"
+        ],
+        [
+          "Stuff’d",
+          "#B2-K17",
+          "Wraps"
+        ],
+        [
+          "Encik Tan",
+          "#B2-45",
+          "Curry rice"
+        ]
+      ]
+    },
+    {
+      "label": "L1",
+      "stops": [
+        [
+          "Poulét",
+          "#01-175",
+          "Roast chicken"
+        ]
+      ]
+    },
+    {
+      "label": "L2",
+      "stops": [
+        [
+          "Swensen’s Unlimited",
+          "#02-117",
+          "Buffet"
+        ]
+      ]
+    }
+  ]
+},
   "downtown-east-halal-food":{
-    kind:"mall",checked:"2026-12-12",
+    kind:"mall",checked:"2026-12-26",
     sections:[
-      {label:"E!Avenue",stops:[["Springleaf Prata Place","#01-340","Prata before a swim"],["ANDES by ASTONS","#02-325","Chicken, steak or seafood"]]},
       {label:"E!Hub",stops:[["Swensen’s","#02-121/122","Hot meals and ice cream"]]}
     ]
   },

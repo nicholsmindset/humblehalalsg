@@ -1,5 +1,6 @@
 import { northArticle, northGuide } from "@/lib/island";
 import { byTopic } from "@/lib/branch-notes";
+import { GuideStops } from "../blog/guide-stops";
 import { Message } from "../blog/message";
 import type { BlogPost } from "@/lib/blog";
 import { guideStops } from "@/lib/guide-stops";
@@ -19,6 +20,8 @@ export function ArticleTools({ post: p }: { post: BlogPost }) {
         }}
       />
     );
+  // A dated floor index may precede enrolment in the saved-outlet register.
+  if (guideStops(p)) return <GuideStops post={p} />;
   const format = formatFor(p.slug, p.category);
   if (format === "breakfast")
     return (

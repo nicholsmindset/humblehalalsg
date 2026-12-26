@@ -27,8 +27,8 @@ describe("Meal plans", () => {
     const posts = await allBlogPosts();
     const log = logbook(posts);
     expect(log.map((g) => [g.label, g.places.length])).toEqual([
+      ["Downtown East", 1],
       ["Bedok Mall", 5],
-      ["Downtown East", 3],
       ["Geylang Serai Market", 4],
       ["Jewel Changi Airport", 3],
       ["Jurong Point", 5],
@@ -117,7 +117,7 @@ it("keeps the opening times, saved entries, source records and structured list a
     ]),
   ).toEqual([tree.id]);
   const outlets = logbook(posts).flatMap((g) => g.places);
-  expect(new Set(outlets.map((p) => p.ref)).size).toBe(27);
+  expect(new Set(outlets.map((p) => p.ref)).size).toBe(25);
   for (const p of [...list, ...outlets])
     expect(p.id).toEqual("branch|" + p.ref);
   expect(plannerLd("breakfast", posts)).toMatchObject({

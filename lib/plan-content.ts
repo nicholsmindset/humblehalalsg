@@ -27,7 +27,7 @@ export function checkedGuide(post: BlogPost): StopGuide | undefined {
     })),
   );
   if (places.some((p) => !p.ref)) return;
-  return { slug: post.slug, label, checked, places };
+  return { slug: post.slug, label, checked: post.slug === "downtown-east-halal-food" ? data.checked : checked, places };
 }
 export function logbook(posts: BlogPost[]) {
   return posts
@@ -38,7 +38,7 @@ export function logbook(posts: BlogPost[]) {
     .sort((a, b) => b.checked.localeCompare(a.checked) || a.label.localeCompare(b.label));
 }
 export function breakfastPlaces(p?: BlogPost): Place[] {
-  if (!p || p.noindex || p.slug !== breakfast || p.dateModified !== checked) return [];
+  if (!p || p.noindex || p.slug !== breakfast || p.dateModified !== "2026-12-26") return [];
   return morning.flatMap((key, i) => {
     const place = pick(key, breakfast);
     return p.sections[i + 1]?.h2.includes(place.name) ? [{ ...place, section: i + 2 }] : [];
@@ -123,23 +123,22 @@ const trailSpecs: RouteSpec[] = [
 const weekends: RouteSpec[] = [
   [
     "Family day at Downtown East",
-    "Eat together before Wild Wild Wet. Anyone skipping the park can join the meal in the public shopping area.",
+    "Start by Pasir Ris MRT and meet again at E!Hub after the swim.",
     [
       [
         "Before the swim",
-        "Start with prata at E!Avenue. Check the water park calendar for your date.",
+        "Meet on Level 2 of Pasir Ris Mall for coffee. Downtown East is a separate stop.",
+        "best-halal-breakfast-singapore",
+        "Tim Hortons",
+      ],
+      [
+        "At the park",
+        "Check the opening hours and ask about re-entry before leaving for lunch.",
         "downtown-east-halal-food",
-        "Springleaf Prata Place",
       ],
       [
         "Dinner after the park",
-        "Meet upstairs at E!Avenue for a main course.",
-        "downtown-east-halal-food",
-        "ANDES by ASTONS",
-      ],
-      [
-        "If the family wants dessert",
-        "Switch to E!Hub for ice cream or a full meal under one roof.",
+        "Meet at E!Hub on Level 2 for a meal or ice cream.",
         "downtown-east-halal-food",
         "Swensen’s",
       ],

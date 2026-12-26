@@ -1,6 +1,8 @@
 import type { Place } from "./plan";
 // One save per physical outlet, including saves from the July guide.
 const aliases: Record<string, string> = {
+  // Keep existing Waterway Point saves after the reference correction.
+  "branch|EERN21060012413": "branch|EERN21050012413",
   "bedok-mall-halal-food|B2|Old Chang Kee|#B2-K4": "branch|EEBN20090011408",
   "bedok-mall-halal-food|B2|CRAVE|#B2-22": "branch|EEHN21050012344",
   "bedok-mall-halal-food|B2|Sanook Kitchen|#B2-44": "branch|EERN21040012310",

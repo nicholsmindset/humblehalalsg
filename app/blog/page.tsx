@@ -11,7 +11,7 @@ import { CoverImage } from "@/components/blog/cover-image";
 import { allBlogPosts, featuredBlogPost } from "@/lib/cms-blog";
 import { getCategory } from "@/lib/blog-categories";
 import { SITE, pageMeta } from "@/lib/seo";
-import { JsonLd, breadcrumbJsonLd } from "@/components/seo/json-ld";
+import { JsonLd, breadcrumbJsonLd, publicationIds } from "@/components/seo/json-ld";
 import { BlogCard } from "@/components/blog/blog-card";
 import { CategoryChips } from "@/components/blog/category-chips";
 
@@ -43,10 +43,14 @@ export default async function Page() {
   const blogLd = {
     "@context": "https://schema.org",
     "@type": "Blog",
+    "@id": publicationIds.blog,
+    isPartOf: { "@id": publicationIds.site },
+    publisher: { "@id": publicationIds.organization },
     name: "Humble Halal Blog",
     url: `${SITE.url}/blog`,
     blogPost: posts.map((p) => ({
       "@type": "BlogPosting",
+      "@id": `${SITE.url}/blog/${p.slug}#article`,
       headline: p.title,
       url: `${SITE.url}/blog/${p.slug}`,
       image: new URL(p.image,SITE.url).href,

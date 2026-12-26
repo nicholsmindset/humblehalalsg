@@ -1,9 +1,17 @@
 import type { BlogPost } from "./blog";
 
+// The archives remain reachable on their own URLs. Do not promote a past
+// season or a historical chain verdict in the current recommendation rail.
+const historical = new Set([
+  "ramadan-singapore-2026-guide",
+  "is-it-halal-popular-chains-singapore",
+  "halal-mooncake-singapore",
+]);
+
 // Preserve editor choices. Fill gaps with the reverse links already supplied
 // by other writers, shared specific tags and then same-topic guides.
 export function chooseRelated(post: BlogPost, posts: BlogPost[], limit = 3) {
-  const visible = posts.filter((p) => !p.noindex && p.slug !== post.slug);
+  const visible = posts.filter((p) => !p.noindex && !historical.has(p.slug) && p.slug !== post.slug);
   const bySlug = new Map(visible.map((p) => [p.slug, p]));
   const result = new Set<BlogPost>();
   for (const slug of post.related ?? []) {

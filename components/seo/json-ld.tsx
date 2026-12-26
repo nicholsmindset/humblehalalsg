@@ -37,15 +37,23 @@ export function JsonLd({ data }: { data: object | object[] }) {
   );
 }
 
+// Reuse identifiers across the site, archive and individual stories.
+export const publicationIds = {
+  organization: SITE.url + "/#organization",
+  site: SITE.url + "/#website",
+  blog: SITE.url + "/blog#blog",
+};
+
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": publicationIds.organization,
     name: SITE.name,
     legalName: SITE.org.legalName,
     url: SITE.url,
     description: SITE.description,
-    logo: `${SITE.url}/icon.svg`,
+    logo: { "@type": "ImageObject", url: `${SITE.url}/icon.svg` },
     address: {
       "@type": "PostalAddress",
       streetAddress: SITE.org.streetAddress,
@@ -61,6 +69,9 @@ export function websiteJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": publicationIds.site,
+    publisher: { "@id": publicationIds.organization },
+    inLanguage: "en-SG",
     name: SITE.name,
     url: SITE.url,
   };
@@ -278,20 +289,23 @@ export function blogPostingJsonLd(p: {
   wordCount?: number;
   section?: string;
   image?: string;
+  alternateImage?: string;
 }) {
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    isPartOf: { "@id": publicationIds.blog, "@type": "Blog", url: SITE.url + "/blog" },
     headline: p.headline,
     description: p.description,
     url: `${SITE.url}${p.path}`,
     mainEntityOfPage: `${SITE.url}${p.path}`,
-    ...(p.image ? { image: [absUrl(p.image)] } : {}),
+    ...(p.image ? { image: [...new Set([p.alternateImage, p.image].filter((v): v is string => !!v).map(absUrl))] } : {}),
     datePublished: p.datePublished,
     dateModified: p.dateModified || p.datePublished,
     author: authorJsonLd(p.authorEntity || { name: p.author, type: "Organization" }),
     publisher: {
       "@type": "Organization",
+      "@id": publicationIds.organization,
       name: SITE.name,
       logo: { "@type": "ImageObject", url: `${SITE.url}/icon.svg` },
     },

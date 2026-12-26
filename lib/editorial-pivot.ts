@@ -1,5 +1,8 @@
 import type { BlogPost } from "./blog";
+import { brandPaths } from "./brand-slugs";
 
+// Match the restored editorial routes in proxy.ts. Old listing paths remain retired.
+const BRAND_GUIDES = new Set(["/is-halal", ...brandPaths.map((path) => "/is-halal/" + path)]);
 const MUIS_REGISTER = "https://halal.muis.gov.sg/halal/establishments";
 const VERIFY_NOTE = "For current certification, check the exact outlet on the MUIS HalalSG register and confirm details directly before visiting.";
 const OUTDATED_SENTENCE = /Humble Halal(?:’s|'s)? (?:directory|map|“Open now” filter)|on Humble Halal|our directory|the directory (?!of MUIS)|halal-confidence score|every listing|each listing|browse (?:the|our|halal) directory|filter (?:the|our) directory|filter for them|area and category filters|“Open now” filter|open[- ]now filter|open the map|the map shows|browse them by category on Humble Halal|new certified .* added|sort by (?:rating|halal-confidence)|claim (?:a|the|your) listing/i;
@@ -18,7 +21,16 @@ function currentLinks(links: NonNullable<BlogPost["sections"][number]["links"]>)
     try {
       const url = new URL(link.href, "https://www.humblehalal.com");
       if (["www.humblehalal.com", "humblehalal.com"].includes(url.hostname)) {
-        if (/^\/(?:tools|is-halal|mosques|prayer-rooms|waktu-solat-singapore|ramadan|travel|guides|ms)(?:\/|$)/.test(url.pathname)) return [];
+        if (/^\/is-halal(?:\/|$)/.test(url.pathname)) {
+          const path = url.pathname.replace(/\/$/, "");
+          if (!BRAND_GUIDES.has(path)) return [];
+          // Avoid carrying old checker promises or directory filters into a guide.
+          next = {
+            label: path === "/is-halal" ? "Check brand sources and outlet records" : link.label,
+            href: path + url.hash,
+          };
+        }
+        if (/^\/(?:tools|mosques|prayer-rooms|waktu-solat-singapore|ramadan|travel|guides|ms)(?:\/|$)/.test(url.pathname)) return [];
         if (/^\/(?:business|halal|map|explore|hawker|events|deals|pricing|for-business)(?:\/|$)/.test(url.pathname) ||
           /^\/(?:muis-halal-certified-directory|best-halal-restaurants-singapore|new-halal-restaurants-singapore)$/.test(url.pathname)) {
           next = { label: "Check current MUIS certification", href: MUIS_REGISTER };

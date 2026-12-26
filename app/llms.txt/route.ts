@@ -4,7 +4,7 @@ import { SITE } from "@/lib/seo";
 export const revalidate = 86400;
 
 export async function GET() {
-  const posts = await allBlogPosts();
+  const posts = (await allBlogPosts()).filter(post => !post.noindex);
   const body = `# ${SITE.name}
 
 > ${SITE.description}
@@ -14,6 +14,9 @@ Humble Halal is an informational publication for readers in Singapore. It does n
 ## Key pages
 - [Home](${SITE.url}/)
 - [Guides and stories](${SITE.url}/blog)
+- [Plan a meal](${SITE.url}/plan)
+- [Dated outlet checks](${SITE.url}/plan/outlet-checks)
+- [Check a brand or branch](${SITE.url}/is-halal)
 - [About](${SITE.url}/about)
 
 ## Recent guides

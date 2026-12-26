@@ -40,6 +40,8 @@ export default async function Check(props: Props) {
     .filter((x) => x.slug !== b.slug)
     .sort((x, y) => Number(y.group === b.group) - Number(x.group === b.group))
     .slice(0, 2);
+  const updated = b.slug === "pizza-hut";
+  const reviewDate = updated ? "2026-12-26" : "2026-12-16";
   return (
     <article className={"hh-page hh-wrap brand-ed be-" + b.group}>
       <JsonLd
@@ -57,7 +59,7 @@ export default async function Check(props: Props) {
             name: b.question,
             description: b.answer,
             inLanguage: "en-SG",
-            lastReviewed: "2026-12-16",
+            lastReviewed: reviewDate,
             about: { "@type": "Brand", name: b.name },
             citation: refs.map((s) => s.url),
           },
@@ -79,7 +81,7 @@ export default async function Check(props: Props) {
           <p className="be-answer">{b.answer}</p>
           <p className="be-date">
             Humble Halal editorial team　·　Reviewed{" "}
-            <time dateTime="2026-12-16">16 Dec 2026</time>
+            <time dateTime={reviewDate}>{updated ? "26 Dec 2026" : "16 Dec 2026"}</time>
           </p>
           <h2>What the evidence covers</h2>
           <p>{b.detail}</p>
