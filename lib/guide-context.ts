@@ -140,6 +140,11 @@ const pathOf = (href: string) =>
   href.replace(/^https?:\/\/(?:www\.)?humblehalal\.com(?=\/)/i, "").split(/[?#]/)[0].replace(/\/$/, "");
 
 const seasonLinks: Record<string, readonly [string, string, string]> = {
+  "halal-catering-singapore-guide": [
+    "halal-yusheng-singapore",
+    "Check the order minimum for one yusheng platter",
+    "What to budget for delivery and GST"
+  ],
   "halal-office-potluck-singapore": [
     "halal-cny-reunion-dinner-singapore",
     "Plan a reunion dinner for eight in a small flat",
@@ -150,10 +155,20 @@ const seasonLinks: Record<string, readonly [string, string, string]> = {
     "Check the stock and sauces in a pen cai order",
     "Read the ingredients in context"
   ],
+  "ramadan-singapore-2026-guide": [
+    "ramadan-bazaars-singapore",
+    "See the reported 2027 Ramadan bazaar dates",
+    "A bazaar stall can move between editions"
+  ],
   "halal-food-delivery-singapore": [
     "ramadan-tingkat-singapore",
     "Compare eight and ten Ramadan deliveries",
     "Halal tingkat and recurring meal delivery"
+  ],
+  "halal-buffet-guide-singapore": [
+    "iftar-buffets-singapore",
+    "Compare the iftar bill for nine and ten adults",
+    "What to check before you book"
   ],
   "halal-food-orchard-road": [
     "halal-food-plaza-singapura",
