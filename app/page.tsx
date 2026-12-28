@@ -77,7 +77,10 @@ export default async function Page() {
       : [];
   });
   const links = shortcuts.filter(([slug]) => posts.some((p) => p.slug === slug && p !== featured));
-  const latest = posts.filter((p) => !weekend.includes(p) && p !== featured && !picks.some((item) => item.post === p)).slice(0, 6);
+  // Keep the newest publication day together even when more than six guides arrive.
+  const latest = posts
+    .filter((p) => !weekend.includes(p) && p !== featured && !picks.some((item) => item.post === p))
+    .filter((p, index) => index < 6 || p.datePublished === posts[0]?.datePublished);
   return (
     <div className="hh-page editorial-home hh-wrap">
       <div className="press-mast">
