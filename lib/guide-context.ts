@@ -139,6 +139,29 @@ const followUp: Record<string, Choice> = {
 const pathOf = (href: string) =>
   href.replace(/^https?:\/\/(?:www\.)?humblehalal\.com(?=\/)/i, "").split(/[?#]/)[0].replace(/\/$/, "");
 
+// Show dining links only when the destination is in the published article list.
+const diningLinks: Record<string, Choice[]> = {
+  "halal-food-orchard-road": [
+    ["halal-food-ion-orchard", "Find six ION Orchard stops on B3 and B4", /^Orchard MRT for three B4 collections$/i],
+  ],
+  "halal-food-tampines": [
+    ["halal-food-24-hours-singapore", "Check which noodles are available after midnight at the Hub", /^Dinner after a swim at Our Tampines Hub$/i],
+    ["new-halal-restaurants-singapore", "See when IM QALB takes its last order at Tampines Mall", /^Tampines Mall for a family lunch$/i],
+  ],
+  "swensens-unlimited-vivocity-child-buffet-prices": [
+    ["best-halal-restaurants-singapore", "Compare breakfast, brunch and family lunch options", /^Which sitting keeps the family under S\$150\?$/i],
+  ],
+  "halal-food-bugis-arab-street": [
+    ["halal-ramen-singapore", "Eating later? Check the ramen kitchen on North Bridge Road", /^The 15 minutes that change a dinner plan$/i],
+  ],
+  "halal-food-suntec-marina-square": [
+    ["halal-thai-food-singapore", "Choose between two Thai kitchens on B1 at Suntec", /^A gap between sessions at Suntec$/i],
+  ],
+  "halal-pen-cai-singapore": [
+    ["halal-seafood-zi-char-singapore", "For a smaller table, price three zi char dishes for four", /^Eight seats and six scallops$/i],
+  ],
+};
+
 const seasonLinks: Record<string, readonly [string, string, string]> = {
   "halal-catering-singapore-guide": [
     "halal-yusheng-singapore",
@@ -193,6 +216,7 @@ export function guideContext(post: BlogPost, _index?: number, live?: BlogPost[])
   }
   const routes = [...(onward[post.slug] ? [onward[post.slug]] : []), ...(context[post.slug] ?? [])];
   if (live && followUp[post.slug]) routes.push(followUp[post.slug]);
+  if (live) routes.push(...(diningLinks[post.slug] ?? []));
   const seasonal = seasonLinks[post.slug];
   if (live && seasonal) {
     const [destination, title, heading] = seasonal;

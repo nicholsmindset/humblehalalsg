@@ -12,6 +12,9 @@ export const ramadan = [
   ["ramadan-tingkat-singapore", "Work out the cost of a Ramadan tingkat plan"],
   ["ramadan-bazaars-singapore", "Compare five bazaar dates and plan two stops"],
   ["iftar-buffets-singapore", "Compare M Hotel’s dinner offer with a group quote"],
+  ["ramadan-halal-catering-singapore", "Can S$400 feed 24 at an office iftar?"],
+  ["halal-kuih-raya-singapore", "Pack three kuih gifts for S$60"],
+  ["hari-raya-puasa-singapore", "Plan a Hari Raya visit with your host"],
 ] as const;
 
 export function available(posts: BlogPost[], slug: string) {
